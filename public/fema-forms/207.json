@@ -1,0 +1,992 @@
+{
+  "id": "207",
+  "title": "Incident Organization Chart",
+  "url": "https://training.fema.gov/EMIWeb/IS/ICSResource/assets/ICS%20Forms//ICS%20Form%20207%2C%20Incident%20Organization%20Chart%20%28v3%29.pdf",
+  "file": "/fema-forms/207.pdf",
+  "sha256": "e2ae9bde78241f4bc6000bd1b0b660a4eba69445f96e6c3091b3d52a9dc8d1bd",
+  "pages": [
+    {
+      "width": 792.0,
+      "height": 612.0,
+      "rotation": 0,
+      "text": " \n3. Organization Chart \nINCIDENT ORGANIZATION CHART (ICS 207) \n1. Incident Name: \n \n2. Operational Period: Date From:           Date To:   \n Time From:           Time To:   \n \nICS 207 IAP Page ___ 4. Prepared by:  Name:       Position/Title:         Signature:         Date/Time:    \nSafety Officer \nPublic Information Officer \nLiaison Officer \nIncident Commander(s) \nOperations Section \nChief \nStaging Area \nManager \n    \nLogistics Section \nChief \nSupport Branch Dir. \nSupply Unit Ldr. \n \nFacilities Unit Ldr. \nGround Spt. Unit Ldr. \nService Branch Dir. \nComms Unit Ldr. \n \nMedical Unit Ldr. \nFood Unit Ldr. \n \nPlanning Section \nChief \nResources Unit Ldr. \n \nSituation Unit Ldr. \n \nDocumentation Unit Ldr. \nDemobilization Unit Ldr. \n \nFinance/Admin \nSection Chief \nTime Unit Ldr. \n \nProcurement Unit Ldr. \n \nComp./Claims Unit Ldr. \n \nCost Unit Ldr. \n \n "
+    },
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": "  \nICS 207 \nIncident Organization Chart \n \nPurpose.  The Incident Organization Chart (ICS 207) provides a visual wall chart depicting the ICS organization position \nassignments for the incident.  The ICS 207 is used to indicate what ICS organizational elements are currently activated \nand the names of personnel staffing each element.  An actual organization will be event -specific.  The size of the \norganization is dependent on the specifics and magnitude of the incident and is scalable and flexible.  Personnel \nresponsible for managing organizational positions are listed in each box as appropriate.  \n \nPreparation.  The ICS 207 is prepared by the Resources Unit Leader and reviewed by the Incident Commander.  \nComplete only the blocks where positions have been activated, and add additional blocks as needed, especially for \nAgency Representatives and all Operations Section organizational elements.  For detailed information about positions, \nconsult the NIMS ICS Field Operations Guide.  The ICS 207 is intended to be used as a wall -size chart and printed on a \nplotter for better visibility.  A chart is completed for each operational period, and updated when organizational changes \noccur.   \n \nDistribution.  The ICS 207 is intended to be wall mounted at Incident Command Posts and other incident locations as \nneeded, and is not intended to be part of the Incident Action Plan (IAP).  All completed original forms must be given to the \nDocumentation Unit. \n \nNotes: \n\u2022 The ICS 207 is intended to be wall mounted (printed on a plotter). Document size can be modified based on individual \nneeds. \n\u2022 Also available as 8\u00bd x 14 (legal size) chart. \n\u2022 ICS allows for organizational flexibility, so the Intelligence/Investigative Function can be embedded in several different \nplaces within the organizational structure. \n\u2022 Use additional pages if more than three branches are activated. Additional pages can be added based on individual \nneed (such as to distinguish more Division/Groups and Branches as they are activated) . \n \nBlock \nNumber Block Title Instructions \n1 Incident Name Print the name assigned to the incident. \n2 Operational Period \n\u2022 Date and Time From  \n\u2022 Date and Time To \nEnter the start date (month/day/year) and time (using the \n24-hour clock) and end date and time for the operational \nperiod to which the form applies. \n3 Organization Chart \u2022 Complete the incident organization chart.   \n\u2022 For all individuals, use at least the first initial and last \nname.   \n\u2022 List agency where it is appropriate, such as for Unified \nCommanders. \n\u2022 If there is a shift change during the specified operational \nperiod, list both names, separated by a slash. \n4 Prepared by \n\u2022 Name \n\u2022 Position/Title \n\u2022 Signature \n\u2022 Date/Time \nEnter the name, ICS position, and signature of the person \npreparing the form.  Enter date (month/day/year) and time \nprepared (24-hour clock).   "
+    }
+  ],
+  "fields": [
+    {
+      "name": "1 Incident Name_11",
+      "label": "1. Incident Name:",
+      "page": 0,
+      "rect": [
+        37.44,
+        524.4,
+        259.44,
+        544.08
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date From",
+      "label": "Date From",
+      "page": 0,
+      "rect": [
+        430.669,
+        542.035,
+        484.16,
+        555.262
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Date To",
+      "label": "Date To",
+      "page": 0,
+      "rect": [
+        537.616,
+        540.226,
+        591.107,
+        553.452
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Time From",
+      "label": "Time From",
+      "page": 0,
+      "rect": [
+        430.643,
+        525.917,
+        484.134,
+        539.144
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Time To",
+      "label": "Time To",
+      "page": 0,
+      "rect": [
+        537.616,
+        523.428,
+        591.107,
+        536.655
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Incident Commanders_2",
+      "label": "Incident Commander(s)",
+      "page": 0,
+      "rect": [
+        313.68,
+        447.36,
+        472.08,
+        499.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Liaison Officer_3",
+      "label": "Liaison Officer",
+      "page": 0,
+      "rect": [
+        490.56,
+        487.92,
+        603.36,
+        508.2
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Safety Officer_4",
+      "label": "Safety Officer",
+      "page": 0,
+      "rect": [
+        490.56,
+        451.2,
+        603.36,
+        471.6
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Operations Section ChiefRow1",
+      "label": "Operations Section Chief_Row_1",
+      "page": 0,
+      "rect": [
+        166.557,
+        428.03,
+        266.082,
+        443.975
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Public Information Officer_2",
+      "label": "Public Information Officer",
+      "page": 0,
+      "rect": [
+        490.56,
+        414.36,
+        603.36,
+        434.76
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Staging Area Manager",
+      "label": "Staging Area Manager",
+      "page": 0,
+      "rect": [
+        239.04,
+        392.76,
+        327.48,
+        406.2
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Planning Section Chief_3",
+      "label": "Planning Section Chief",
+      "page": 0,
+      "rect": [
+        417.36,
+        360.36,
+        515.28,
+        377.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Logistics Section Chief_2",
+      "label": "Logistics Section Chief",
+      "page": 0,
+      "rect": [
+        528.0,
+        360.36,
+        625.92,
+        377.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "FinanceAdmin Section Chief",
+      "label": "Finance/Admin Section Chief",
+      "page": 0,
+      "rect": [
+        643.8,
+        360.36,
+        741.84,
+        377.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "undefined_27",
+      "label": "undefined",
+      "page": 0,
+      "rect": [
+        42.72,
+        339.6,
+        130.32,
+        368.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "undefined_28",
+      "label": "undefined",
+      "page": 0,
+      "rect": [
+        137.88,
+        339.6,
+        225.48,
+        368.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "undefined_29",
+      "label": "undefined",
+      "page": 0,
+      "rect": [
+        232.44,
+        339.6,
+        320.04,
+        368.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "undefined_30",
+      "label": "undefined",
+      "page": 0,
+      "rect": [
+        326.76,
+        339.6,
+        414.36,
+        368.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Resources Unit Ldr",
+      "label": "Resources Unit Ldr.",
+      "page": 0,
+      "rect": [
+        428.76,
+        324.24,
+        523.92,
+        345.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Support Branch Dir",
+      "label": "Support Branch Dir.",
+      "page": 0,
+      "rect": [
+        535.44,
+        324.24,
+        624.12,
+        345.12
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Time Unit Ldr",
+      "label": "Time Unit Ldr.",
+      "page": 0,
+      "rect": [
+        654.36,
+        324.24,
+        749.52,
+        345.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Situation Unit Ldr",
+      "label": "Situation Unit Ldr.",
+      "page": 0,
+      "rect": [
+        428.76,
+        288.84,
+        523.92,
+        309.96
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Supply Unit Ldr",
+      "label": "Supply Unit Ldr.",
+      "page": 0,
+      "rect": [
+        550.68,
+        288.84,
+        639.36,
+        309.72
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Procurement Unit Ldr",
+      "label": "Procurement Unit Ldr.",
+      "page": 0,
+      "rect": [
+        654.36,
+        288.84,
+        749.52,
+        309.96
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Documentation Unit Ldr",
+      "label": "Documentation Unit Ldr.",
+      "page": 0,
+      "rect": [
+        428.76,
+        253.56,
+        523.92,
+        274.56
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Facilities Unit Ldr",
+      "label": "Facilities Unit Ldr.",
+      "page": 0,
+      "rect": [
+        550.68,
+        253.56,
+        639.36,
+        274.32
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "CompClaims Unit Ldr",
+      "label": "Comp./Claims Unit Ldr.",
+      "page": 0,
+      "rect": [
+        654.36,
+        253.56,
+        749.52,
+        274.68
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Demobilization Unit Ldr",
+      "label": "Demobilization Unit Ldr.",
+      "page": 0,
+      "rect": [
+        428.76,
+        218.28,
+        523.92,
+        239.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Ground Spt Unit Ldr",
+      "label": "Ground Spt. Unit Ldr.",
+      "page": 0,
+      "rect": [
+        550.68,
+        218.28,
+        639.36,
+        239.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Cost Unit Ldr",
+      "label": "Cost Unit Ldr.",
+      "page": 0,
+      "rect": [
+        654.36,
+        218.28,
+        749.52,
+        239.28
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "undefined_31",
+      "label": "undefined",
+      "page": 0,
+      "rect": [
+        429.0,
+        183.0,
+        523.68,
+        211.8
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Service Branch Dir",
+      "label": "Service Branch Dir.",
+      "page": 0,
+      "rect": [
+        535.08,
+        184.32,
+        623.64,
+        205.2
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "undefined_32",
+      "label": "undefined",
+      "page": 0,
+      "rect": [
+        654.6,
+        183.0,
+        749.28,
+        211.8
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Comms Unit Ldr",
+      "label": "Comms Unit Ldr.",
+      "page": 0,
+      "rect": [
+        550.32,
+        148.92,
+        638.88,
+        169.92
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Medical Unit Ldr",
+      "label": "Medical Unit Ldr.",
+      "page": 0,
+      "rect": [
+        550.32,
+        113.64,
+        638.88,
+        134.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Food Unit Ldr",
+      "label": "Food Unit Ldr.",
+      "page": 0,
+      "rect": [
+        550.32,
+        78.36,
+        638.88,
+        99.36
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "IAP Page_6",
+      "label": "IAP Page",
+      "page": 0,
+      "rect": [
+        135.704,
+        61.5958,
+        163.424,
+        73.2358
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 Prepared by Name_2",
+      "label": "4. Prepared by: Name",
+      "page": 0,
+      "rect": [
+        274.68,
+        61.32,
+        333.12,
+        73.2
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "PositionTitle_9",
+      "label": "Position/Title",
+      "page": 0,
+      "rect": [
+        412.44,
+        61.32,
+        468.12,
+        73.2
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Signature_13",
+      "label": "Signature",
+      "page": 0,
+      "rect": [
+        533.04,
+        61.32,
+        594.12,
+        73.2
+      ],
+      "rotation": 0,
+      "kind": "Sig",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "DateTime_11",
+      "label": "Date/Time",
+      "page": 0,
+      "rect": [
+        662.4,
+        61.32,
+        701.16,
+        73.2
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    }
+  ]
+}

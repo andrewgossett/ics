@@ -1,0 +1,4086 @@
+{
+  "id": "233CG",
+  "title": "Incident Open Action Tracker",
+  "url": "https://training.fema.gov/EMIWeb/IS/ICSResource/assets/ICS%20Forms//ICS%20Form%20233CG%2C%20Incident%20Open%20Action%20Tracker%20%28v3%29.pdf",
+  "file": "/fema-forms/233cg.pdf",
+  "sha256": "0760cd74c6db276737052371abb006510cc58fceb8bd2d3f38d7ef42fd87e86c",
+  "pages": [
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 90,
+      "text": "2. No. 3. Item 4. For/POC\n5. Briefed\nPOC (X)\n6. Start\nDate 7. Status\n8. Target\nDate\n9. Actual\nDate\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\nINCIDENT OPEN ACTION TRACKER \nICS-233 CG1. Incident Name:\nINCIDENT OPEN ACTION TRACKER    Page 1 of 1 ICS 233-CG (Rev 1/07))"
+    },
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": "Purpose. Open Action\ns Tracker \n1. Is used by the Incident Comm\nander/Unified Command (IC/UC) to assign and track tasks/actions to IMT\npersonnel tha\nt do not rise to the level of being an Incident Objective.   \n2. Is duplicated and provided to Command and General Staff members, giving them the open\ntasks/ac\ntions needing to be completed and a means to track the open tasks/actions they have been \nassigned. \nNote: This form may also be used by Command and General Staff for tracking tasks/actions within a \nSection/Staff element.   \nPreparat\nion. The Planning Section Chief (PSC) is respon sible for maintaining the Open Actions Tracker \nfor the IC/UC and typically utilizes the Documentation Unit Leader (DOCL) to assist in this forms \ndevelopment and updating.  The PSC should ensure all Command and General Staff are prepared to \ndiscuss their assigned tasks/actions during the Command and General Staff and Planning Meetings.   \nDistribution.\n When completed, the form is duplic ated and copies are distributed to the Unified Command \nand Command and General Staff.  It is also posted on a status board located at the ICP. All completed \noriginal forms MUST be given to the Documentation Unit. \nItem # Item Title Instructions\n1. Incide\nnt Name Enter the name assigned to the incident. \n2. No. Enter numbe\nr of task in sequential or der (1, 2, 3, \u2026). \n3. Item Enter short d escriptive of the task/action to be compl eted.  Tasks/Actions \nare important to be completed but are not an Incident Objective which \nare documented on the ICS-202 form. \n4. For/POC Enter the Point of Contact (POC\n), the responsible pe rson/section. \n5. Briefed to POC Enter \u201cX\u201d, wh\nen the task/action has been briefed to the POC/responsible \nperson.  This is to ensure that tasks/ac\ntions identified outside of the \nPOC\u2019s presence (during Unified Command Meeting for example) are \nbriefed to and acknowledged by the identified POC. \n6. Start Date Enter the date the task/acti on was initially assigned under \u201cStart Date.\u201d \n7. Status Enter status  of item.  For example;  \u201cAwaiting LE Gear\u201d, \u201cUpdate  \nneeded\u201d, \u201cAwaiting Feedback\u201d.  When the item is completed, the word \n\u201ccompleted\u201d is entered and if working in MS Excel, the task is cut and \npasted into the worksheet labeled \u201cCOMPLETED.\u201d \n8. Targ\net Date Enter deadline task/action should be completed.  In the Excel \nWorksheet, there is a hidden formula that shows green, yellow and red \nblocks.  When the target date is one day away, the block turns yellow.  \nWhen it is overdue it turns red.  When the block is yellow, it serves as a \nreminder to the UC/POC that the target date is nearing and the POC \nneeds to complete the task or the target date needs to be updated. \n9. Actual Date Enter actu\nal date task/action completed .   \nNOTE:  In order to ensure the red and yellow reminders work for new tasks, the user simply copies a task \nline, inserts it into the worksheet and overtypes the n\new task information. "
+    }
+  ],
+  "fields": [
+    {
+      "name": "1  Incident Name",
+      "label": "1.  Incident Name:",
+      "page": 0,
+      "rect": [
+        38.52,
+        133.687,
+        61.44,
+        431.05
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item1",
+      "label": "3. Item_1",
+      "page": 0,
+      "rect": [
+        149.28,
+        78.84,
+        160.32,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC1",
+      "label": "4. For/POC_1",
+      "page": 0,
+      "rect": [
+        149.28,
+        263.4,
+        160.32,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X1",
+      "label": "5. Briefed POC (X)_1",
+      "page": 0,
+      "rect": [
+        149.28,
+        326.52,
+        160.32,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date1",
+      "label": "6. Start Date_1",
+      "page": 0,
+      "rect": [
+        149.28,
+        377.04,
+        160.32,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status1",
+      "label": "7. Status_1",
+      "page": 0,
+      "rect": [
+        149.28,
+        434.64,
+        160.32,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date1",
+      "label": "8. Target Date_1",
+      "page": 0,
+      "rect": [
+        149.28,
+        630.24,
+        160.32,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date1",
+      "label": "9. Actual Date_1",
+      "page": 0,
+      "rect": [
+        149.28,
+        683.88,
+        160.32,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item2",
+      "label": "3. Item_2",
+      "page": 0,
+      "rect": [
+        161.64,
+        78.84,
+        172.68,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC2",
+      "label": "4. For/POC_2",
+      "page": 0,
+      "rect": [
+        161.64,
+        263.4,
+        172.68,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X2",
+      "label": "5. Briefed POC (X)_2",
+      "page": 0,
+      "rect": [
+        161.64,
+        326.52,
+        172.68,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date2",
+      "label": "6. Start Date_2",
+      "page": 0,
+      "rect": [
+        161.64,
+        377.04,
+        172.68,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status2",
+      "label": "7. Status_2",
+      "page": 0,
+      "rect": [
+        161.64,
+        434.64,
+        172.68,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date2",
+      "label": "8. Target Date_2",
+      "page": 0,
+      "rect": [
+        161.64,
+        630.24,
+        172.68,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date2",
+      "label": "9. Actual Date_2",
+      "page": 0,
+      "rect": [
+        161.64,
+        683.88,
+        172.68,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item3",
+      "label": "3. Item_3",
+      "page": 0,
+      "rect": [
+        174.0,
+        78.84,
+        185.04,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC3",
+      "label": "4. For/POC_3",
+      "page": 0,
+      "rect": [
+        174.0,
+        263.4,
+        185.04,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X3",
+      "label": "5. Briefed POC (X)_3",
+      "page": 0,
+      "rect": [
+        174.0,
+        326.52,
+        185.04,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date3",
+      "label": "6. Start Date_3",
+      "page": 0,
+      "rect": [
+        174.0,
+        377.04,
+        185.04,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status3",
+      "label": "7. Status_3",
+      "page": 0,
+      "rect": [
+        174.0,
+        434.64,
+        185.04,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date3",
+      "label": "8. Target Date_3",
+      "page": 0,
+      "rect": [
+        174.0,
+        630.24,
+        185.04,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date3",
+      "label": "9. Actual Date_3",
+      "page": 0,
+      "rect": [
+        174.0,
+        683.88,
+        185.04,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item4",
+      "label": "3. Item_4",
+      "page": 0,
+      "rect": [
+        186.36,
+        78.84,
+        197.4,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC4",
+      "label": "4. For/POC_4",
+      "page": 0,
+      "rect": [
+        186.36,
+        263.4,
+        197.4,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X4",
+      "label": "5. Briefed POC (X)_4",
+      "page": 0,
+      "rect": [
+        186.36,
+        326.52,
+        197.4,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date4",
+      "label": "6. Start Date_4",
+      "page": 0,
+      "rect": [
+        186.36,
+        377.04,
+        197.4,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status4",
+      "label": "7. Status_4",
+      "page": 0,
+      "rect": [
+        186.36,
+        434.64,
+        197.4,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date4",
+      "label": "8. Target Date_4",
+      "page": 0,
+      "rect": [
+        186.36,
+        630.24,
+        197.4,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date4",
+      "label": "9. Actual Date_4",
+      "page": 0,
+      "rect": [
+        186.36,
+        683.88,
+        197.4,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item5",
+      "label": "3. Item_5",
+      "page": 0,
+      "rect": [
+        198.72,
+        78.84,
+        209.76,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC5",
+      "label": "4. For/POC_5",
+      "page": 0,
+      "rect": [
+        198.72,
+        263.4,
+        209.76,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X5",
+      "label": "5. Briefed POC (X)_5",
+      "page": 0,
+      "rect": [
+        198.72,
+        326.52,
+        209.76,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date5",
+      "label": "6. Start Date_5",
+      "page": 0,
+      "rect": [
+        198.72,
+        377.04,
+        209.76,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status5",
+      "label": "7. Status_5",
+      "page": 0,
+      "rect": [
+        198.72,
+        434.64,
+        209.76,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date5",
+      "label": "8. Target Date_5",
+      "page": 0,
+      "rect": [
+        198.72,
+        630.24,
+        209.76,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date5",
+      "label": "9. Actual Date_5",
+      "page": 0,
+      "rect": [
+        198.72,
+        683.88,
+        209.76,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item6",
+      "label": "3. Item_6",
+      "page": 0,
+      "rect": [
+        211.08,
+        78.84,
+        222.12,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC6",
+      "label": "4. For/POC_6",
+      "page": 0,
+      "rect": [
+        211.08,
+        263.4,
+        222.12,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X6",
+      "label": "5. Briefed POC (X)_6",
+      "page": 0,
+      "rect": [
+        211.08,
+        326.52,
+        222.12,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date6",
+      "label": "6. Start Date_6",
+      "page": 0,
+      "rect": [
+        211.08,
+        377.04,
+        222.12,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status6",
+      "label": "7. Status_6",
+      "page": 0,
+      "rect": [
+        211.08,
+        434.64,
+        222.12,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date6",
+      "label": "8. Target Date_6",
+      "page": 0,
+      "rect": [
+        211.08,
+        630.24,
+        222.12,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date6",
+      "label": "9. Actual Date_6",
+      "page": 0,
+      "rect": [
+        211.08,
+        683.88,
+        222.12,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item7",
+      "label": "3. Item_7",
+      "page": 0,
+      "rect": [
+        223.44,
+        78.84,
+        234.48,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC7",
+      "label": "4. For/POC_7",
+      "page": 0,
+      "rect": [
+        223.44,
+        263.4,
+        234.48,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X7",
+      "label": "5. Briefed POC (X)_7",
+      "page": 0,
+      "rect": [
+        223.44,
+        326.52,
+        234.48,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date7",
+      "label": "6. Start Date_7",
+      "page": 0,
+      "rect": [
+        223.44,
+        377.04,
+        234.48,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status7",
+      "label": "7. Status_7",
+      "page": 0,
+      "rect": [
+        223.44,
+        434.64,
+        234.48,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date7",
+      "label": "8. Target Date_7",
+      "page": 0,
+      "rect": [
+        223.44,
+        630.24,
+        234.48,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date7",
+      "label": "9. Actual Date_7",
+      "page": 0,
+      "rect": [
+        223.44,
+        683.88,
+        234.48,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item8",
+      "label": "3. Item_8",
+      "page": 0,
+      "rect": [
+        235.8,
+        78.84,
+        246.84,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC8",
+      "label": "4. For/POC_8",
+      "page": 0,
+      "rect": [
+        235.8,
+        263.4,
+        246.84,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X8",
+      "label": "5. Briefed POC (X)_8",
+      "page": 0,
+      "rect": [
+        235.8,
+        326.52,
+        246.84,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date8",
+      "label": "6. Start Date_8",
+      "page": 0,
+      "rect": [
+        235.8,
+        377.04,
+        246.84,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status8",
+      "label": "7. Status_8",
+      "page": 0,
+      "rect": [
+        235.8,
+        434.64,
+        246.84,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date8",
+      "label": "8. Target Date_8",
+      "page": 0,
+      "rect": [
+        235.8,
+        630.24,
+        246.84,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date8",
+      "label": "9. Actual Date_8",
+      "page": 0,
+      "rect": [
+        235.8,
+        683.88,
+        246.84,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item9",
+      "label": "3. Item_9",
+      "page": 0,
+      "rect": [
+        248.16,
+        78.84,
+        259.2,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC9",
+      "label": "4. For/POC_9",
+      "page": 0,
+      "rect": [
+        248.16,
+        263.4,
+        259.2,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X9",
+      "label": "5. Briefed POC (X)_9",
+      "page": 0,
+      "rect": [
+        248.16,
+        326.52,
+        259.2,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date9",
+      "label": "6. Start Date_9",
+      "page": 0,
+      "rect": [
+        248.16,
+        377.04,
+        259.2,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status9",
+      "label": "7. Status_9",
+      "page": 0,
+      "rect": [
+        248.16,
+        434.64,
+        259.2,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date9",
+      "label": "8. Target Date_9",
+      "page": 0,
+      "rect": [
+        248.16,
+        630.24,
+        259.2,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date9",
+      "label": "9. Actual Date_9",
+      "page": 0,
+      "rect": [
+        248.16,
+        683.88,
+        259.2,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item10",
+      "label": "3. Item_10",
+      "page": 0,
+      "rect": [
+        260.52,
+        78.84,
+        271.56,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC10",
+      "label": "4. For/POC_10",
+      "page": 0,
+      "rect": [
+        260.52,
+        263.4,
+        271.56,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X10",
+      "label": "5. Briefed POC (X)_10",
+      "page": 0,
+      "rect": [
+        260.52,
+        326.52,
+        271.56,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date10",
+      "label": "6. Start Date_10",
+      "page": 0,
+      "rect": [
+        260.52,
+        377.04,
+        271.56,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status10",
+      "label": "7. Status_10",
+      "page": 0,
+      "rect": [
+        260.52,
+        434.64,
+        271.56,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date10",
+      "label": "8. Target Date_10",
+      "page": 0,
+      "rect": [
+        260.52,
+        630.24,
+        271.56,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date10",
+      "label": "9. Actual Date_10",
+      "page": 0,
+      "rect": [
+        260.52,
+        683.88,
+        271.56,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item11",
+      "label": "3. Item_11",
+      "page": 0,
+      "rect": [
+        272.88,
+        78.84,
+        283.92,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC11",
+      "label": "4. For/POC_11",
+      "page": 0,
+      "rect": [
+        272.88,
+        263.4,
+        283.92,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X11",
+      "label": "5. Briefed POC (X)_11",
+      "page": 0,
+      "rect": [
+        272.88,
+        326.52,
+        283.92,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date11",
+      "label": "6. Start Date_11",
+      "page": 0,
+      "rect": [
+        272.88,
+        377.04,
+        283.92,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status11",
+      "label": "7. Status_11",
+      "page": 0,
+      "rect": [
+        272.88,
+        434.64,
+        283.92,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date11",
+      "label": "8. Target Date_11",
+      "page": 0,
+      "rect": [
+        272.88,
+        630.24,
+        283.92,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date11",
+      "label": "9. Actual Date_11",
+      "page": 0,
+      "rect": [
+        272.88,
+        683.88,
+        283.92,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item12",
+      "label": "3. Item_12",
+      "page": 0,
+      "rect": [
+        285.24,
+        78.84,
+        296.28,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC12",
+      "label": "4. For/POC_12",
+      "page": 0,
+      "rect": [
+        285.24,
+        263.4,
+        296.28,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X12",
+      "label": "5. Briefed POC (X)_12",
+      "page": 0,
+      "rect": [
+        285.24,
+        326.52,
+        296.28,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date12",
+      "label": "6. Start Date_12",
+      "page": 0,
+      "rect": [
+        285.24,
+        377.04,
+        296.28,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status12",
+      "label": "7. Status_12",
+      "page": 0,
+      "rect": [
+        285.24,
+        434.64,
+        296.28,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date12",
+      "label": "8. Target Date_12",
+      "page": 0,
+      "rect": [
+        285.24,
+        630.24,
+        296.28,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date12",
+      "label": "9. Actual Date_12",
+      "page": 0,
+      "rect": [
+        285.24,
+        683.88,
+        296.28,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item13",
+      "label": "3. Item_13",
+      "page": 0,
+      "rect": [
+        297.6,
+        78.84,
+        308.64,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC13",
+      "label": "4. For/POC_13",
+      "page": 0,
+      "rect": [
+        297.6,
+        263.4,
+        308.64,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X13",
+      "label": "5. Briefed POC (X)_13",
+      "page": 0,
+      "rect": [
+        297.6,
+        326.52,
+        308.64,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date13",
+      "label": "6. Start Date_13",
+      "page": 0,
+      "rect": [
+        297.6,
+        377.04,
+        308.64,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status13",
+      "label": "7. Status_13",
+      "page": 0,
+      "rect": [
+        297.6,
+        434.64,
+        308.64,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date13",
+      "label": "8. Target Date_13",
+      "page": 0,
+      "rect": [
+        297.6,
+        630.24,
+        308.64,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date13",
+      "label": "9. Actual Date_13",
+      "page": 0,
+      "rect": [
+        297.6,
+        683.88,
+        308.64,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item14",
+      "label": "3. Item_14",
+      "page": 0,
+      "rect": [
+        309.96,
+        78.84,
+        321.0,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC14",
+      "label": "4. For/POC_14",
+      "page": 0,
+      "rect": [
+        309.96,
+        263.4,
+        321.0,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X14",
+      "label": "5. Briefed POC (X)_14",
+      "page": 0,
+      "rect": [
+        309.96,
+        326.52,
+        321.0,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date14",
+      "label": "6. Start Date_14",
+      "page": 0,
+      "rect": [
+        309.96,
+        377.04,
+        321.0,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status14",
+      "label": "7. Status_14",
+      "page": 0,
+      "rect": [
+        309.96,
+        434.64,
+        321.0,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date14",
+      "label": "8. Target Date_14",
+      "page": 0,
+      "rect": [
+        309.96,
+        630.24,
+        321.0,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date14",
+      "label": "9. Actual Date_14",
+      "page": 0,
+      "rect": [
+        309.96,
+        683.88,
+        321.0,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item15",
+      "label": "3. Item_15",
+      "page": 0,
+      "rect": [
+        322.32,
+        78.84,
+        333.36,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC15",
+      "label": "4. For/POC_15",
+      "page": 0,
+      "rect": [
+        322.32,
+        263.4,
+        333.36,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X15",
+      "label": "5. Briefed POC (X)_15",
+      "page": 0,
+      "rect": [
+        322.32,
+        326.52,
+        333.36,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date15",
+      "label": "6. Start Date_15",
+      "page": 0,
+      "rect": [
+        322.32,
+        377.04,
+        333.36,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status15",
+      "label": "7. Status_15",
+      "page": 0,
+      "rect": [
+        322.32,
+        434.64,
+        333.36,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date15",
+      "label": "8. Target Date_15",
+      "page": 0,
+      "rect": [
+        322.32,
+        630.24,
+        333.36,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date15",
+      "label": "9. Actual Date_15",
+      "page": 0,
+      "rect": [
+        322.32,
+        683.88,
+        333.36,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item16",
+      "label": "3. Item_16",
+      "page": 0,
+      "rect": [
+        334.68,
+        78.84,
+        345.72,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC16",
+      "label": "4. For/POC_16",
+      "page": 0,
+      "rect": [
+        334.68,
+        263.4,
+        345.72,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X16",
+      "label": "5. Briefed POC (X)_16",
+      "page": 0,
+      "rect": [
+        334.68,
+        326.52,
+        345.72,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date16",
+      "label": "6. Start Date_16",
+      "page": 0,
+      "rect": [
+        334.68,
+        377.04,
+        345.72,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status16",
+      "label": "7. Status_16",
+      "page": 0,
+      "rect": [
+        334.68,
+        434.64,
+        345.72,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date16",
+      "label": "8. Target Date_16",
+      "page": 0,
+      "rect": [
+        334.68,
+        630.24,
+        345.72,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date16",
+      "label": "9. Actual Date_16",
+      "page": 0,
+      "rect": [
+        334.68,
+        683.88,
+        345.72,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item17",
+      "label": "3. Item_17",
+      "page": 0,
+      "rect": [
+        347.04,
+        78.84,
+        358.08,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC17",
+      "label": "4. For/POC_17",
+      "page": 0,
+      "rect": [
+        347.04,
+        263.4,
+        358.08,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X17",
+      "label": "5. Briefed POC (X)_17",
+      "page": 0,
+      "rect": [
+        347.04,
+        326.52,
+        358.08,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date17",
+      "label": "6. Start Date_17",
+      "page": 0,
+      "rect": [
+        347.04,
+        377.04,
+        358.08,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status17",
+      "label": "7. Status_17",
+      "page": 0,
+      "rect": [
+        347.04,
+        434.64,
+        358.08,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date17",
+      "label": "8. Target Date_17",
+      "page": 0,
+      "rect": [
+        347.04,
+        630.24,
+        358.08,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date17",
+      "label": "9. Actual Date_17",
+      "page": 0,
+      "rect": [
+        347.04,
+        683.88,
+        358.08,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item18",
+      "label": "3. Item_18",
+      "page": 0,
+      "rect": [
+        359.4,
+        78.84,
+        370.44,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC18",
+      "label": "4. For/POC_18",
+      "page": 0,
+      "rect": [
+        359.4,
+        263.4,
+        370.44,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X18",
+      "label": "5. Briefed POC (X)_18",
+      "page": 0,
+      "rect": [
+        359.4,
+        326.52,
+        370.44,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date18",
+      "label": "6. Start Date_18",
+      "page": 0,
+      "rect": [
+        359.4,
+        377.04,
+        370.44,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status18",
+      "label": "7. Status_18",
+      "page": 0,
+      "rect": [
+        359.4,
+        434.64,
+        370.44,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date18",
+      "label": "8. Target Date_18",
+      "page": 0,
+      "rect": [
+        359.4,
+        630.24,
+        370.44,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date18",
+      "label": "9. Actual Date_18",
+      "page": 0,
+      "rect": [
+        359.4,
+        683.88,
+        370.44,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item19",
+      "label": "3. Item_19",
+      "page": 0,
+      "rect": [
+        371.76,
+        78.84,
+        382.8,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC19",
+      "label": "4. For/POC_19",
+      "page": 0,
+      "rect": [
+        371.76,
+        263.4,
+        382.8,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X19",
+      "label": "5. Briefed POC (X)_19",
+      "page": 0,
+      "rect": [
+        371.76,
+        326.52,
+        382.8,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date19",
+      "label": "6. Start Date_19",
+      "page": 0,
+      "rect": [
+        371.76,
+        377.04,
+        382.8,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status19",
+      "label": "7. Status_19",
+      "page": 0,
+      "rect": [
+        371.76,
+        434.64,
+        382.8,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date19",
+      "label": "8. Target Date_19",
+      "page": 0,
+      "rect": [
+        371.76,
+        630.24,
+        382.8,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date19",
+      "label": "9. Actual Date_19",
+      "page": 0,
+      "rect": [
+        371.76,
+        683.88,
+        382.8,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item20",
+      "label": "3. Item_20",
+      "page": 0,
+      "rect": [
+        384.12,
+        78.84,
+        395.16,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC20",
+      "label": "4. For/POC_20",
+      "page": 0,
+      "rect": [
+        384.12,
+        263.4,
+        395.16,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X20",
+      "label": "5. Briefed POC (X)_20",
+      "page": 0,
+      "rect": [
+        384.12,
+        326.52,
+        395.16,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date20",
+      "label": "6. Start Date_20",
+      "page": 0,
+      "rect": [
+        384.12,
+        377.04,
+        395.16,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status20",
+      "label": "7. Status_20",
+      "page": 0,
+      "rect": [
+        384.12,
+        434.64,
+        395.16,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date20",
+      "label": "8. Target Date_20",
+      "page": 0,
+      "rect": [
+        384.12,
+        630.24,
+        395.16,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date20",
+      "label": "9. Actual Date_20",
+      "page": 0,
+      "rect": [
+        384.12,
+        683.88,
+        395.16,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item21",
+      "label": "3. Item_21",
+      "page": 0,
+      "rect": [
+        396.48,
+        78.84,
+        407.52,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC21",
+      "label": "4. For/POC_21",
+      "page": 0,
+      "rect": [
+        396.48,
+        263.4,
+        407.52,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X21",
+      "label": "5. Briefed POC (X)_21",
+      "page": 0,
+      "rect": [
+        396.48,
+        326.52,
+        407.52,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date21",
+      "label": "6. Start Date_21",
+      "page": 0,
+      "rect": [
+        396.48,
+        377.04,
+        407.52,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status21",
+      "label": "7. Status_21",
+      "page": 0,
+      "rect": [
+        396.48,
+        434.64,
+        407.52,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date21",
+      "label": "8. Target Date_21",
+      "page": 0,
+      "rect": [
+        396.48,
+        630.24,
+        407.52,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date21",
+      "label": "9. Actual Date_21",
+      "page": 0,
+      "rect": [
+        396.48,
+        683.88,
+        407.52,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item22",
+      "label": "3. Item_22",
+      "page": 0,
+      "rect": [
+        408.84,
+        78.84,
+        419.88,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC22",
+      "label": "4. For/POC_22",
+      "page": 0,
+      "rect": [
+        408.84,
+        263.4,
+        419.88,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X22",
+      "label": "5. Briefed POC (X)_22",
+      "page": 0,
+      "rect": [
+        408.84,
+        326.52,
+        419.88,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date22",
+      "label": "6. Start Date_22",
+      "page": 0,
+      "rect": [
+        408.84,
+        377.04,
+        419.88,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status22",
+      "label": "7. Status_22",
+      "page": 0,
+      "rect": [
+        408.84,
+        434.64,
+        419.88,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date22",
+      "label": "8. Target Date_22",
+      "page": 0,
+      "rect": [
+        408.84,
+        630.24,
+        419.88,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date22",
+      "label": "9. Actual Date_22",
+      "page": 0,
+      "rect": [
+        408.84,
+        683.88,
+        419.88,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item23",
+      "label": "3. Item_23",
+      "page": 0,
+      "rect": [
+        421.2,
+        78.84,
+        432.24,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC23",
+      "label": "4. For/POC_23",
+      "page": 0,
+      "rect": [
+        421.2,
+        263.4,
+        432.24,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X23",
+      "label": "5. Briefed POC (X)_23",
+      "page": 0,
+      "rect": [
+        421.2,
+        326.52,
+        432.24,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date23",
+      "label": "6. Start Date_23",
+      "page": 0,
+      "rect": [
+        421.2,
+        377.04,
+        432.24,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status23",
+      "label": "7. Status_23",
+      "page": 0,
+      "rect": [
+        421.2,
+        434.64,
+        432.24,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date23",
+      "label": "8. Target Date_23",
+      "page": 0,
+      "rect": [
+        421.2,
+        630.24,
+        432.24,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date23",
+      "label": "9. Actual Date_23",
+      "page": 0,
+      "rect": [
+        421.2,
+        683.88,
+        432.24,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item24",
+      "label": "3. Item_24",
+      "page": 0,
+      "rect": [
+        433.56,
+        78.84,
+        444.6,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC24",
+      "label": "4. For/POC_24",
+      "page": 0,
+      "rect": [
+        433.56,
+        263.4,
+        444.6,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X24",
+      "label": "5. Briefed POC (X)_24",
+      "page": 0,
+      "rect": [
+        433.56,
+        326.52,
+        444.6,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date24",
+      "label": "6. Start Date_24",
+      "page": 0,
+      "rect": [
+        433.56,
+        377.04,
+        444.6,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status24",
+      "label": "7. Status_24",
+      "page": 0,
+      "rect": [
+        433.56,
+        434.64,
+        444.6,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date24",
+      "label": "8. Target Date_24",
+      "page": 0,
+      "rect": [
+        433.56,
+        630.24,
+        444.6,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date24",
+      "label": "9. Actual Date_24",
+      "page": 0,
+      "rect": [
+        433.56,
+        683.88,
+        444.6,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item25",
+      "label": "3. Item_25",
+      "page": 0,
+      "rect": [
+        445.92,
+        78.84,
+        456.96,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC25",
+      "label": "4. For/POC_25",
+      "page": 0,
+      "rect": [
+        445.92,
+        263.4,
+        456.96,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X25",
+      "label": "5. Briefed POC (X)_25",
+      "page": 0,
+      "rect": [
+        445.92,
+        326.52,
+        456.96,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date25",
+      "label": "6. Start Date_25",
+      "page": 0,
+      "rect": [
+        445.92,
+        377.04,
+        456.96,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status25",
+      "label": "7. Status_25",
+      "page": 0,
+      "rect": [
+        445.92,
+        434.64,
+        456.96,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date25",
+      "label": "8. Target Date_25",
+      "page": 0,
+      "rect": [
+        445.92,
+        630.24,
+        456.96,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date25",
+      "label": "9. Actual Date_25",
+      "page": 0,
+      "rect": [
+        445.92,
+        683.88,
+        456.96,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item26",
+      "label": "3. Item_26",
+      "page": 0,
+      "rect": [
+        458.28,
+        78.84,
+        469.32,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC26",
+      "label": "4. For/POC_26",
+      "page": 0,
+      "rect": [
+        458.28,
+        263.4,
+        469.32,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X26",
+      "label": "5. Briefed POC (X)_26",
+      "page": 0,
+      "rect": [
+        458.28,
+        326.52,
+        469.32,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date26",
+      "label": "6. Start Date_26",
+      "page": 0,
+      "rect": [
+        458.28,
+        377.04,
+        469.32,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status26",
+      "label": "7. Status_26",
+      "page": 0,
+      "rect": [
+        458.28,
+        434.64,
+        469.32,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date26",
+      "label": "8. Target Date_26",
+      "page": 0,
+      "rect": [
+        458.28,
+        630.24,
+        469.32,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date26",
+      "label": "9. Actual Date_26",
+      "page": 0,
+      "rect": [
+        458.28,
+        683.88,
+        469.32,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item27",
+      "label": "3. Item_27",
+      "page": 0,
+      "rect": [
+        470.76,
+        78.96,
+        482.4,
+        261.72
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC27",
+      "label": "4. For/POC_27",
+      "page": 0,
+      "rect": [
+        470.76,
+        263.52,
+        482.4,
+        324.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X27",
+      "label": "5. Briefed POC (X)_27",
+      "page": 0,
+      "rect": [
+        470.76,
+        326.64,
+        482.4,
+        375.36
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date27",
+      "label": "6. Start Date_27",
+      "page": 0,
+      "rect": [
+        470.76,
+        377.16,
+        482.4,
+        432.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status27",
+      "label": "7. Status_27",
+      "page": 0,
+      "rect": [
+        470.76,
+        434.76,
+        482.4,
+        628.56
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date27",
+      "label": "8. Target Date_27",
+      "page": 0,
+      "rect": [
+        470.76,
+        630.36,
+        482.4,
+        682.2
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date27",
+      "label": "9. Actual Date_27",
+      "page": 0,
+      "rect": [
+        470.76,
+        684.0,
+        482.4,
+        731.88
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item28",
+      "label": "3. Item_28",
+      "page": 0,
+      "rect": [
+        483.84,
+        78.96,
+        495.48,
+        261.72
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC28",
+      "label": "4. For/POC_28",
+      "page": 0,
+      "rect": [
+        483.84,
+        263.52,
+        495.48,
+        324.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X28",
+      "label": "5. Briefed POC (X)_28",
+      "page": 0,
+      "rect": [
+        483.84,
+        326.64,
+        495.48,
+        375.36
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date28",
+      "label": "6. Start Date_28",
+      "page": 0,
+      "rect": [
+        483.84,
+        377.16,
+        495.48,
+        432.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status28",
+      "label": "7. Status_28",
+      "page": 0,
+      "rect": [
+        483.84,
+        434.76,
+        495.48,
+        628.56
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date28",
+      "label": "8. Target Date_28",
+      "page": 0,
+      "rect": [
+        483.84,
+        630.36,
+        495.48,
+        682.2
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date28",
+      "label": "9. Actual Date_28",
+      "page": 0,
+      "rect": [
+        483.84,
+        684.0,
+        495.48,
+        731.88
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item29",
+      "label": "3. Item_29",
+      "page": 0,
+      "rect": [
+        496.92,
+        78.96,
+        508.56,
+        261.72
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC29",
+      "label": "4. For/POC_29",
+      "page": 0,
+      "rect": [
+        496.92,
+        263.52,
+        508.56,
+        324.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X29",
+      "label": "5. Briefed POC (X)_29",
+      "page": 0,
+      "rect": [
+        496.92,
+        326.64,
+        508.56,
+        375.36
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date29",
+      "label": "6. Start Date_29",
+      "page": 0,
+      "rect": [
+        496.92,
+        377.16,
+        508.56,
+        432.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status29",
+      "label": "7. Status_29",
+      "page": 0,
+      "rect": [
+        496.92,
+        434.76,
+        508.56,
+        628.56
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date29",
+      "label": "8. Target Date_29",
+      "page": 0,
+      "rect": [
+        496.92,
+        630.36,
+        508.56,
+        682.2
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date29",
+      "label": "9. Actual Date_29",
+      "page": 0,
+      "rect": [
+        496.92,
+        684.0,
+        508.56,
+        731.88
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item30",
+      "label": "3. Item_30",
+      "page": 0,
+      "rect": [
+        509.88,
+        78.84,
+        520.92,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC30",
+      "label": "4. For/POC_30",
+      "page": 0,
+      "rect": [
+        509.88,
+        263.4,
+        520.92,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X30",
+      "label": "5. Briefed POC (X)_30",
+      "page": 0,
+      "rect": [
+        509.88,
+        326.52,
+        520.92,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date30",
+      "label": "6. Start Date_30",
+      "page": 0,
+      "rect": [
+        509.88,
+        377.04,
+        520.92,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status30",
+      "label": "7. Status_30",
+      "page": 0,
+      "rect": [
+        509.88,
+        434.64,
+        520.92,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date30",
+      "label": "8. Target Date_30",
+      "page": 0,
+      "rect": [
+        509.88,
+        630.24,
+        520.92,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date30",
+      "label": "9. Actual Date_30",
+      "page": 0,
+      "rect": [
+        509.88,
+        683.88,
+        520.92,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item31",
+      "label": "3. Item_31",
+      "page": 0,
+      "rect": [
+        522.24,
+        78.84,
+        533.28,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC31",
+      "label": "4. For/POC_31",
+      "page": 0,
+      "rect": [
+        522.24,
+        263.4,
+        533.28,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X31",
+      "label": "5. Briefed POC (X)_31",
+      "page": 0,
+      "rect": [
+        522.24,
+        326.52,
+        533.28,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date31",
+      "label": "6. Start Date_31",
+      "page": 0,
+      "rect": [
+        522.24,
+        377.04,
+        533.28,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status31",
+      "label": "7. Status_31",
+      "page": 0,
+      "rect": [
+        522.24,
+        434.64,
+        533.28,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date31",
+      "label": "8. Target Date_31",
+      "page": 0,
+      "rect": [
+        522.24,
+        630.24,
+        533.28,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date31",
+      "label": "9. Actual Date_31",
+      "page": 0,
+      "rect": [
+        522.24,
+        683.88,
+        533.28,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item32",
+      "label": "3. Item_32",
+      "page": 0,
+      "rect": [
+        534.6,
+        78.84,
+        545.64,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC32",
+      "label": "4. For/POC_32",
+      "page": 0,
+      "rect": [
+        534.6,
+        263.4,
+        545.64,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X32",
+      "label": "5. Briefed POC (X)_32",
+      "page": 0,
+      "rect": [
+        534.6,
+        326.52,
+        545.64,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date32",
+      "label": "6. Start Date_32",
+      "page": 0,
+      "rect": [
+        534.6,
+        377.04,
+        545.64,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status32",
+      "label": "7. Status_32",
+      "page": 0,
+      "rect": [
+        534.6,
+        434.64,
+        545.64,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date32",
+      "label": "8. Target Date_32",
+      "page": 0,
+      "rect": [
+        534.6,
+        630.24,
+        545.64,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date32",
+      "label": "9. Actual Date_32",
+      "page": 0,
+      "rect": [
+        534.6,
+        683.88,
+        545.64,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item33",
+      "label": "3. Item_33",
+      "page": 0,
+      "rect": [
+        546.96,
+        78.84,
+        558.0,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC33",
+      "label": "4. For/POC_33",
+      "page": 0,
+      "rect": [
+        546.96,
+        263.4,
+        558.0,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X33",
+      "label": "5. Briefed POC (X)_33",
+      "page": 0,
+      "rect": [
+        546.96,
+        326.52,
+        558.0,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date33",
+      "label": "6. Start Date_33",
+      "page": 0,
+      "rect": [
+        546.96,
+        377.04,
+        558.0,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status33",
+      "label": "7. Status_33",
+      "page": 0,
+      "rect": [
+        546.96,
+        434.64,
+        558.0,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date33",
+      "label": "8. Target Date_33",
+      "page": 0,
+      "rect": [
+        546.96,
+        630.24,
+        558.0,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date33",
+      "label": "9. Actual Date_33",
+      "page": 0,
+      "rect": [
+        546.96,
+        683.88,
+        558.0,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Item34",
+      "label": "3. Item_34",
+      "page": 0,
+      "rect": [
+        559.32,
+        78.84,
+        570.36,
+        261.84
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 ForPOC34",
+      "label": "4. For/POC_34",
+      "page": 0,
+      "rect": [
+        559.32,
+        263.4,
+        570.36,
+        324.96
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Briefed POC X34",
+      "label": "5. Briefed POC (X)_34",
+      "page": 0,
+      "rect": [
+        559.32,
+        326.52,
+        570.36,
+        375.48
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Start Date34",
+      "label": "6. Start Date_34",
+      "page": 0,
+      "rect": [
+        559.32,
+        377.04,
+        570.36,
+        433.08
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Status34",
+      "label": "7. Status_34",
+      "page": 0,
+      "rect": [
+        559.32,
+        434.64,
+        570.36,
+        628.68
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Target Date34",
+      "label": "8. Target Date_34",
+      "page": 0,
+      "rect": [
+        559.32,
+        630.24,
+        570.36,
+        682.32
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Actual Date34",
+      "label": "9. Actual Date_34",
+      "page": 0,
+      "rect": [
+        559.32,
+        683.88,
+        570.36,
+        732.0
+      ],
+      "rotation": 90,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+// FCC ULS radio-service keys: DOC-280196A1 and DA-06-2618A1.
+export const licenseServices=['Public Safety','Business / Industrial','Commercial / SMR','Amateur','Other / Unknown'] as const;
+export function licenseService(code:string){const c=code.trim().toUpperCase();if(['HA','HV'].includes(c))return 'Amateur';if(['PW','YW','GE','YE','GP','YP','GF','YF','PA','SG','SY','SL','QM','MW'].includes(c))return 'Public Safety';if(['IG','YG','GB','YB','GU','YU','GI','YI','GO','YO','GJ','YJ','IK','YK'].includes(c))return 'Business / Industrial';if(['GM','GL','GX','YX','GS','YS','YC','YD','NC'].includes(c))return 'Commercial / SMR';return 'Other / Unknown';}

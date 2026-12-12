@@ -1,0 +1,95 @@
+name: Build desktop installers
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: pnpm/action-setup@v4
+        with:
+          version: '11.25.0'
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm run check
+      - run: pnpm test
+  package:
+    needs: test
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: macos-15
+            platform: mac
+            arch: arm64
+          - os: macos-15-intel
+            platform: mac
+            arch: x64
+          - os: windows-latest
+            platform: win
+            arch: x64
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: pnpm/action-setup@v4
+        with:
+          version: '11.25.0'
+      - run: pnpm install --frozen-lockfile
+      - name: Install reviewed public FCC snapshot if published
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p local-data
+          if gh release view fcc-data-2026-12-09 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release download fcc-data-2026-12-09 --repo "$GITHUB_REPOSITORY" --pattern 'fcc-index.zip' --pattern 'fcc-index.zip.sha256' --dir local-data
+            node scripts/install-fcc-release.mjs
+          else
+            echo '::warning::No FCC data release found; this build supports imported/saved sites but has no installed FCC snapshot.'
+          fi
+      - run: pnpm run build:public
+      - run: pnpm exec electron-builder --config desktop/builder.cjs --${{ matrix.platform }} --${{ matrix.arch }}
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      - name: Packaged app startup check
+        run: node scripts/desktop-smoke.mjs ${{ matrix.platform }} ${{ matrix.arch }}
+      - name: Installer checksums
+        run: node scripts/release-checksums.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ICS-Workbook-${{ matrix.platform }}-${{ matrix.arch }}
+          path: |
+            release/*.dmg
+            release/*.zip
+            release/*.exe
+            release/*.sha256
+            release/smoke-result.json
+          if-no-files-found: error
+  draft-release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: release-assets
+          merge-multiple: true
+      - name: Create reviewable prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh release create "$GITHUB_REF_NAME" --draft --prerelease --title "ICS Workbook $GITHUB_REF_NAME — preview" --notes-file docs/release-notes.md release-assets/*.dmg release-assets/*.zip release-assets/*.exe release-assets/*.sha256

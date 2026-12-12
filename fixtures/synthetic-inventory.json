@@ -1,0 +1,34 @@
+[
+  {
+    "name": "SYNTHETIC simplex",
+    "rxMHz": "150.100000",
+    "txMHz": "150.100000",
+    "configuration": "simplex",
+    "mode": "A",
+    "rxBandwidthHz": 12500,
+    "txBandwidthHz": 12500,
+    "rxWidth": "N",
+    "txWidth": "N",
+    "remarks": "ARITHMETIC TEST DATA ONLY"
+  },
+  {
+    "name": "SYNTHETIC repeater",
+    "rxMHz": "155.100000",
+    "txMHz": "150.100000",
+    "inputMHz": "150.100000",
+    "outputMHz": "155.100000",
+    "configuration": "repeater",
+    "mode": "D",
+    "rxTone": "NAC 293",
+    "txTone": "NAC 293",
+    "remarks": "ARITHMETIC TEST DATA ONLY"
+  },
+  {
+    "name": "SYNTHETIC trunked",
+    "system": "TEST SYSTEM",
+    "talkgroup": "123",
+    "configuration": "trunked",
+    "mode": "D",
+    "remarks": "Missing carrier intentionally"
+  }
+]

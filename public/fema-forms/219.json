@@ -1,0 +1,16 @@
+{
+  "id": "219",
+  "title": "T-Card Instructions",
+  "url": "https://training.fema.gov/EMIWeb/IS/ICSResource/assets/ICS%20Forms//ICS%20Form%20219%2C%20T-Card%20Instructions%20%28v3%29.pdf",
+  "file": "/fema-forms/219.pdf",
+  "sha256": "1bc77e5d52f6a8cf2a0bef46ca49b564ff94628831c012b0b46382720518a66c",
+  "pages": [
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": " \n \n \n \n \n \n    \n    \n     \n \n      \n   \n   \n  \n  \n \n     \n   \n   \n \n       \n   \n   \n \n        \n      \n     \n     \n     \n      \n     \n      \n  \n \n    \n    \n    \n  \n    \n    \n    \n    \n \n  \nICS 219\n \nResource Status Card (T-Card)\n \nPurpose. Resource Status Cards (ICS 219) are also known as \u201cT-Cards,\u201d and are used by the Resources Unit to record \nstatus and location information on resources, transportation, and support vehicles and personnel. These cards provide a \nvisual display of the status and location of resources assigned to the incident. \nPreparation. Information to be placed on the cards may be obtained from several sources including, but not limited to: \n\u2022\t Incident Briefing (ICS 201). \n\u2022\t Incident Check-In List (ICS 211). \n\u2022\t General Message (ICS 213). \n\u2022\t Agency-supplied information or electronic resource management systems. \nDistribution. ICS 219s are displayed in resource status or \u201cT-Card\u201d racks where they can be easily viewed, retrieved, \nupdated, and rearranged. The Resources Unit typically maintains cards for resources assigned to an incident until \ndemobilization. At demobilization, all cards should be turned in to the Documentation Unit. \nNotes. There are eight different status cards (see list below) and a header card, to be printed front -to-back on cardstock. \nEach card is printed on a different color of cardstock and used for a different resource category/kind/type. The format and \ncontent of information on each card varies depending upon the intended use of the card. \n\u2022\t 219-1: Header Card \u2013 Gray (used only as label cards for T-Card racks) \n\u2022\t 219-2: Crew/Team Card \u2013 Green \n\u2022\t 219-3: Engine Card \u2013 Rose \n\u2022\t 219-4: Helicopter Card \u2013 Blue \n\u2022\t 219-5: Personnel Card \u2013 White \n\u2022\t 219-6: Fixed-Wing Card \u2013 Orange \n\u2022\t 219-7: Equipment Card \u2013 Yellow \n\u2022\t 219-8: Miscellaneous Equipment/Task Force Card \u2013 Tan \n\u2022\t 219-10:  Generic Card \u2013 Light Purple \nAcronyms. Abbreviations utilized on the cards are listed below: \n\u2022\t AOV: Agency-owned vehicle \n\u2022\t ETA: Estimated time of arrival \n\u2022\t ETD:  Estimated time of departure \n\u2022\t ETR: Estimated time of return \n\u2022\t O/S Mech: Out-of-service for mechanical reasons \n\u2022\t O/S Pers: Out-of-service for personnel reasons \n\u2022\t O/S Rest: Out-of-service for rest/recuperation purposes/guidelines, or due to operating time limits/policies for pilots, \noperators, drivers, equipment, or aircraft \n\u2022\t POV:  Privately owned vehicle "
+    }
+  ],
+  "fields": []
+}

@@ -1,0 +1,3 @@
+import {readFile} from 'node:fs/promises';import {createHash} from 'node:crypto';import {spawnSync} from 'node:child_process';
+const bytes=await readFile('local-data/fcc-index.zip'),expected=(await readFile('local-data/fcc-index.zip.sha256','utf8')).split(/\s/)[0];if(createHash('sha256').update(bytes).digest('hex')!==expected)throw Error('FCC asset checksum mismatch');
+const result=process.platform==='win32'?spawnSync('powershell',['-NoProfile','-Command','Expand-Archive -LiteralPath local-data/fcc-index.zip -DestinationPath local-data -Force'],{stdio:'inherit'}):spawnSync('unzip',['-q','-o','local-data/fcc-index.zip','-d','local-data'],{stdio:'inherit'});if(result.status!==0)throw Error('FCC asset extraction failed');

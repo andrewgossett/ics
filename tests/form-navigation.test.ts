@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {formLinks,sidebarNavigation,formIdForKey,compareFormIds} from '../src/form-navigation';
+import {processSteps,processNavigation} from '../src/process-navigation';
+import {newPlan} from '../src/model';
+import {selectFEMAForm} from '../src/fema-ui';
+import {chooseStartPath} from '../src/start-ui';
+test('sidebar includes native and FEMA forms in numeric and suffix order',()=>{const ids=formLinks.map(f=>f.id);assert(ids.indexOf('205')<ids.indexOf('205A'));assert(ids.indexOf('214')<ids.indexOf('217'));assert(ids.indexOf('219-2')<ids.indexOf('219-10'));assert.equal(ids.at(-1),'309');assert.equal(new Set(formLinks.map(f=>f.key)).size,ids.length);const html=sidebarNavigation('fema','204',3);assert.match(html,/data-fema-kind="204" class="active" aria-current="page"/);assert.match(html,/data-form-catalog/);});
+test('both breadcrumb paths sort forms numerically and finish with review',()=>{for(const comm of [true,false]){const steps=processSteps(comm),ids=steps.flatMap(s=>formIdForKey(s.key)?[formIdForKey(s.key)!]:[]);assert.deepEqual(ids,[...ids].sort(compareFormIds));assert.equal(steps[0].key,'details');assert.deepEqual(steps.slice(-2).map(s=>s.key),['alerts','packet']);}});
+test('optional form breadcrumbs insert at the correct numeric position',()=>{const p=newPlan();chooseStartPath('incident');selectFEMAForm(p,'210');const html=processNavigation(p,'fema',true);assert.match(html,/Back: 208 Safety/);assert.match(html,/Next: 211 Check-in/);selectFEMAForm(p,'203');assert.match(processNavigation(p,'fema',true),/Next: 204 Assignments/);});
+test('additional forms and T-cards are collapsed unless they contain the active form',()=>{const html=sidebarNavigation('plan',undefined,0);assert.match(html,/<details class="sidebar-extra" ><summary>Additional ICS forms/);assert.match(html,/<details class="sidebar-extra" ><summary>T-cards/);assert.match(sidebarNavigation('fema','219-2',0),/<details class="sidebar-extra" open><summary>T-cards/);});

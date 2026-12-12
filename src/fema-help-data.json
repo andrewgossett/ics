@@ -1,0 +1,1041 @@
+{
+  "202": [
+    {
+      "number": "1",
+      "text": "Incident Name Enter the name assigned to the incident. If needed, an incident number can be added.",
+      "page": 1
+    },
+    {
+      "number": "2",
+      "text": "Operational Period Enter the start date (month/day/year) and time (using the 24-hour • Date and Time From clock) and end date and time for the operational period to which the form applies. • Date and Time To",
+      "page": 1
+    },
+    {
+      "number": "3",
+      "text": "Objective(s) Enter clear, concise statements of the objectives for managing the response. Ideally, these objectives will be listed in priority order. These objectives are for the incident response for this operational period as well as for the duration of the incident. Include alternative and/or specific tactical objectives as applicable. Objectives should follow the SMART model or a similar approach: Specific – Is the wording precise and unambiguous? Measurable – How will achievements be measured? Action-oriented – Is an action verb used to describe expected accomplishments? Realistic – Is the outcome achievable with given available resources? Time-sensitive – What is the timeframe?",
+      "page": 1
+    },
+    {
+      "number": "4",
+      "text": "Operational Period Command Enter command emphasis for the operational period, which may Emphasis include tactical priorities or a general weather forecast for the operational period. It may be a sequence of events or order of events to address. This is not a narrative on the objectives, but a discussion about where to place emphasis if there are needs to prioritize based on the Incident Commander’s or Unified Command’s direction. Examples: Be aware of falling debris, secondary explosions, etc. General Situational Awareness General situational awareness may include a weather forecast, incident conditions, and/or a general safety message. If a safety message is included here, it should be reviewed by the Safety Officer to ensure it is in alignment with the Safety Message/Plan (ICS 208).",
+      "page": 1
+    },
+    {
+      "number": "5",
+      "text": "Site Safety Plan Required? Safety Officer should check whether or not a site safety plan is Yes  No  required for this incident. Approved Site Safety Plan(s) Enter the location of the approved Site Safety Plan(s). Located At",
+      "page": 1
+    },
+    {
+      "number": "6",
+      "text": "Incident Action Plan (the items Check appropriate forms and list other relevant documents that are checked below are included in included in the IAP. this Incident Action Plan):  ICS 203 – Organization Assignment List  ICS 203  ICS 204 – Assignment List  ICS 204  ICS 205 – Incident Radio Communications Plan  ICS 205  ICS 205A – Communications List  ICS 205A  ICS 206 – Medical Plan  ICS 206  ICS 207 – Incident Organization Chart  ICS 207  ICS 208 – Safety Message/Plan  ICS 208  Map/Chart  Weather Forecast/ Tides/Currents Other Attachments:",
+      "page": 2
+    },
+    {
+      "number": "7",
+      "text": "Prepared by Enter the name, ICS position, and signature of the person preparing • Name the form. Enter date (month/day/year) and time prepared (24-hour clock). • Position/Title • Signature",
+      "page": 2
+    },
+    {
+      "number": "8",
+      "text": "Approved by Incident In the case of a Unified Command, one IC may approve the ICS 202. Commander If additional IC signatures are used, attach a blank page. • Name • Signature • Date/Time",
+      "page": 2
+    }
+  ],
+  "203": [
+    {
+      "number": "1",
+      "text": "Incident Name Enter the name assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "2",
+      "text": "Operational Period Enter the start date (month/day/year) and time (using the 24-hour clock) • Date and Time From and end date and time for the operational period to which the form applies. • Date and Time To",
+      "page": 1
+    },
+    {
+      "number": "3",
+      "text": "Incident Commander(s) Enter the names of the Incident Commander(s) and Command Staff. and Command Staff Label Assistants to Command Staff as such (for example, “Assistant • IC/UCs Safety Officer”). • Deputy For all individuals, use at least the first initial and last name. • Safety Officer For Unified Command, also include agency names. • Public Information Officer • Liaison Officer",
+      "page": 1
+    },
+    {
+      "number": "4",
+      "text": "Agency/Organization Enter the agency/organization names and the names of their Representatives representatives. For all individuals, use at least the first initial and last • Agency/Organization name. • Name",
+      "page": 1
+    },
+    {
+      "number": "5",
+      "text": "Planning Section Enter the name of the Planning Section Chief, Deputy, and Unit Leaders • Chief after each position title. List Technical Specialists with an indication of • Deputy specialty. • Resources Unit If there is a shift change during the specified operational period, list both • Situation Unit names, separated by a slash. • Documentation Unit For all individuals, use at least the first initial and last name. • Demobilization Unit • Technical Specialists",
+      "page": 1
+    },
+    {
+      "number": "6",
+      "text": "Logistics Section Enter the name of the Logistics Section Chief, Deputy, Branch Directors, • Chief and Unit Leaders after each position title. • Deputy If there is a shift change during the specified operational period, list both Support Branch names, separated by a slash. • Director For all individuals, use at least the first initial and last name. • Supply Unit • Facilities Unit • Ground Support Unit Service Branch • Director • Communications Unit • Medical Unit • Food Unit",
+      "page": 2
+    },
+    {
+      "number": "7",
+      "text": "Operations Section Enter the name of the Operations Section Chief, Deputy, Branch • Chief Director(s), Deputies, and personnel staffing each of the listed positions. • Deputy For Divisions/Groups, enter the Division/Group identifier in the left column and the individual’s name in the right column. • Staging Area Branches and Divisions/Groups may be named for functionality or by Branch geography. For Divisions/Groups, indicate Division/Group Supervisor. • Branch Director Use an additional page if more than three Branches are activated. • Deputy If there is a shift change during the specified operational period, list both • Division/Group names, separated by a slash. Air Operations Branch For all individuals, use at least the first initial and last name. • Air Operations Branch Director",
+      "page": 2
+    },
+    {
+      "number": "8",
+      "text": "Finance/Administration Enter the name of the Finance/Administration Section Chief, Deputy, and Section Unit Leaders after each position title. • Chief If there is a shift change during the specified operational period, list both • Deputy names, separated by a slash. • Time Unit For all individuals, use at least the first initial and last name. • Procurement Unit • Compensation/Claims Unit • Cost Unit",
+      "page": 2
+    },
+    {
+      "number": "9",
+      "text": "Prepared by Enter the name, ICS position, and signature of the person preparing the • Name form. Enter date (month/day/year) and time prepared (24-hour clock). • Position/Title • Signature • Date/Time",
+      "page": 2
+    }
+  ],
+  "201": [
+    {
+      "number": "1",
+      "text": "Incident Name Enter the name assigned to the incident.",
+      "page": 4
+    },
+    {
+      "number": "2",
+      "text": "Incident Number Enter the number assigned to the incident.",
+      "page": 4
+    },
+    {
+      "number": "3",
+      "text": "Date/Time Initiated Enter date initiated (month/day/year) and time initiated (using the 24- • Date, Time hour clock).",
+      "page": 4
+    },
+    {
+      "number": "4",
+      "text": "Map/Sketch (include sketch, Show perimeter and other graphics depicting situational status, showing the total area of resource assignments, incident facilities, and other special information operations, the incident on a map/sketch or with attached maps. Utilize commonly accepted site/area, impacted and ICS map symbology. threatened areas, overflight If specific geospatial reference points are needed about the incident’s results, trajectories, impacted location or area outside the ICS organization at the incident, that shorelines, or other graphics information should be submitted on the Incident Status Summary (ICS depicting situational status and 209). resource assignment) North should be at the top of page unless noted otherwise.",
+      "page": 4
+    },
+    {
+      "number": "5",
+      "text": "Situation Summary and Self-explanatory. Health and Safety Briefing (for briefings or transfer of command): Recognize potential incident Health and Safety Hazards and develop necessary measures (remove hazard, provide personal protective equipment, warn people of the hazard) to protect responders from those hazards.",
+      "page": 4
+    },
+    {
+      "number": "6",
+      "text": "Prepared by Enter the name, ICS position/title, and signature of the person • Name preparing the form. Enter date (month/day/year) and time prepared (24-hour clock). • Position/Title • Signature • Date/Time",
+      "page": 4
+    },
+    {
+      "number": "7",
+      "text": "Current and Planned Enter the objectives used on the incident and note any specific problem Objectives areas.",
+      "page": 4
+    },
+    {
+      "number": "8",
+      "text": "Current and Planned Actions, Enter the current and planned actions, strategies, and tactics and time Strategies, and Tactics they may or did occur to attain the objectives. If additional pages are • Time needed, use a blank sheet or another ICS 201 (Page 2), and adjust page numbers accordingly. • Actions",
+      "page": 5
+    },
+    {
+      "number": "9",
+      "text": "Current Organization (fill in • Enter on the organization chart the names of the individuals additional organization as assigned to each position. appropriate) • Modify the chart as necessary, and add any lines/spaces needed for • Incident Commander(s) Command Staff Assistants, Agency Representatives, and the • Liaison Officer organization of each of the General Staff Sections. • Safety Officer • If Unified Command is being used, split the Incident Commander • Public Information Officer box. • Planning Section Chief • Indicate agency for each of the Incident Commanders listed if • Operations Section Chief Unified Command is being used. • Finance/Administration Section Chief • Logistics Section Chief",
+      "page": 5
+    },
+    {
+      "number": "10",
+      "text": "Resource Summary Enter the following information about the resources allocated to the incident. If additional pages are needed, use a blank sheet or another ICS 201 (Page 4), and adjust page numbers accordingly. • Resource Enter the number and appropriate category, kind, or type of resource ordered. • Resource Identifier Enter the relevant agency designator and/or resource designator (if any). • Date/Time Ordered Enter the date (month/day/year) and time (24-hour clock) the resource was ordered. • ETA Enter the estimated time of arrival (ETA) to the incident (use 24-hour clock). • Arrived Enter an “X” or a checkmark upon arrival to the incident. • Notes (location/ Enter notes such as the assigned location of the resource and/or the assignment/status) actual assignment and status.",
+      "page": 5
+    }
+  ],
+  "215": [
+    {
+      "number": "1",
+      "text": "Incident Name Enter the name assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "2",
+      "text": "Operational Period Enter the start date (month/day/year) and time (using the 24-hour clock) • Date and Time From and end date and time for the operational period to which the form applies. • Date and Time To",
+      "page": 1
+    },
+    {
+      "number": "3",
+      "text": "Branch Enter the Branch of the work assignment for the resources.",
+      "page": 1
+    },
+    {
+      "number": "4",
+      "text": "Division, Group, or Other Enter the Division, Group, or other location (e.g., Staging Area) of the work assignment for the resources.",
+      "page": 1
+    },
+    {
+      "number": "5",
+      "text": "Work Assignment & Enter the specific work assignments given to each of the Divisions/Groups Special Instructions and any special instructions, as required.",
+      "page": 1
+    },
+    {
+      "number": "6",
+      "text": "Resources Complete resource headings for category, kind, and type as appropriate for the incident. The use of a slash indicates a single resource in the upper portion of the slash and a Strike Team or Task Force in the bottom portion of the slash. • Required Enter, for the appropriate resources, the number of resources by type (engine, squad car, Advanced Life Support ambulance, etc.) required to perform the work assignment. • Have Enter, for the appropriate resources, the number of resources by type (engines, crew, etc.) available to perform the work assignment. • Need Enter the number of resources needed by subtracting the number in the “Have” row from the number in the “Required” row.",
+      "page": 1
+    },
+    {
+      "number": "7",
+      "text": "Overhead Position(s) List any supervisory and nonsupervisory ICS position(s) not directly assigned to a previously identified resource (e.g., Division/Group Supervisor, Assistant Safety Officer, Technical Specialist, etc.).",
+      "page": 1
+    },
+    {
+      "number": "8",
+      "text": "Special Equipment & List special equipment and supplies, including aviation support, used or Supplies needed. This may be a useful place to monitor span of control.",
+      "page": 1
+    },
+    {
+      "number": "9",
+      "text": "Reporting Location Enter the specific location where the resources are to report (Staging Area, location at incident, etc.).",
+      "page": 1
+    },
+    {
+      "number": "10",
+      "text": "Requested Arrival Time Enter the time (24-hour clock) that resources are requested to arrive at the reporting location.",
+      "page": 1
+    },
+    {
+      "number": "11",
+      "text": "Total Resources Required Enter the total number of resources required by category/kind/type as preferred (e.g., engine, squad car, ALS ambulance, etc.). A slash can be used again to indicate total single resources in the upper portion of the slash and total Strike Teams/ Task Forces in the bottom portion of the slash.",
+      "page": 2
+    },
+    {
+      "number": "12",
+      "text": "Total Resources Have on Enter the total number of resources on hand that are assigned to the Hand incident for incident use. A slash can be used again to indicate total single resources in the upper portion of the slash and total Strike Teams/Task Forces in the bottom portion of the slash.",
+      "page": 2
+    },
+    {
+      "number": "13",
+      "text": "Total Resources Need To Enter the total number of resources needed. A slash can be used again to Order indicate total single resources in the upper portion of the slash and total Strike Teams/Task Forces in the bottom portion of the slash.",
+      "page": 2
+    },
+    {
+      "number": "14",
+      "text": "Prepared by Enter the name, ICS position, and signature of the person preparing the • Name form. Enter date (month/day/year) and time prepared (24-hour clock). • Position/Title • Signature • Date/Time",
+      "page": 2
+    }
+  ],
+  "204": [
+    {
+      "number": "1",
+      "text": "Incident Name Enter the name assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "2",
+      "text": "Operational Period Enter the start date (month/day/year) and time (using the 24-hour • Date and Time From clock) and end date and time for the operational period to which the form applies. • Date and Time To",
+      "page": 1
+    },
+    {
+      "number": "3",
+      "text": "Branch This block is for use in a large IAP for reference only. Division Write the alphanumeric abbreviation for the Branch, Division, Group, Group and Staging Area (e.g., “Branch 1,” “Division D,” “Group 1A”) in large Staging Area letters for easy referencing.",
+      "page": 1
+    },
+    {
+      "number": "4",
+      "text": "Operations Personnel Enter the name and contact numbers of the Operations Section Chief, • Name, Contact Number(s) applicable Branch Director(s), and Division/Group Supervisor(s). – Operations Section Chief – Branch Director – Division/Group Supervisor",
+      "page": 1
+    },
+    {
+      "number": "5",
+      "text": "Resources Assigned Enter the following information about the resources assigned to the Division or Group for this period: • Resource Identifier The identifier is a unique way to identify a resource (e.g., ENG-13, IA-SCC-413). If the resource has been ordered but no identification has been received, use TBD (to be determined). • Leader Enter resource leader’s name. • # of Persons Enter total number of persons for the resource assigned, including the leader. • Contact (e.g., phone, pager, Enter primary means of contacting the leader or contact person (e.g., radio frequency, etc.) radio, phone, pager, etc.). Be sure to include the area code when listing a phone number. 5 • Reporting Location, Special Provide special notes or directions specific to this resource. If (continued) Equipment and Supplies, required, add notes to indicate: (1) specific location/time where the Remarks, Notes, Information resource should report or be dropped off/picked up; (2) special equipment and supplies that will be used or needed; (3) whether or not the resource received briefings; (4) transportation needs; or (5) other information.",
+      "page": 1
+    },
+    {
+      "number": "6",
+      "text": "Work Assignments Provide a statement of the tactical objectives to be achieved within the operational period by personnel assigned to this Division or Group.",
+      "page": 2
+    },
+    {
+      "number": "7",
+      "text": "Special Instructions Enter a statement noting any safety problems, specific precautions to be exercised, dropoff or pickup points, or other important information.",
+      "page": 2
+    },
+    {
+      "number": "8",
+      "text": "Communications (radio and/or Enter specific communications information (including emergency phone contact numbers needed numbers) for this Branch/Division/Group. for this assignment) If radios are being used, enter function (command, tactical, support, • Name/Function etc.), frequency, system, and channel from the Incident Radio • Primary Contact: indicate Communications Plan (ICS 205). cell, pager, or radio (frequency/system/channel) Phone and pager numbers should include the area code and any satellite phone specifics. In light of potential IAP distribution, use sensitivity when including cell phone number. Add a secondary contact (phone number or radio) if needed.",
+      "page": 2
+    },
+    {
+      "number": "9",
+      "text": "Prepared by Enter the name, ICS position, and signature of the person preparing • Name the form. Enter date (month/day/year) and time prepared (24-hour clock). • Position/Title • Signature • Date/Time",
+      "page": 2
+    }
+  ],
+  "210": [
+    {
+      "number": "1",
+      "text": "Incident Name Enter the name assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "2",
+      "text": "Operational Period Enter the start date (month/day/year) and time (using the 24-hour clock) • Date and Time From and end date and time for the operational period to which the form applies. • Date and Time To",
+      "page": 1
+    },
+    {
+      "number": "3",
+      "text": "Resource Number Enter the resource identification (ID) number (this may be a letter and number combination) assigned by either the sending unit or the incident.",
+      "page": 1
+    },
+    {
+      "number": "4",
+      "text": "New Status (Available, Indicate the current status of the resource: Assigned, Out of Service) • Available – Indicates resource is available for incident use immediately. • Assigned – Indicates resource is checked in and assigned a work task on the incident. • Out of Service – Indicates resource is assigned to the incident but unable to respond for mechanical, rest, or personnel reasons. If space permits, indicate the estimated time of return (ETR). It may be useful to indicate the reason a resource is out of service (e.g., “O/S – Mech” (for mechanical issues), “O/S – Rest” (for off shift), or “O/S – Pers” (for personnel issues).",
+      "page": 1
+    },
+    {
+      "number": "5",
+      "text": "From (Assignment and Indicate the current location of the resource (where it came from) and the Status) status. When more than one Division, Staging Area, or Camp is used, identify the specific location (e.g., Division A, Staging Area, Incident Command Post, Western Camp).",
+      "page": 1
+    },
+    {
+      "number": "6",
+      "text": "To (Assignment and Status) Indicate the assigned incident location of the resource and status. When more than one Division, Staging Area, or Camp is used, identify the specific location.",
+      "page": 1
+    },
+    {
+      "number": "7",
+      "text": "Time and Date of Change Enter the time and location of the status change (24-hour clock). Enter the date as well if relevant (e.g., out of service).",
+      "page": 1
+    },
+    {
+      "number": "8",
+      "text": "Comments Enter any special information provided by the resource or dispatch center. This may include details about why a resource is out of service, or individual identifying designators (IDs) of Strike Teams and Task Forces.",
+      "page": 1
+    },
+    {
+      "number": "9",
+      "text": "Prepared by Enter the name, ICS position/title, and signature of the person preparing • Name the form. Enter date (month/day/year) and time prepared (24-hour clock). • Position/Title • Signature • Date/Time",
+      "page": 1
+    }
+  ],
+  "211": [
+    {
+      "number": "1",
+      "text": "Incident Name Enter the name assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "2",
+      "text": "Incident Number Enter the number assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "3",
+      "text": "Check-In Location Check appropriate box and enter the check-in location for the incident.  Base Indicate specific information regarding the locations under each  Staging Area checkbox. ICP is for Incident Command Post.  ICP Other may include…  Helibase  Other",
+      "page": 1
+    },
+    {
+      "number": "4",
+      "text": "Start Date/Time Enter the date (month/day/year) and time (using the 24-hour clock) that • Date the form was started. • Time",
+      "page": 1
+    },
+    {
+      "number": "5",
+      "text": "List single resource Enter the following information for resources: personnel (overhead) by OPTIONAL: Indicate if resource is a single resource versus part of Strike agency and name, OR list Team or Task Force. Fields can be left blank if not necessary. resources by the following format • State Use this section to list the home State for the resource. • Agency Use this section to list agency name (or designator), and individual names for all single resource personnel (e.g., ORC, ARL, NYPD). • Category Use this section to list the resource category based on NIMS, discipline, or jurisdiction guidance. • Kind Use this section to list the resource kind based on NIMS, discipline, or jurisdiction guidance. • Type Use this section to list the resource type based on NIMS, discipline, or jurisdiction guidance. • Resource Name or Use this section to enter the resource name or unique identifier. If it is a Identifier Strike Team or a Task Force, list the unique Strike Team or Task Force identifier (if used) on a single line with the component resources of the Strike Team or Task Force listed on the following lines. For example, for an Engine Strike Team with the call sign “XLT459” show “XLT459” in this box and then in the next five rows, list the unique identifier for the five engines assigned to the Strike Team. • ST or TF Use ST or TF to indicate whether the resource is part of a Strike Team or Task Force. See above for additional instructions.",
+      "page": 2
+    },
+    {
+      "number": "6",
+      "text": "Order Request # The order request number will be assigned by the agency dispatching resources or personnel to the incident. Use existing protocol as appropriate for the jurisdiction and/or discipline, since several incident numbers may be used for the same incident.",
+      "page": 2
+    },
+    {
+      "number": "7",
+      "text": "Date/Time Check-In Enter date (month/day/year) and time of check-in (24-hour clock) to the incident.",
+      "page": 2
+    },
+    {
+      "number": "8",
+      "text": "Leader’s Name • For equipment, enter the operator’s name. • Enter the Strike Team or Task Force leader’s name. • Leave blank for single resource personnel (overhead).",
+      "page": 2
+    },
+    {
+      "number": "9",
+      "text": "Total Number of Personnel Enter total number of personnel associated with the resource. Include leaders.",
+      "page": 2
+    },
+    {
+      "number": "10",
+      "text": "Incident Contact Enter available contact information (e.g., radio frequency, cell phone Information number, etc.) for the incident.",
+      "page": 2
+    },
+    {
+      "number": "11",
+      "text": "Home Unit or Agency Enter the home unit or agency to which the resource or individual is normally assigned (may not be departure location).",
+      "page": 2
+    },
+    {
+      "number": "12",
+      "text": "Departure Point, Date and Enter the location from which the resource or individual departed for this Time incident. Enter the departure time using the 24-hour clock.",
+      "page": 2
+    },
+    {
+      "number": "13",
+      "text": "Method of Travel Enter the means of travel the individual used to bring himself/herself to the incident (e.g., bus, truck, engine, personal vehicle, etc.).",
+      "page": 2
+    },
+    {
+      "number": "14",
+      "text": "Incident Assignment Enter the incident assignment at time of dispatch.",
+      "page": 2
+    },
+    {
+      "number": "15",
+      "text": "Other Qualifications Enter additional duties (ICS positions) pertinent to the incident that the resource/individual is qualified to perform. Note that resources should not be reassigned on the incident without going through the established ordering process. This data may be useful when resources are demobilized and remobilized for another incident.",
+      "page": 2
+    },
+    {
+      "number": "16",
+      "text": "Data Provided to Enter the date and time that the information pertaining to that entry was Resources Unit transmitted to the Resources Unit, and the initials of the person who transmitted the information.",
+      "page": 3
+    },
+    {
+      "number": "17",
+      "text": "Prepared by Enter the name, ICS position/title, and signature of the person preparing • Name the form. Enter date (month/day/year) and time prepared (24-hour clock). • Position/Title • Signature • Date/Time",
+      "page": 3
+    }
+  ],
+  "213": [
+    {
+      "number": "1",
+      "text": "Incident Name (Optional) Enter the name assigned to the incident. This block is optional.",
+      "page": 1
+    },
+    {
+      "number": "2",
+      "text": "To (Name and Position) Enter the name and position the General Message is intended for. For all individuals, use at least the first initial and last name. For Unified Command, include agency names.",
+      "page": 1
+    },
+    {
+      "number": "3",
+      "text": "From (Name and Position) Enter the name and position of the individual sending the General Message. For all individuals, use at least the first initial and last name. For Unified Command, include agency names.",
+      "page": 1
+    },
+    {
+      "number": "4",
+      "text": "Subject Enter the subject of the message.",
+      "page": 1
+    },
+    {
+      "number": "5",
+      "text": "Date Enter the date (month/day/year) of the message.",
+      "page": 1
+    },
+    {
+      "number": "6",
+      "text": "Time Enter the time (using the 24-hour clock) of the message.",
+      "page": 1
+    },
+    {
+      "number": "7",
+      "text": "Message Enter the content of the message. Try to be as concise as possible.",
+      "page": 1
+    },
+    {
+      "number": "8",
+      "text": "Approved by Enter the name, signature, and ICS position/title of the person • Name approving the message. • Signature • Position/Title",
+      "page": 1
+    },
+    {
+      "number": "9",
+      "text": "Reply The intended recipient will enter a reply to the message and return it to the originator.",
+      "page": 1
+    },
+    {
+      "number": "10",
+      "text": "Replied by Enter the name, ICS position/title, and signature of the person replying • Name to the message. Enter date (month/day/year) and time prepared (24- hour clock). • Position/Title • Signature • Date/Time",
+      "page": 1
+    }
+  ],
+  "207": [
+    {
+      "number": "1",
+      "text": "Incident Name Print the name assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "2",
+      "text": "Operational Period Enter the start date (month/day/year) and time (using the • Date and Time From 24-hour clock) and end date and time for the operational period to which the form applies. • Date and Time To",
+      "page": 1
+    },
+    {
+      "number": "3",
+      "text": "Organization Chart • Complete the incident organization chart. • For all individuals, use at least the first initial and last name. • List agency where it is appropriate, such as for Unified Commanders. • If there is a shift change during the specified operational period, list both names, separated by a slash.",
+      "page": 1
+    },
+    {
+      "number": "4",
+      "text": "Prepared by Enter the name, ICS position, and signature of the person • Name preparing the form. Enter date (month/day/year) and time prepared (24-hour clock). • Position/Title • Signature • Date/Time",
+      "page": 1
+    }
+  ],
+  "206": [
+    {
+      "number": "1",
+      "text": "Incident Name Enter the name assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "2",
+      "text": "Operational Period Enter the start date (month/day/year) and time (using the 24-hour clock) • Date and Time From and end date and time for the operational period to which the form applies. • Date and Time To",
+      "page": 1
+    },
+    {
+      "number": "3",
+      "text": "Medical Aid Stations Enter the following information on the incident medical aid station(s): • Name Enter name of the medical aid station. • Location Enter the location of the medical aid station (e.g., Staging Area, Camp Ground). • Contact Enter the contact number(s) and frequency for the medical aid Number(s)/Frequency station(s). • Paramedics on Site? Indicate (yes or no) if paramedics are at the site indicated.  Yes  No",
+      "page": 1
+    },
+    {
+      "number": "4",
+      "text": "Transportation (indicate air or Enter the following information for ambulance services available to the ground) incident: • Ambulance Service Enter name of ambulance service. • Location Enter the location of the ambulance service. • Contact Enter the contact number(s) and frequency for the ambulance service. Number(s)/Frequency • Level of Service Indicate the level of service available for each ambulance, either ALS  ALS  BLS (Advanced Life Support) or BLS (Basic Life Support).",
+      "page": 1
+    },
+    {
+      "number": "5",
+      "text": "Hospitals Enter the following information for hospital(s) that could serve this incident: • Hospital Name Enter hospital name and identify any predesignated medivac aircraft by name a frequency. • Address, Latitude & Enter the physical address of the hospital and the latitude and longitude Longitude if Helipad if the hospital has a helipad. • Contact Number(s)/ Enter the contact number(s) and/or communications frequency(s) for Frequency the hospital. • Travel Time Enter the travel time by air and ground from the incident to the hospital. • Air • Ground • Trauma Center Indicate yes and the trauma level if the hospital has a trauma center.  Yes Level:______ • Burn Center Indicate (yes or no) if the hospital has a burn center.  Yes  No • Helipad Indicate (yes or no) if the hospital has a helipad.  Yes  No Latitude and Longitude data format need to compliment Medical Evacuation Helicopters and Medical Air Resources",
+      "page": 2
+    },
+    {
+      "number": "6",
+      "text": "Special Medical Emergency Note any special emergency instructions for use by incident personnel, Procedures including (1) who should be contacted, (2) how should they be contacted; and (3) who manages an incident within an incident due to a rescue, accident, etc. Include procedures for how to report medical emergencies.  Check box if aviation assets Self explanatory. Incident assigned aviation assets should be included are utilized for rescue. If in ICS 220. assets are used, coordinate with Air Operations.",
+      "page": 2
+    },
+    {
+      "number": "7",
+      "text": "Prepared by (Medical Unit Enter the name and signature of the person preparing the form, typically Leader) the Medical Unit Leader. Enter date (month/day/year) and time • Name prepared (24-hour clock). • Signature",
+      "page": 2
+    },
+    {
+      "number": "8",
+      "text": "Approved by (Safety Officer) Enter the name of the person who approved the plan, typically the • Name Safety Officer. Enter date (month/day/year) and time reviewed (24-hour • Signature clock). • Date/Time",
+      "page": 2
+    }
+  ],
+  "215a": [
+    {
+      "number": "1",
+      "text": "Incident Name Enter the name assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "2",
+      "text": "Incident Number Enter the number assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "3",
+      "text": "Date/Time Prepared Enter date (month/day/year) and time (using the 24-hour clock) prepared.",
+      "page": 1
+    },
+    {
+      "number": "4",
+      "text": "Operational Period Enter the start date (month/day/year) and time (24-hour clock) and end • Date and Time From date and time for the operational period to which the form applies. • Date and Time To",
+      "page": 1
+    },
+    {
+      "number": "5",
+      "text": "Incident Area Enter the incident areas where personnel or resources are likely to encounter risks. This may be specified as a Branch, Division, or Group.",
+      "page": 1
+    },
+    {
+      "number": "6",
+      "text": "Hazards/Risks List the types of hazards and/or risks likely to be encountered by personnel or resources at the incident area relevant to the work assignment.",
+      "page": 1
+    },
+    {
+      "number": "7",
+      "text": "Mitigations List actions taken to reduce risk for each hazard indicated (e.g., specify personal protective equipment or use of a buddy system or escape routes).",
+      "page": 1
+    },
+    {
+      "number": "8",
+      "text": "Prepared by (Safety Officer and Enter the name of both the Safety Officer and the Operations Section Operations Section Chief) Chief, who should collaborate on form preparation. Enter date • Name (month/day/year) and time (24-hour clock) reviewed. • Signature • Date/Time",
+      "page": 1
+    }
+  ],
+  "220": [
+    {
+      "number": "1",
+      "text": "Incident Name Enter the name assigned to the incident.",
+      "page": 2
+    },
+    {
+      "number": "2",
+      "text": "Operational Period Enter the start date (month/day/year) and time (using the 24-hour • Date and Time From clock) and end date and time for the operational period to which the form applies. • Date and Time To",
+      "page": 2
+    },
+    {
+      "number": "3",
+      "text": "Sunrise/Sunset Enter the sunrise and sunset times.",
+      "page": 2
+    },
+    {
+      "number": "4",
+      "text": "Remarks (safety notes, Enter special instructions or information, including safety notes, hazards, air operations special hazards, and priorities for Air Operations personnel. equipment, etc.)",
+      "page": 2
+    },
+    {
+      "number": "5",
+      "text": "Ready Alert Aircraft Identify ready alert aircraft that will be used as Medivac for incident • Medivac assigned personnel and indicate on the Medical Plan (ICS 206). • New Incident Identify aircraft to be used for new incidents within the area or new incident(s) within an incident.",
+      "page": 2
+    },
+    {
+      "number": "6",
+      "text": "Temporary Flight Restriction Enter Temporary Flight Restriction Number, altitude (from the center Number point), and center point (latitude and longitude). This number is • Altitude provided by the Federal Aviation Administration (FAA) or is the order • Center Point request number for the Temporary Flight Restriction.",
+      "page": 2
+    },
+    {
+      "number": "7",
+      "text": "Personnel Enter the name and phone number of the individuals in Air Operations. • Name • Phone Number Air Operations Branch Director Air Support Group Supervisor Air Tactical Group Supervisor Helicopter Coordinator Helibase Manager",
+      "page": 2
+    },
+    {
+      "number": "8",
+      "text": "Frequencies Enter primary air/air, air/ground (if applicable), command, deck • AM coordinator, take-off and landing coordinator, and other radio • FM frequencies to be used during the incident. Air/Air Fixed-Wing Air/Air Rotary-Wing – Flight Flight following is typically done by Air Operations. Following Air/Ground Command Deck Coordinator Take-Off & Landing Coordinator Air Guard",
+      "page": 3
+    },
+    {
+      "number": "9",
+      "text": "Fixed-Wing (category/kind/type, Enter the category/kind/type based on NIMS, discipline, or jurisdiction make/model, N#, base) guidance, make/model, N#, and base of air assets allocated to the incident. Air Tactical Group Supervisor Aircraft Other Fixed-Wing Aircraft",
+      "page": 3
+    },
+    {
+      "number": "10",
+      "text": "Helicopters Enter the following information about the helicopter resources allocated to the incident. FAA N# Enter the FAA N#. Category/Kind/Type Enter the helicopter category/kind/type based on NIMS, discipline, or jurisdiction guidance. Make/Model Enter the make and model of the helicopter. Base Enter the base where the helicopter is located. Available Enter the time the aircraft is available. Start Enter the time the aircraft becomes operational. Remarks",
+      "page": 3
+    },
+    {
+      "number": "11",
+      "text": "Prepared by Enter the name, ICS position, and signature of the person preparing • Name the form. Enter date (month/day/year) and time prepared (24-hour clock). • Position/Title • Signature • Date/Time",
+      "page": 3
+    },
+    {
+      "number": "12",
+      "text": "Task/Mission/Assignment Enter the specific assignment (e.g., water or retardant drops, logistical (category/kind/type and function support, or availability status for a specific purpose, support backup, includes: air tactical, recon, Medivac, etc.). If applicable, enter the primary air/air and reconnaissance, personnel air/ground radio frequency to be used. Mission assignments may be transport, search and rescue, listed by priority. etc.) Category/Kind/Type and Function Name of Personnel or Cargo (if applicable) or Instructions for Tactical Aircraft Mission Start Fly From Enter the incident location or air base the aircraft is flying from. Fly To Enter the incident location or air base the aircraft is flying to.",
+      "page": 3
+    }
+  ],
+  "208": [
+    {
+      "number": "1",
+      "text": "Incident Name Enter the name assigned to the incident. Operational Period Enter the start date (month/day/year) and time (using the 24-hour 2 • Date and Time From clock) and end date and time for the operational period to which the form applies. • Date and Time To Safety Message/Expanded Enter clear, concise statements for safety message(s), priorities, and Safety Message, Safety Plan, key command emphasis/decisions/directions. Enter information such",
+      "page": 1
+    },
+    {
+      "number": "3",
+      "text": "Site Safety Plan as known safety hazards and specific precautions to be observed during this operational period. If needed, additional safety message(s) should be referenced and attached.",
+      "page": 1
+    },
+    {
+      "number": "4",
+      "text": "Site Safety Plan Required? Check whether or not a site safety plan is required for this incident. Yes  No  Approved Site Safety Plan(s) Enter where the approved Site Safety Plan(s) is located. Located At Prepared by Enter the name, ICS position, and signature of the person preparing • Name the form. Enter date (month/day/year) and time prepared (24-hour clock). 5 • Position/Title • Signature • Date/Time",
+      "page": 1
+    }
+  ],
+  "209": [
+    {
+      "number": "2",
+      "text": "Incident Number • Enter the appropriate number based on current guidance. The incident number may vary by jurisdiction and discipline. • Examples include: A computer-aided dispatch (CAD) number. o An accounting number. o A county number. o A disaster declaration number. o A combination of the State, unit/agency ID, and a dispatch system o number. A mission number. o Any other unique number assigned to the incident and derived by o means other than those above. • Make sure the number entered is correct. • Do not use the same incident number for two different incidents in the same calendar year. • Incident numbers associated with host jurisdictions or agencies and incident numbers assigned by agencies represented in Unified Command should be listed, or indicated in Remarks, Block 47. *3 Report Version (check REQUIRED BLOCK. one box on left) • This indicates the current version of the ICS 209 form being submitted. • If only one ICS 209 will be submitted, check BOTH “Initial” and “Final” (or check only “Final”).  Initial Check “Initial” if this is the first ICS 209 for this incident.  Update Check “Update” if this is a subsequent report for the same incident. These can be submitted at various time intervals (see “Reporting Requirements” above).  Final • Check “Final” if this is the last ICS 209 to be submitted for this incident (usually when the incident requires only minor support that can be supplied by the organization having jurisdiction). • Incidents may also be marked as “Final” if they become part of a new Complex (when this occurs, it can be indicated in Remarks, Block 47). Report # (if used) Use this optional field if your agency or organization requires the tracking of ICS 209 report numbers. Agencies may also track the ICS 209 by the date/time submitted. *4 Incident Commander(s) REQUIRED BLOCK. & Agency or • Enter both the first and last name of the Incident Commander. Organization • If the incident is under a Unified Command, list all Incident Commanders by first initial and last name separated by a comma, including their organization. For example: L. Burnett – Minneapolis FD, R. Domanski – Minneapolis PD, C. Taylor – St. Paul PD, Y. Martin – St. Paul FD, S. McIntyre – U.S. Army Corps, J. Hartl – NTSB",
+      "page": 6
+    },
+    {
+      "number": "5",
+      "text": "Incident Management Indicate the incident management organization for the incident, which may Organization be a Type 1, 2, or 3 Incident Management Team (IMT), a Unified Command, a Unified Command with an IMT, etc. This block should not be completed unless a recognized incident management organization is assigned to the incident.",
+      "page": 6
+    },
+    {
+      "number": "7",
+      "text": "Current Incident Size or • Enter the appropriate incident descriptive size or area involved (acres, Area Involved (use unit number of buildings, square miles, hectares, square kilometers, etc.). label – e.g., “sq mi,” “city • Enter the total area involved for incident Complexes in this block, and list block”) each sub-incident and size in Remarks (Block 47). • Indicate that the size is an estimate, if a more specific figure is not available. • Incident size may be a population figure rather than a geographic figure, depending on the incident definition and objectives. • If the incident involves more than one jurisdiction or mixed ownership, agencies/organizations may require listing a size breakdown by organization, or including this information in Remarks (Block 47). • The incident may be one part of a much larger event (refer to introductory instructions under “Preparation). Incident size/area depends on the area actively managed within the incident objectives and incident operations, and may also be defined by a delegation of authority or letter of expectation outlining management bounds.",
+      "page": 7
+    },
+    {
+      "number": "8",
+      "text": "Percent (%) Contained • Enter the percent that this incident is completed or contained (e.g., 50%), or Completed (circle one) with a % label. • For example, a spill may be 65% contained, or flood response objectives may be 50% met. *9 Incident Definition REQUIRED BLOCK. Enter a general definition of the incident in this block. This may be a general incident category or kind description, such as “tornado,” “wildfire,” “bridge collapse,” “civil unrest,” “parade,” “vehicle fire,” “mass casualty,” etc.",
+      "page": 7
+    },
+    {
+      "number": "10",
+      "text": "Incident Complexity Identify the incident complexity level as determined by Unified/Incident Level Commanders, if available or used. *11 For Time Period REQUIRED BLOCK. • Enter the time interval for which the form applies. This period should include all of the time since the last ICS 209 was submitted, or if it is the initial ICS 209, it should cover the time lapsed since the incident started. • The time period may include one or more operational periods, based on agency/organizational reporting requirements. From Date/Time • Enter the start date (month/day/year). • Enter the start time (using the 24-hour clock). To Date/Time • Enter the end date (month/day/year). • Enter the end time (using the 24-hour clock).",
+      "page": 7
+    },
+    {
+      "number": "19",
+      "text": "Unit or Other Enter the unit, sub-unit, unit identification (ID) number or code (if used), or other information about where the incident originated. This may be a local identifier that indicates primary incident jurisdiction or responsibility (e.g., police, fire, public works, etc.) or another type of organization. Enter specifics in Block 25. *20 Incident Jurisdiction REQUIRED BLOCK WHEN APPLICABLE. Enter the jurisdiction where the incident originated (the entry may be general, such as Federal, city, or State, or may specifically identify agency names such as Warren County, U.S. Coast Guard, Panama City, NYPD).",
+      "page": 9
+    },
+    {
+      "number": "21",
+      "text": "Incident Location • When relevant, indicate the ownership of the area where the incident Ownership (if different originated, especially if it is different than the agency having jurisdiction. than jurisdiction) • This may include situations where jurisdictions contract for emergency services, or where it is relevant to include ownership by private entities, such as a large industrial site. 22 22. Longitude (indicate • Enter the longitude and latitude where the incident originated, if available format): and normally used by the authority having jurisdiction for the incident. • Clearly label the data, as longitude and latitude can be derived from Latitude (indicate various sources. For example, if degrees, minutes, and seconds are format): used, label as “33 degrees, 45 minutes, 01 seconds.”",
+      "page": 9
+    },
+    {
+      "number": "23",
+      "text": "US National Grid • Enter the US National Grid (USNG) reference where the incident Reference originated, if available and commonly used by the agencies/jurisdictions with primary responsibility for the incident. • Clearly label the data.",
+      "page": 9
+    },
+    {
+      "number": "24",
+      "text": "Legal Description • Enter the legal description where the incident originated, if available and (township, section, range) commonly used by the agencies/jurisdictions with primary responsibility for the incident. • Clearly label the data (e.g., N 1/2 SE 1/4, SW 1/4, S24, T32N, R18E). *25 Short Location or Area REQUIRED BLOCK. Description (list all • List all affected areas as described in instructions for Blocks 16–24 affected areas or a above, OR summarize a general location, OR list a reference point for reference point) the incident (e.g., “the southern third of Florida,” “in ocean 20 miles west of Catalina Island, CA,” or “within a 5 mile radius of Walden, CO”). • This information is important for readers unfamiliar with the area (or with other location identification systems) to be able to quickly identify the general location of the incident on a map. • Other location information may also be listed here if needed or relevant for incident support (e.g., base meridian).",
+      "page": 9
+    },
+    {
+      "number": "26",
+      "text": "UTM Coordinates Indicate Universal Transverse Mercator reference coordinates if used by the discipline or jurisdiction.",
+      "page": 9
+    },
+    {
+      "number": "27",
+      "text": "Note any electronic • Indicate whether and how geospatial data is included or attached. geospatial data included • Utilize common and open geospatial data standards. or attached (indicate data • WARNING: Do not attach or send extremely large data files with the ICS format, content, and 209. Incident geospatial data that is distributed with the ICS 209 should collection time information be simple incident geospatial basics, such as the incident perimeter, and labels) origin, etc. Data file sizes should be small enough to be easily transmitted through dial-up connections or other limited communications capabilities when ICS 209 information is transmitted electronically. • NOTE: Clearly indicate data content. For example, data may be about an incident perimeter (such as a shape file), the incident origin (a point), a point and radius (such as an evacuation zone), or a line or lines (such as a pipeline). • NOTE: Indicate the data format (e.g., .shp, .kml, .kmz, or .gml file) and any relevant information about projection, etc. • NOTE: Include a hyperlink or other access information if incident map data is posted online or on an FTP (file transfer protocol) site to facilitate downloading and minimize information requests. • NOTE: Include a point of contact for getting geospatial incident information, if included in the ICS 209 or available and supporting the incident. INCIDENT SUMMARY *28 Significant Events for REQUIRED BLOCK. the Time Period • Describe significant events that occurred during the period being Reported (summarize reported in Block 6. Examples include: significant progress made, Road closures. o evacuations, incident Evacuations. o growth, etc.) Progress made and accomplishments. o Incident command transitions. o Repopulation of formerly evacuated areas and specifics. o Containment. o • Refer to other blocks in the ICS 209 when relevant for additional information (e.g., “Details on evacuations may be found in Block 33”), or in Remarks, Block 47. • Be specific and detailed in reference to events. For example, references to road closures should include road number and duration of closure (or include further detail in Block 33). Use specific metrics if needed, such as the number of people or animals evacuated, or the amount of a material spilled and/or recovered. • This block may be used for a single-paragraph synopsis of overall incident status.",
+      "page": 10
+    },
+    {
+      "number": "29",
+      "text": "Primary Materials or • When relevant, enter the appropriate primary materials, fuels, or other Hazards Involved hazards involved in the incident that are leaking, burning, infecting, or (hazardous chemicals, otherwise influencing the incident. fuel types, infectious • Examples include hazardous chemicals, wildland fuel models, agents, radiation, etc.) biohazards, explosive materials, oil, gas, structural collapse, avalanche activity, criminal activity, etc. Other Enter any miscellaneous issues which impacted Critical Infrastructure and Key Resources.",
+      "page": 10
+    },
+    {
+      "number": "30",
+      "text": "Damage Assessment • Include a short summary of damage or use/access restrictions/ Information (summarize limitations caused by the incident for the reporting period, and damage and/or restriction cumulatively. of use or availability to • Include if needed any information on the facility status, such as residential or commercial operational status, if it is evacuated, etc. when needed. property, natural • Include any critical infrastructure or key resources damaged/destroyed/ resources, critical impacted by the incident, the kind of infrastructure, and the extent of infrastructure and key damage and/or impact and any known cascading impacts. resources, etc.) • Refer to more specific or detailed damage assessment forms and packages when they are used and/or relevant. A. Structural Summary Complete this table as needed based on the definitions for 30B–F below. Note in table or in text block if numbers entered are estimates or are confirmed. Summaries may also include impact to Shoreline and Wildlife, etc. B. # Threatened (72 hrs) Enter the number of structures potentially threatened by the incident within the next 72 hours, based on currently available information. C. # Damaged Enter the number of structures damaged by the incident. D. # Destroyed Enter the number of structures destroyed beyond repair by the incident. E. Single Residences Enter the number of single dwellings/homes/units impacted in Columns 30B–D. Note any specifics in the text block if needed, such as type of residence (apartments, condominiums, single-family homes, etc.). F. Nonresidential Enter the number of buildings or units impacted in Columns 30B–D. This Commercial Properties includes any primary structure used for nonresidential purposes, excluding Other Minor Structures (Block 30G). Note any specifics regarding building or unit types in the text block. Other Minor Structures Enter any miscellaneous structures impacted in Columns 30B–D not covered in 30E–F above, including any minor structures such as booths, sheds, or outbuildings. Other Enter any miscellaneous issues which impacted Critical Infrastructure and Key Resources.",
+      "page": 11
+    },
+    {
+      "number": "31",
+      "text": "instructions regarding sensitive handling of fatality information.",
+      "page": 12
+    },
+    {
+      "number": "32",
+      "text": "regarding sensitive handling of fatality information. E. With Injuries/Illness • Enter the number of incident responders with serious injuries or illnesses due to the incident. • For responders, serious injuries or illness are typically those in which the person is unable to continue to perform in his or her incident assignment, but the authority having jurisdiction may have additional guidelines on reporting requirements in this area. F. Trapped/In Need Of Enter the number of incident responders who are in trapped or in need of Rescue rescue due to the incident. G. Missing Enter the number of incident responders who are missing due to incident conditions. H. (BLANK; use however is appropriate.) I. Sheltering in Place Enter the number of responders who are sheltering in place due to the incident. Once responders become the victims, this needs to be noted in Block 33 or Block 47 and handled accordingly. J. (BLANK; use however is appropriate.) L. Require Immunizations Enter the number of responders who require immunizations due to the incident and/or as part of incident operations. M. In Quarantine Enter the number of responders who are in quarantine as a direct result of the incident and/or related to incident operations. N. Total # Responders Enter sum totals for Columns 32A and 32B for Rows 32D–M. Affected",
+      "page": 14
+    },
+    {
+      "number": "33",
+      "text": "Life, Safety, and Health • Enter any details needed for Blocks 31, 32, and 34. Enter any specific Status/Threat Remarks comments regarding illness, injuries, fatalities, and threat management for this incident, such as whether estimates were used for numbers given in Block 31. • This information should be reported as accurately as possible as a snapshot in time, as much of the information is subject to frequent change. • Evacuation information can be very sensitive to local residents and officials. Be accurate in the assessment. • Clearly note primary responsibility and contacts for any activities or information in Blocks 31, 32, and 34 that may be caused by the incident, but that are being managed and/or reported by other parties. • Provide additional explanation or information as relevant in Blocks 28, 36, 38, 40, 41, or in Remarks (Block 47).",
+      "page": 14
+    },
+    {
+      "number": "35",
+      "text": "Weather Concerns • Complete a short synopsis/discussion on significant weather factors that (synopsis of current and could cause concerns for the incident when relevant. predicted weather; • Include current and/or predicted weather factors, and the timeframe for discuss related factors predictions. that may cause concern) • Include relevant factors such as: Wind speed (label units, such as mph). o Wind direction (clarify and label where wind is coming from and going o to in plain language – e.g., “from NNW,” “from E,” or “from SW”). Temperature (label units, such as F). o Relative humidity (label %). o Watches. o Warnings. o Tides. o Currents. o • Any other weather information relative to the incident, such as flooding, hurricanes, etc.",
+      "page": 16
+    },
+    {
+      "number": "36",
+      "text": "Projected Incident • Provide an estimate (when it is possible to do so) of the direction/scope Activity, Potential, in which the incident is expected to spread, migrate, or expand during the Movement, Escalation, next indicated operational period, or other factors that may cause activity or Spread and influencing changes. factors during the next • Discuss incident potential relative to values at risk, or values to be operational period and in protected (such as human life), and the potential changes to those as the 12-, 24-, 48-, and 72-hour incident changes. timeframes • Include an estimate of the acreage or area that will likely be affected. 12 hours • If known, provide the above information in 12-, 24-, 48- and 72-hour timeframes, and any activity anticipated after 72 hours. 24 hours 48 hours 72 hours Anticipated after 72 hours",
+      "page": 16
+    },
+    {
+      "number": "37",
+      "text": "Strategic Objectives Briefly discuss the desired outcome for the incident based on currently (define planned end-state available information. Note any high-level objectives and any possible for incident) strategic benefits as well (especially for planned events).",
+      "page": 16
+    },
+    {
+      "number": "38",
+      "text": "Current Incident Threat Summarize major or significant threats due to incident activity based on Summary and Risk currently available information. Include a breakdown of threats in terms of Information in 12-, 24-, 12-, 24-, 48-, and 72-hour timeframes. 48-, and 72-hour timeframes and beyond. Summarize primary incident threats to life, property, communities and community stability, residences, health care facilities, other critical infrastructure and key resources, commercial facilities, natural and environmental resources, cultural resources, and continuity of operations and/or business. Identify corresponding incident- related potential economic or cascading impacts. 12 hours 24 hours 48 hours 72 hours Anticipated after 72 hours",
+      "page": 17
+    },
+    {
+      "number": "39",
+      "text": "Critical Resource Needs • List the specific critical resources and numbers needed, in order of in 12-, 24-, 48-, and 72- priority. Be specific as to the need. hour timeframes and • Use plain language and common terminology for resources, and indicate beyond to meet critical resource category, kind, and type (if available or known) to facilitate incident objectives. List incident support. resource category, kind, • If critical resources are listed in this block, there should be corresponding and/or type, and amount orders placed for them through appropriate resource ordering channels. needed, in priority order: • Provide critical resource needs in 12-, 24-, 48- and 72-hour increments. 12 hours List the most critical resources needed for each timeframe, if needs have been identified for each timeframe. Listing critical resources by the time 24 hours they are needed gives incident support personnel a “heads up” for short- 48 hours range planning, and assists the ordering process to ensure these 72 hours resources will be in place when they are needed. • More than one resource need may be listed for each timeframe. For Anticipated after 72 example, a list could include: hours 24 hrs: 3 Type 2 firefighting helicopters, 2 Type I Disaster Medical o Assistance Teams 48 hrs: Mobile Communications Unit (Law/Fire) o After 72 hrs: 1 Type 2 Incident Management Team o • Documentation in the ICS 209 can help the incident obtain critical regional or national resources through outside support mechanisms including multiagency coordination systems and mutual aid. Information provided in other blocks on the ICS 209 can help to o support the need for resources, including Blocks 28, 29, 31–38, and 40–42. Additional comments in the Remarks section (Block 47) can also help o explain what the incident is requesting and why it is critical (for example, “Type 2 Incident Management Team is needed in three days to transition command when the current Type 2 Team times out”). • Do not use this block for noncritical resources.",
+      "page": 18
+    },
+    {
+      "number": "40",
+      "text": "Strategic Discussion: • Wording should be consistent with Block 39 to justify critical resource Explain the relation of needs, which should relate to planned actions in the Incident Action Plan. overall strategy, • Give a short assessment of the likelihood of meeting the incident constraints, and current management targets, given the current management strategy and available information to: currently known constraints. 1) critical resource needs • Identify when the chosen management strategy will succeed given the identified above, current constraints. Adjust the anticipated incident management completion target in Block 43 as needed based on this discussion. 2) the Incident Action Plan • Explain major problems and concerns as indicated. and management objectives and targets, 3) anticipated results. Explain major problems and concerns such as operational challenges, incident management problems, and social, political, economic, or environmental concerns or impacts.",
+      "page": 18
+    },
+    {
+      "number": "41",
+      "text": "Planned Actions for • Provide a short summary of actions planned for the next operational Next Operational Period period. • Examples: “The current Incident Management Team will transition out to a o replacement IMT.” “Continue to review operational/ engineering plan to facilitate removal o of the partially collapsed west bridge supports.” “Continue refining mapping of the recovery operations and damaged o assets using GPS.” “Initiate removal of unauthorized food vendors.” o",
+      "page": 19
+    },
+    {
+      "number": "42",
+      "text": "Projected Final Incident • Enter an estimate of the total area likely to be involved or affected over Size/Area (use unit label the course of the incident. – e.g., “sq mi”) • Label the estimate of the total area or population involved, affected, or impacted with the relevant units such as acres, hectares, square miles, etc. • Note that total area involved may not be limited to geographic area (see previous discussions regarding incident definition, scope, operations, and objectives). Projected final size may involve a population rather than a geographic area.",
+      "page": 19
+    },
+    {
+      "number": "43",
+      "text": "Anticipated Incident • Enter the date (month/day/year) at which time it is expected that incident Management objectives will be met. This is often explained similar to incident Completion Date containment or control, or the time at which the incident is expected to be closed or when significant incident support will be discontinued. • Avoid leaving this block blank if possible, as this is important information for managers.",
+      "page": 19
+    },
+    {
+      "number": "44",
+      "text": "Projected Significant Enter the date (month/day/year) when initiation of significant resource Resource demobilization is anticipated. Demobilization Start Date",
+      "page": 19
+    },
+    {
+      "number": "45",
+      "text": "Estimated Incident • Enter the estimated total incident costs to date for the entire incident Costs to Date based on currently available information. • Incident costs include estimates of all costs for the response, including all management and support activities per discipline, agency, or organizational guidance and policy. • This does not include damage assessment figures, as they are impacts from the incident and not response costs. • If costs decrease, explain in Remarks (Block 47). • If additional space is required, please add as an attachment.",
+      "page": 19
+    },
+    {
+      "number": "46",
+      "text": "Projected Final Incident • Enter an estimate of the total costs for the incident once all costs have Cost Estimate been processed based on current spending and projected incident potential, per discipline, agency, or organizational guidance and policy. This is often an estimate of daily costs combined with incident potential information. • This does not include damage assessment figures, as they are impacts from the incident and not response costs. • If additional space is required, please add as an attachment.",
+      "page": 19
+    },
+    {
+      "number": "47",
+      "text": "Remarks (or continuation • Use this block to expand on information that has been entered in of any blocks above – list previous blocks, or to include other pertinent information that has not block number in notation) been previously addressed. • List the block number for any information continued from a previous block. • Additional information may include more detailed weather information, specifics on injuries or fatalities, threats to critical infrastructure or other resources, more detailed evacuation site locations and number of evacuated, information or details regarding incident cause, etc. • For Complexes that include multiple incidents, list all sub-incidents included in the Complex. • List jurisdictional or ownership breakdowns if needed when an incident is in more than one jurisdiction and/or ownership area. Breakdown may be: By size (e.g., 35 acres in City of Gatlinburg, 250 acres in Great Smoky o Mountains), and/or By geography (e.g., incident area on the west side of the river is in o jurisdiction of City of Minneapolis; area on east side of river is City of St. Paul jurisdiction; river is joint jurisdiction with USACE). • Explain any reasons for incident size reductions or adjustments (e.g., reduction in acreage due to more accurate mapping). • This section can also be used to list any additional information about the incident that may be needed by incident support mechanisms outside the incident itself. This may be basic information needed through multiagency coordination systems or public information systems (e.g., a public information phone number for the incident, or the incident Web site address). • Attach additional pages if it is necessary to include additional comments in the Remarks section. INCIDENT RESOURCE COMMITMENT SUMMARY (PAGE 4) • This last/fourth page of the ICS 209 can be copied and used if needed to accommodate additional resources, agencies, or organizations. Write the actual page number on the pages as they are used. • Include only resources that have been assigned to the incident and that have arrived and/or been checked in to the incident. Do not include resources that have been ordered but have not yet arrived. For summarizing: • When there are large numbers of responders, it may be helpful to group agencies or organizations together. Use the approach that works best for the multiagency coordination system applicable to the incident. For example, Group State, local, county, city, or Federal responders together under such headings, or o Group resources from one jurisdiction together and list only individual jurisdictions (e.g., list the public works, o police, and fire department resources for a city under that city’s name). • On a large incident, it may also be helpful to group similar categories, kinds, or types of resources together for this summary.",
+      "page": 20
+    },
+    {
+      "number": "48",
+      "text": "Agency or Organization • List the agencies or organizations contributing resources to the incident as responders, through mutual aid agreements, etc. • List agencies or organizations using clear language so readers who may not be from the discipline or host jurisdiction can understand the information. • Agencies or organizations may be listed individually or in groups. • When resources are grouped together, individual agencies or organizations may be listed below in Block 53. • Indicate in the rows under Block 49 how many resources are assigned to the incident under each resource identified. These can listed with the number of resources on the top of the box, o and the number of personnel associated with the resources on the bottom half of the box. For example: o  Resource: Type 2 Helicopters… 3/8 (indicates 3 aircraft, 8 personnel).  Resource: Type 1 Decontamination Unit… 1/3 (indicates 1 unit, 3 personnel). • Indicate in the rows under Block 51 the total number of personnel assigned for each agency listed under Block 48, including both individual overhead and those associated with other resources such as fire engines, decontamination units, etc.",
+      "page": 21
+    },
+    {
+      "number": "49",
+      "text": "Resources (summarize • List resources using clear language when possible – so ICS 209 readers resources by category, who may not be from the discipline or host jurisdiction can understand kind, and/or type; show # the information. of resources on top ½ of Examples: Type 1 Fire Engines, Type 4 Helicopters o box, show # of personnel • Enter total numbers in columns for each resource by agency, associated with resource organization, or grouping in the proper blocks. on bottom ½ of box) These can listed with the number of resources on the top of the box, o and the number of personnel associated with the resources on the bottom half of the box. For example: o  Resource: Type 2 Helicopters… 3/8 (indicates 3 aircraft, 8 personnel).  Resource: Type 1 Decontamination Unit… 1/3 (indicates 1 unit, 3 personnel). • NOTE: One option is to group similar resources together when it is sensible to do so for the summary. For example, do not list every type of fire engine – rather, it may be o advisable to list two generalized types of engines, such as “structure fire engines” and “wildland fire engines” in separate columns with totals for each. • NOTE: It is not advisable to list individual overhead personnel individually in the resource section, especially as this form is intended as a summary. These personnel should be included in the Total Personnel sums in Block 51.",
+      "page": 21
+    },
+    {
+      "number": "50",
+      "text": "Additional Personnel not List the number of additional individuals (or overhead) that are not assigned assigned to a resource to a specific resource by agency or organization.",
+      "page": 21
+    },
+    {
+      "number": "51",
+      "text": "Total Personnel • Enter the total personnel for each agency, organization, or grouping in (includes those the Total Personnel column. associated with resources • WARNING: Do not simply add the numbers across! – e.g., aircraft or engines • The number of Total Personnel for each row should include both: – and individual The total number of personnel assigned to each of the resources o overhead) listed in Block 49, and The total number of additional individual overhead personnel from o each agency, organization, or group listed in Block 50.",
+      "page": 21
+    },
+    {
+      "number": "52",
+      "text": "Total Resources Include the sum total of resources for each column, including the total for the column under Blocks 49, 50, and 51. This should include the total number of resources in Block 49, as personnel totals will be counted under Block 51.",
+      "page": 22
+    },
+    {
+      "number": "53",
+      "text": "Additional Cooperating • List all agencies and organizations that are not directly involved in the and Assisting incident, but are providing support. Organizations Not • Examples may include ambulance services, Red Cross, DHS, utility Listed Above companies, etc. • Do not repeat any resources counted in Blocks 48–52, unless explanations are needed for groupings created under Block 48 (Agency or Organization).",
+      "page": 22
+    }
+  ],
+  "221": [
+    {
+      "number": "1",
+      "text": "Incident Name Enter the name assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "2",
+      "text": "Incident Number Enter the number assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "3",
+      "text": "Planned Release Date/Time Enter the date (month/day/year) and time (using the 24-hour clock) of the planned release from the incident.",
+      "page": 1
+    },
+    {
+      "number": "4",
+      "text": "Resource or Personnel Enter name of the individual or resource being released. Released",
+      "page": 1
+    },
+    {
+      "number": "5",
+      "text": "Order Request Number Enter order request number (or agency demobilization number) of the individual or resource being released.",
+      "page": 1
+    },
+    {
+      "number": "6",
+      "text": "Resource or Personnel Resources are not released until the checked boxes below have been You and your resources are in signed off by the appropriate overhead. Blank boxes are provided for the process of being released. any additional unit requirements as needed (e.g., Safety Officer, Resources are not released until Agency Representative, etc.). the checked boxes below have been signed off by the appropriate overhead and the Demobilization Unit Leader (or Planning Section representative). • Unit/Leader/Manager/Other • Remarks • Name • Signature Logistics Section The Demobilization Unit Leader will enter an \"X\" in the box to the left of  Supply Unit those Units requiring the resource to check out.  Communications Unit Identified Unit Leaders or other overhead are to sign the appropriate  Facilities Unit line to indicate release.  Ground Support Unit  Security Manager",
+      "page": 1
+    },
+    {
+      "number": "6",
+      "text": "Finance/Administration The Demobilization Unit Leader will enter an \"X\" in the box to the left of (continued) Section those Units requiring the resource to check out.  Time Unit Identified Unit Leaders or other overhead are to sign the appropriate line to indicate release. Other Section/Staff The Demobilization Unit Leader will enter an \"X\" in the box to the left of  those Units requiring the resource to check out. Identified Unit Leaders or other overhead are to sign the appropriate line to indicate release. Planning Section The Demobilization Unit Leader will enter an \"X\" in the box to the left of  Documentation Leader those Units requiring the resource to check out.  Demobilization Leader Identified Unit Leaders or other overhead are to sign the appropriate line to indicate release.",
+      "page": 2
+    },
+    {
+      "number": "7",
+      "text": "Remarks Enter any additional information pertaining to demobilization or release (e.g., transportation needed, destination, etc.). This section may also be used to indicate if a performance rating has been completed as required by the discipline or jurisdiction.",
+      "page": 2
+    },
+    {
+      "number": "8",
+      "text": "Travel Information Enter the following travel information: Room Overnight Use this section to enter whether or not the resource or personnel will be staying in a hotel overnight prior to returning home base and/or unit. Estimated Time of Departure Use this section to enter the resource’s or personnel’s estimated time of departure (using the 24-hour clock). Actual Release Date/Time Use this section to enter the resource’s or personnel’s actual release date (month/day/year) and time (using the 24-hour clock). Destination Use this section to enter the resource’s or personnel’s destination. Estimated Time of Arrival Use this section to enter the resource’s or personnel’s estimated time of arrival (using the 24-hour clock) at the destination. Travel Method Use this section to enter the resource’s or personnel’s travel method (e.g., POV, air, etc.). Contact Information While Use this section to enter the resource’s or personnel’s contact information Traveling while traveling (e.g., cell phone, radio frequency, etc.). Manifest  Yes  No Use this section to enter whether or not the resource or personnel has a Number manifest. If they do, indicate the manifest number. Area/Agency/Region Notified Use this section to enter the area, agency, and/or region that was notified of the resource’s travel. List the name (first initial and last name) of the individual notified and the date (month/day/year) he or she was notified.",
+      "page": 2
+    },
+    {
+      "number": "9",
+      "text": "Reassignment Information Enter whether or not the resource or personnel was reassigned to another  Yes  No incident. If the resource or personnel was reassigned, complete the section below. Incident Name Use this section to enter the name of the new incident to which the resource was reassigned. Incident Number Use this section to enter the number of the new incident to which the resource was reassigned. Location Use this section to enter the location (city and State) of the new incident to which the resource was reassigned. Order Request Number Use this section to enter the new order request number assigned to the resource or personnel.",
+      "page": 2
+    },
+    {
+      "number": "10",
+      "text": "Prepared by Enter the name, ICS position, and signature of the person preparing the • Name form. Enter date (month/day/year) and time prepared (using the 24-hour • Position/Title clock). • Signature • Date/Time",
+      "page": 3
+    }
+  ],
+  "225": [
+    {
+      "number": "1",
+      "text": "Name Enter the name of the individual being rated.",
+      "page": 2
+    },
+    {
+      "number": "2",
+      "text": "Incident Name Enter the name assigned to the incident.",
+      "page": 2
+    },
+    {
+      "number": "3",
+      "text": "Incident Number Enter the number assigned to the incident.",
+      "page": 2
+    },
+    {
+      "number": "4",
+      "text": "Home Unit Address Enter the physical address of the home unit for the individual being rated.",
+      "page": 2
+    },
+    {
+      "number": "5",
+      "text": "Incident Agency and Address Enter the name and address of the authority having jurisdiction for the incident.",
+      "page": 2
+    },
+    {
+      "number": "6",
+      "text": "Position Held on Incident Enter the position held (e.g., Resources Unit Leader, Safety Officer, etc.) by the individual being rated.",
+      "page": 2
+    },
+    {
+      "number": "7",
+      "text": "Date(s) of Assignment Enter the date(s) (month/day/year) the individual was assigned to the • From incident. • To",
+      "page": 2
+    },
+    {
+      "number": "8",
+      "text": "Incident Complexity Level Indicate the level of complexity for the incident.  1  2  3  4  5",
+      "page": 2
+    },
+    {
+      "number": "9",
+      "text": "Incident Definition Enter a general definition of the incident in this block. This may be a general incident category or kind description, such as “tornado,” “wildfire,”, “bridge collapse,”, “civil unrest,” “parade,” “vehicle fire,” “mass casualty,” etc.",
+      "page": 2
+    },
+    {
+      "number": "10",
+      "text": "Evaluation Enter “X” under the appropriate column indicating the individual’s level of performance for each duty listed. N/A The duty did not apply to this incident. 1 – Unacceptable Does not meet minimum requirements of the individual element. Deficiencies/Improvements needed must be identified in Remarks. 2 – Needs Improvement Meets some or most of the requirements of the individual element. IDENTIFY IMPROVEMENT NEEDED IN REMARKS. 3 – Met Standards Satisfactory. Employee meets all requirements of the individual element.",
+      "page": 2
+    },
+    {
+      "number": "4",
+      "text": "– Fully Successful Employee meets all requirements and exceeds one or several of the requirements of the individual element. 10 5 – Exceeded Expectations Superior. Employee consistently exceeds the performance requirements.",
+      "page": 3
+    },
+    {
+      "number": "11",
+      "text": "Knowledge of the Job/ Ability to acquire, apply, and share technical and administrative Professional Competence: knowledge and skills associated with description of duties. (Includes operational aspects such as marine safety, seamanship, airmanship, SAR, etc., as appropriate.)",
+      "page": 3
+    },
+    {
+      "number": "12",
+      "text": "Ability To Obtain Quality, quantity, timeliness, and impact of work. Performance/Results:",
+      "page": 3
+    },
+    {
+      "number": "13",
+      "text": "Planning/Preparedness: Ability to anticipate, determine goals, identify relevant information, set priorities and deadlines, and create a shared vision of the Incident Management Team (IMT).",
+      "page": 3
+    },
+    {
+      "number": "14",
+      "text": "Using Resources: Ability to manage time, materials, information, money, and people (i.e., all IMT components as well as external publics).",
+      "page": 3
+    },
+    {
+      "number": "15",
+      "text": "Adaptability/Attitude: Ability to maintain a positive attitude and modify work methods and priorities in response to new information, changing conditions, political realities, or unexpected obstacles.",
+      "page": 3
+    },
+    {
+      "number": "16",
+      "text": "Communication Skills: Ability to speak effectively and listen to understand. Ability to express facts and ideas clearly and convincingly.",
+      "page": 3
+    },
+    {
+      "number": "17",
+      "text": "Ability To Work on a Team: Ability to manage, lead and participate in teams, encourage cooperation, and develop esprit de corps.",
+      "page": 3
+    },
+    {
+      "number": "18",
+      "text": "Consideration for Ability to consider and respond to others’ personal needs, capabilities, Personnel/Team Welfare: and achievements; support for and application of worklife concepts and skills.",
+      "page": 3
+    },
+    {
+      "number": "19",
+      "text": "Directing Others: Ability to influence or direct others in accomplishing tasks or missions.",
+      "page": 3
+    },
+    {
+      "number": "20",
+      "text": "Judgment/Decisions Under Ability to make sound decisions and provide valid recommendations by Stress: using facts, experience, political acumen, common sense, risk assessment, and analytical thought.",
+      "page": 3
+    },
+    {
+      "number": "21",
+      "text": "Initiative Ability to originate and act on new ideas, pursue opportunities to learn and develop, and seek responsibility without guidance and supervision.",
+      "page": 3
+    },
+    {
+      "number": "22",
+      "text": "Physical Ability for the Job: Ability to invest in the IMT’s future by caring for the physical health and emotional well-being of self and others.",
+      "page": 3
+    },
+    {
+      "number": "23",
+      "text": "Adherence to Safety: Ability to invest in the IMT’s future by caring for the safety of self and others.",
+      "page": 3
+    },
+    {
+      "number": "24",
+      "text": "Remarks Enter specific information on why the individual received performance levels.",
+      "page": 3
+    },
+    {
+      "number": "25",
+      "text": "Rated Individual (This rating Enter the signature of the individual being rated. Enter the date has been discussed with me) (month/day/year) and the time (24-hour clock) signed. • Signature • Date/Time",
+      "page": 3
+    },
+    {
+      "number": "26",
+      "text": "Rated by Enter the name, signature, home unit, and position held on the incident • Name of the person preparing the form and rating the individual. Enter the date (month/day/year) and the time (24-hour clock) prepared. • Signature • Home Unit • Position Held on This Incident • Date/Time",
+      "page": 3
+    }
+  ],
+  "218": [
+    {
+      "number": "1",
+      "text": "Incident Name Enter the name assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "2",
+      "text": "Incident Number Enter the number assigned to the incident.",
+      "page": 1
+    },
+    {
+      "number": "3",
+      "text": "Date/Time Prepared Enter the date (month/day/year) and time (using the 24-hour clock) the form is prepared.",
+      "page": 1
+    },
+    {
+      "number": "4",
+      "text": "Vehicle/Equipment Enter the specific vehicle or equipment category (e.g., buses, generators, Category dozers, pickups/sedans, rental cars, etc.). Use a separate sheet for each vehicle or equipment category.",
+      "page": 1
+    },
+    {
+      "number": "5",
+      "text": "Vehicle/Equipment Record the following information: Information Order Request Number Enter the order request number for the resource as used by the jurisdiction or discipline, or the relevant EMAC order request number. Incident Identification Enter any special incident identification numbers or agency radio identifier Number assigned to the piece of equipment used only during the incident, if this system if used (e.g., “Decontamination Unit 2,” or “Water Tender 14”). Vehicle or Equipment Enter the specific vehicle or equipment classification (e.g., bus, backhoe, Classification Type 2 engine, etc.) as relevant. Vehicle or Equipment Enter the vehicle or equipment manufacturer name (e.g., “GMC,” Make “International”). Category/Kind/Type, Enter the vehicle or equipment category/kind/type, capacity, or size (e.g., 30- Capacity, or Size person bus, 3/4-ton truck, 50 kW generator). Vehicle or Equipment Indicate any vehicle or equipment features such as 2WD, 4WD, towing Features capability, number of axles, heavy-duty tires, high clearance, automatic vehicle locator (AVL), etc. Agency or Owner Enter the name of the agency or owner of the vehicle or equipment. Operator Name or Contact Enter the operator name and/or contact information (cell phone, radio frequency, etc.). Vehicle License or Enter the license plate number or another identification number (such as a Identification Number serial or rig number) of the vehicle or equipment. Incident Assignment Enter where the vehicle or equipment will be located at the incident and its function (use abbreviations per discipline or jurisdiction).",
+      "page": 1
+    },
+    {
+      "number": "5",
+      "text": "Incident Start Date and Indicate start date (month/day/year) and time (using the 24-hour clock) for (continued) Time driver or for equipment as may be relevant. Incident Release Date and Enter the date (month/day/year) and time (using the 24-hour clock) the Time vehicle or equipment is released from the incident.",
+      "page": 2
+    },
+    {
+      "number": "6",
+      "text": "Prepared by Enter the name, ICS position/title, and signature of the person preparing the • Name form. • Position/Title • Signature",
+      "page": 2
+    }
+  ]
+}

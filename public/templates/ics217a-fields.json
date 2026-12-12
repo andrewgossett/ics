@@ -1,0 +1,1820 @@
+[
+  {
+    "name": "Frequency Band",
+    "rect": [
+      439.8,
+      517.56,
+      586.68,
+      546.36
+    ]
+  },
+  {
+    "name": "Description",
+    "rect": [
+      589.44,
+      517.56,
+      770.76,
+      546.36
+    ]
+  },
+  {
+    "name": "Pg NoRow1",
+    "rect": [
+      19.56,
+      460.8,
+      36.0,
+      479.4
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow1",
+    "rect": [
+      38.04,
+      460.8,
+      108.24,
+      479.4
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow1",
+    "rect": [
+      110.28,
+      460.8,
+      204.12,
+      479.4
+    ]
+  },
+  {
+    "name": "Eligible UsersRow1",
+    "rect": [
+      206.16,
+      460.8,
+      287.64,
+      479.4
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow1",
+    "rect": [
+      289.68,
+      460.8,
+      381.96,
+      479.4
+    ]
+  },
+  {
+    "name": "RX ToneNACRow1",
+    "rect": [
+      384.0,
+      460.8,
+      437.4,
+      479.4
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow1",
+    "rect": [
+      439.44,
+      460.8,
+      531.72,
+      479.4
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow1",
+    "rect": [
+      533.76,
+      460.8,
+      587.04,
+      479.4
+    ]
+  },
+  {
+    "name": "Mode A D or MRow1",
+    "rect": [
+      589.08,
+      460.8,
+      623.4,
+      479.4
+    ]
+  },
+  {
+    "name": "RemarksRow1",
+    "rect": [
+      625.44,
+      460.8,
+      771.12,
+      479.4
+    ]
+  },
+  {
+    "name": "Pg NoRow2",
+    "rect": [
+      19.56,
+      440.64,
+      36.0,
+      459.24
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow2",
+    "rect": [
+      38.04,
+      440.64,
+      108.24,
+      459.24
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow2",
+    "rect": [
+      110.28,
+      440.64,
+      204.12,
+      459.24
+    ]
+  },
+  {
+    "name": "Eligible UsersRow2",
+    "rect": [
+      206.16,
+      440.64,
+      287.64,
+      459.24
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow2",
+    "rect": [
+      289.68,
+      440.64,
+      381.96,
+      459.24
+    ]
+  },
+  {
+    "name": "RX ToneNACRow2",
+    "rect": [
+      384.0,
+      440.64,
+      437.4,
+      459.24
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow2",
+    "rect": [
+      439.44,
+      440.64,
+      531.72,
+      459.24
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow2",
+    "rect": [
+      533.76,
+      440.64,
+      587.04,
+      459.24
+    ]
+  },
+  {
+    "name": "Mode A D or MRow2",
+    "rect": [
+      589.08,
+      440.64,
+      623.4,
+      459.24
+    ]
+  },
+  {
+    "name": "RemarksRow2",
+    "rect": [
+      625.44,
+      440.64,
+      771.12,
+      459.24
+    ]
+  },
+  {
+    "name": "Pg NoRow3",
+    "rect": [
+      19.56,
+      420.48,
+      36.0,
+      439.08
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow3",
+    "rect": [
+      38.04,
+      420.48,
+      108.24,
+      439.08
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow3",
+    "rect": [
+      110.28,
+      420.48,
+      204.12,
+      439.08
+    ]
+  },
+  {
+    "name": "Eligible UsersRow3",
+    "rect": [
+      206.16,
+      420.48,
+      287.64,
+      439.08
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow3",
+    "rect": [
+      289.68,
+      420.48,
+      381.96,
+      439.08
+    ]
+  },
+  {
+    "name": "RX ToneNACRow3",
+    "rect": [
+      384.0,
+      420.48,
+      437.4,
+      439.08
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow3",
+    "rect": [
+      439.44,
+      420.48,
+      531.72,
+      439.08
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow3",
+    "rect": [
+      533.76,
+      420.48,
+      587.04,
+      439.08
+    ]
+  },
+  {
+    "name": "Mode A D or MRow3",
+    "rect": [
+      589.08,
+      420.48,
+      623.4,
+      439.08
+    ]
+  },
+  {
+    "name": "RemarksRow3",
+    "rect": [
+      625.44,
+      420.48,
+      771.12,
+      439.08
+    ]
+  },
+  {
+    "name": "Pg NoRow4",
+    "rect": [
+      19.56,
+      400.32,
+      36.0,
+      418.92
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow4",
+    "rect": [
+      38.04,
+      400.32,
+      108.24,
+      418.92
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow4",
+    "rect": [
+      110.28,
+      400.32,
+      204.12,
+      418.92
+    ]
+  },
+  {
+    "name": "Eligible UsersRow4",
+    "rect": [
+      206.16,
+      400.32,
+      287.64,
+      418.92
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow4",
+    "rect": [
+      289.68,
+      400.32,
+      381.96,
+      418.92
+    ]
+  },
+  {
+    "name": "RX ToneNACRow4",
+    "rect": [
+      384.0,
+      400.32,
+      437.4,
+      418.92
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow4",
+    "rect": [
+      439.44,
+      400.32,
+      531.72,
+      418.92
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow4",
+    "rect": [
+      533.76,
+      400.32,
+      587.04,
+      418.92
+    ]
+  },
+  {
+    "name": "Mode A D or MRow4",
+    "rect": [
+      589.08,
+      400.32,
+      623.4,
+      418.92
+    ]
+  },
+  {
+    "name": "RemarksRow4",
+    "rect": [
+      625.44,
+      400.32,
+      771.12,
+      418.92
+    ]
+  },
+  {
+    "name": "Pg NoRow5",
+    "rect": [
+      19.56,
+      380.16,
+      36.0,
+      398.76
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow5",
+    "rect": [
+      38.04,
+      380.16,
+      108.24,
+      398.76
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow5",
+    "rect": [
+      110.28,
+      380.16,
+      204.12,
+      398.76
+    ]
+  },
+  {
+    "name": "Eligible UsersRow5",
+    "rect": [
+      206.16,
+      380.16,
+      287.64,
+      398.76
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow5",
+    "rect": [
+      289.68,
+      380.16,
+      381.96,
+      398.76
+    ]
+  },
+  {
+    "name": "RX ToneNACRow5",
+    "rect": [
+      384.0,
+      380.16,
+      437.4,
+      398.76
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow5",
+    "rect": [
+      439.44,
+      380.16,
+      531.72,
+      398.76
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow5",
+    "rect": [
+      533.76,
+      380.16,
+      587.04,
+      398.76
+    ]
+  },
+  {
+    "name": "Mode A D or MRow5",
+    "rect": [
+      589.08,
+      380.16,
+      623.4,
+      398.76
+    ]
+  },
+  {
+    "name": "RemarksRow5",
+    "rect": [
+      625.44,
+      380.16,
+      771.12,
+      398.76
+    ]
+  },
+  {
+    "name": "Pg NoRow6",
+    "rect": [
+      19.56,
+      360.0,
+      36.0,
+      378.6
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow6",
+    "rect": [
+      38.04,
+      360.0,
+      108.24,
+      378.6
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow6",
+    "rect": [
+      110.28,
+      360.0,
+      204.12,
+      378.6
+    ]
+  },
+  {
+    "name": "Eligible UsersRow6",
+    "rect": [
+      206.16,
+      360.0,
+      287.64,
+      378.6
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow6",
+    "rect": [
+      289.68,
+      360.0,
+      381.96,
+      378.6
+    ]
+  },
+  {
+    "name": "RX ToneNACRow6",
+    "rect": [
+      384.0,
+      360.0,
+      437.4,
+      378.6
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow6",
+    "rect": [
+      439.44,
+      360.0,
+      531.72,
+      378.6
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow6",
+    "rect": [
+      533.76,
+      360.0,
+      587.04,
+      378.6
+    ]
+  },
+  {
+    "name": "Mode A D or MRow6",
+    "rect": [
+      589.08,
+      360.0,
+      623.4,
+      378.6
+    ]
+  },
+  {
+    "name": "RemarksRow6",
+    "rect": [
+      625.44,
+      360.0,
+      771.12,
+      378.6
+    ]
+  },
+  {
+    "name": "Pg NoRow7",
+    "rect": [
+      19.56,
+      339.84,
+      36.0,
+      358.44
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow7",
+    "rect": [
+      38.04,
+      339.84,
+      108.24,
+      358.44
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow7",
+    "rect": [
+      110.28,
+      339.84,
+      204.12,
+      358.44
+    ]
+  },
+  {
+    "name": "Eligible UsersRow7",
+    "rect": [
+      206.16,
+      339.84,
+      287.64,
+      358.44
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow7",
+    "rect": [
+      289.68,
+      339.84,
+      381.96,
+      358.44
+    ]
+  },
+  {
+    "name": "RX ToneNACRow7",
+    "rect": [
+      384.0,
+      339.84,
+      437.4,
+      358.44
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow7",
+    "rect": [
+      439.44,
+      339.84,
+      531.72,
+      358.44
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow7",
+    "rect": [
+      533.76,
+      339.84,
+      587.04,
+      358.44
+    ]
+  },
+  {
+    "name": "Mode A D or MRow7",
+    "rect": [
+      589.08,
+      339.84,
+      623.4,
+      358.44
+    ]
+  },
+  {
+    "name": "RemarksRow7",
+    "rect": [
+      625.44,
+      339.84,
+      771.12,
+      358.44
+    ]
+  },
+  {
+    "name": "Pg NoRow8",
+    "rect": [
+      19.56,
+      319.68,
+      36.0,
+      338.28
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow8",
+    "rect": [
+      38.04,
+      319.68,
+      108.24,
+      338.28
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow8",
+    "rect": [
+      110.28,
+      319.68,
+      204.12,
+      338.28
+    ]
+  },
+  {
+    "name": "Eligible UsersRow8",
+    "rect": [
+      206.16,
+      319.68,
+      287.64,
+      338.28
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow8",
+    "rect": [
+      289.68,
+      319.68,
+      381.96,
+      338.28
+    ]
+  },
+  {
+    "name": "RX ToneNACRow8",
+    "rect": [
+      384.0,
+      319.68,
+      437.4,
+      338.28
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow8",
+    "rect": [
+      439.44,
+      319.68,
+      531.72,
+      338.28
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow8",
+    "rect": [
+      533.76,
+      319.68,
+      587.04,
+      338.28
+    ]
+  },
+  {
+    "name": "Mode A D or MRow8",
+    "rect": [
+      589.08,
+      319.68,
+      623.4,
+      338.28
+    ]
+  },
+  {
+    "name": "RemarksRow8",
+    "rect": [
+      625.44,
+      319.68,
+      771.12,
+      338.28
+    ]
+  },
+  {
+    "name": "Pg NoRow9",
+    "rect": [
+      19.56,
+      299.52,
+      36.0,
+      318.12
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow9",
+    "rect": [
+      38.04,
+      299.52,
+      108.24,
+      318.12
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow9",
+    "rect": [
+      110.28,
+      299.52,
+      204.12,
+      318.12
+    ]
+  },
+  {
+    "name": "Eligible UsersRow9",
+    "rect": [
+      206.16,
+      299.52,
+      287.64,
+      318.12
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow9",
+    "rect": [
+      289.68,
+      299.52,
+      381.96,
+      318.12
+    ]
+  },
+  {
+    "name": "RX ToneNACRow9",
+    "rect": [
+      384.0,
+      299.52,
+      437.4,
+      318.12
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow9",
+    "rect": [
+      439.44,
+      299.52,
+      531.72,
+      318.12
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow9",
+    "rect": [
+      533.76,
+      299.52,
+      587.04,
+      318.12
+    ]
+  },
+  {
+    "name": "Mode A D or MRow9",
+    "rect": [
+      589.08,
+      299.52,
+      623.4,
+      318.12
+    ]
+  },
+  {
+    "name": "RemarksRow9",
+    "rect": [
+      625.44,
+      299.52,
+      771.12,
+      318.12
+    ]
+  },
+  {
+    "name": "Pg NoRow10",
+    "rect": [
+      19.68,
+      279.24,
+      35.88,
+      297.84
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow10",
+    "rect": [
+      38.16,
+      279.24,
+      108.12,
+      297.84
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow10",
+    "rect": [
+      110.4,
+      279.24,
+      204.0,
+      297.84
+    ]
+  },
+  {
+    "name": "Eligible UsersRow10",
+    "rect": [
+      206.28,
+      279.24,
+      287.52,
+      297.84
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow10",
+    "rect": [
+      289.8,
+      279.24,
+      381.84,
+      297.84
+    ]
+  },
+  {
+    "name": "RX ToneNACRow10",
+    "rect": [
+      384.12,
+      279.24,
+      437.28,
+      297.84
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow10",
+    "rect": [
+      439.56,
+      279.24,
+      531.6,
+      297.84
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow10",
+    "rect": [
+      533.88,
+      279.24,
+      586.92,
+      297.84
+    ]
+  },
+  {
+    "name": "Mode A D or MRow10",
+    "rect": [
+      589.2,
+      279.24,
+      623.28,
+      297.84
+    ]
+  },
+  {
+    "name": "RemarksRow10",
+    "rect": [
+      625.56,
+      279.24,
+      771.0,
+      297.84
+    ]
+  },
+  {
+    "name": "Pg NoRow11",
+    "rect": [
+      19.56,
+      259.08,
+      36.0,
+      277.68
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow11",
+    "rect": [
+      38.04,
+      259.08,
+      108.24,
+      277.68
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow11",
+    "rect": [
+      110.28,
+      259.08,
+      204.12,
+      277.68
+    ]
+  },
+  {
+    "name": "Eligible UsersRow11",
+    "rect": [
+      206.16,
+      259.08,
+      287.64,
+      277.68
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow11",
+    "rect": [
+      289.68,
+      259.08,
+      381.96,
+      277.68
+    ]
+  },
+  {
+    "name": "RX ToneNACRow11",
+    "rect": [
+      384.0,
+      259.08,
+      437.4,
+      277.68
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow11",
+    "rect": [
+      439.44,
+      259.08,
+      531.72,
+      277.68
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow11",
+    "rect": [
+      533.76,
+      259.08,
+      587.04,
+      277.68
+    ]
+  },
+  {
+    "name": "Mode A D or MRow11",
+    "rect": [
+      589.08,
+      259.08,
+      623.4,
+      277.68
+    ]
+  },
+  {
+    "name": "RemarksRow11",
+    "rect": [
+      625.44,
+      259.08,
+      771.12,
+      277.68
+    ]
+  },
+  {
+    "name": "Pg NoRow12",
+    "rect": [
+      19.44,
+      243.6,
+      36.12,
+      257.64
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow12",
+    "rect": [
+      37.92,
+      243.6,
+      108.36,
+      257.64
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow12",
+    "rect": [
+      110.16,
+      243.6,
+      204.24,
+      257.64
+    ]
+  },
+  {
+    "name": "Eligible UsersRow12",
+    "rect": [
+      206.04,
+      243.6,
+      287.76,
+      257.64
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow12",
+    "rect": [
+      289.56,
+      243.6,
+      382.08,
+      257.64
+    ]
+  },
+  {
+    "name": "RX ToneNACRow12",
+    "rect": [
+      383.88,
+      243.6,
+      437.52,
+      257.64
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow12",
+    "rect": [
+      439.32,
+      243.6,
+      531.84,
+      257.64
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow12",
+    "rect": [
+      533.64,
+      243.6,
+      587.16,
+      257.64
+    ]
+  },
+  {
+    "name": "Mode A D or MRow12",
+    "rect": [
+      588.96,
+      243.6,
+      623.52,
+      257.64
+    ]
+  },
+  {
+    "name": "RemarksRow12",
+    "rect": [
+      625.32,
+      243.6,
+      771.24,
+      257.64
+    ]
+  },
+  {
+    "name": "Pg NoRow13",
+    "rect": [
+      19.44,
+      228.12,
+      36.12,
+      242.16
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow13",
+    "rect": [
+      37.92,
+      228.12,
+      108.36,
+      242.16
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow13",
+    "rect": [
+      110.16,
+      228.12,
+      204.24,
+      242.16
+    ]
+  },
+  {
+    "name": "Eligible UsersRow13",
+    "rect": [
+      206.04,
+      228.12,
+      287.76,
+      242.16
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow13",
+    "rect": [
+      289.56,
+      228.12,
+      382.08,
+      242.16
+    ]
+  },
+  {
+    "name": "RX ToneNACRow13",
+    "rect": [
+      383.88,
+      228.12,
+      437.52,
+      242.16
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow13",
+    "rect": [
+      439.32,
+      228.12,
+      531.84,
+      242.16
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow13",
+    "rect": [
+      533.64,
+      228.12,
+      587.16,
+      242.16
+    ]
+  },
+  {
+    "name": "Mode A D or MRow13",
+    "rect": [
+      588.96,
+      228.12,
+      623.52,
+      242.16
+    ]
+  },
+  {
+    "name": "RemarksRow13",
+    "rect": [
+      625.32,
+      228.12,
+      771.24,
+      242.16
+    ]
+  },
+  {
+    "name": "Pg NoRow14",
+    "rect": [
+      19.44,
+      212.64,
+      36.12,
+      226.68
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow14",
+    "rect": [
+      37.92,
+      212.64,
+      108.36,
+      226.68
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow14",
+    "rect": [
+      110.16,
+      212.64,
+      204.24,
+      226.68
+    ]
+  },
+  {
+    "name": "Eligible UsersRow14",
+    "rect": [
+      206.04,
+      212.64,
+      287.76,
+      226.68
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow14",
+    "rect": [
+      289.56,
+      212.64,
+      382.08,
+      226.68
+    ]
+  },
+  {
+    "name": "RX ToneNACRow14",
+    "rect": [
+      383.88,
+      212.64,
+      437.52,
+      226.68
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow14",
+    "rect": [
+      439.32,
+      212.64,
+      531.84,
+      226.68
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow14",
+    "rect": [
+      533.64,
+      212.64,
+      587.16,
+      226.68
+    ]
+  },
+  {
+    "name": "Mode A D or MRow14",
+    "rect": [
+      588.96,
+      212.64,
+      623.52,
+      226.68
+    ]
+  },
+  {
+    "name": "RemarksRow14",
+    "rect": [
+      625.32,
+      212.64,
+      771.24,
+      226.68
+    ]
+  },
+  {
+    "name": "Pg NoRow15",
+    "rect": [
+      19.44,
+      197.16,
+      36.12,
+      211.2
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow15",
+    "rect": [
+      37.92,
+      197.16,
+      108.36,
+      211.2
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow15",
+    "rect": [
+      110.16,
+      197.16,
+      204.24,
+      211.2
+    ]
+  },
+  {
+    "name": "Eligible UsersRow15",
+    "rect": [
+      206.04,
+      197.16,
+      287.76,
+      211.2
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow15",
+    "rect": [
+      289.56,
+      197.16,
+      382.08,
+      211.2
+    ]
+  },
+  {
+    "name": "RX ToneNACRow15",
+    "rect": [
+      383.88,
+      197.16,
+      437.52,
+      211.2
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow15",
+    "rect": [
+      439.32,
+      197.16,
+      531.84,
+      211.2
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow15",
+    "rect": [
+      533.64,
+      197.16,
+      587.16,
+      211.2
+    ]
+  },
+  {
+    "name": "Mode A D or MRow15",
+    "rect": [
+      588.96,
+      197.16,
+      623.52,
+      211.2
+    ]
+  },
+  {
+    "name": "RemarksRow15",
+    "rect": [
+      625.32,
+      197.16,
+      771.24,
+      211.2
+    ]
+  },
+  {
+    "name": "Pg NoRow16",
+    "rect": [
+      19.44,
+      181.68,
+      36.12,
+      195.72
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow16",
+    "rect": [
+      37.92,
+      181.68,
+      108.36,
+      195.72
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow16",
+    "rect": [
+      110.16,
+      181.68,
+      204.24,
+      195.72
+    ]
+  },
+  {
+    "name": "Eligible UsersRow16",
+    "rect": [
+      206.04,
+      181.68,
+      287.76,
+      195.72
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow16",
+    "rect": [
+      289.56,
+      181.68,
+      382.08,
+      195.72
+    ]
+  },
+  {
+    "name": "RX ToneNACRow16",
+    "rect": [
+      383.88,
+      181.68,
+      437.52,
+      195.72
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow16",
+    "rect": [
+      439.32,
+      181.68,
+      531.84,
+      195.72
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow16",
+    "rect": [
+      533.64,
+      181.68,
+      587.16,
+      195.72
+    ]
+  },
+  {
+    "name": "Mode A D or MRow16",
+    "rect": [
+      588.96,
+      181.68,
+      623.52,
+      195.72
+    ]
+  },
+  {
+    "name": "RemarksRow16",
+    "rect": [
+      625.32,
+      181.68,
+      771.24,
+      195.72
+    ]
+  },
+  {
+    "name": "Pg NoRow17",
+    "rect": [
+      19.44,
+      166.2,
+      36.12,
+      180.24
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow17",
+    "rect": [
+      37.92,
+      166.2,
+      108.36,
+      180.24
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow17",
+    "rect": [
+      110.16,
+      166.2,
+      204.24,
+      180.24
+    ]
+  },
+  {
+    "name": "Eligible UsersRow17",
+    "rect": [
+      206.04,
+      166.2,
+      287.76,
+      180.24
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow17",
+    "rect": [
+      289.56,
+      166.2,
+      382.08,
+      180.24
+    ]
+  },
+  {
+    "name": "RX ToneNACRow17",
+    "rect": [
+      383.88,
+      166.2,
+      437.52,
+      180.24
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow17",
+    "rect": [
+      439.32,
+      166.2,
+      531.84,
+      180.24
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow17",
+    "rect": [
+      533.64,
+      166.2,
+      587.16,
+      180.24
+    ]
+  },
+  {
+    "name": "Mode A D or MRow17",
+    "rect": [
+      588.96,
+      166.2,
+      623.52,
+      180.24
+    ]
+  },
+  {
+    "name": "RemarksRow17",
+    "rect": [
+      625.32,
+      166.2,
+      771.24,
+      180.24
+    ]
+  },
+  {
+    "name": "Pg NoRow18",
+    "rect": [
+      19.44,
+      150.72,
+      36.12,
+      164.76
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow18",
+    "rect": [
+      37.92,
+      150.72,
+      108.36,
+      164.76
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow18",
+    "rect": [
+      110.16,
+      150.72,
+      204.24,
+      164.76
+    ]
+  },
+  {
+    "name": "Eligible UsersRow18",
+    "rect": [
+      206.04,
+      150.72,
+      287.76,
+      164.76
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow18",
+    "rect": [
+      289.56,
+      150.72,
+      382.08,
+      164.76
+    ]
+  },
+  {
+    "name": "RX ToneNACRow18",
+    "rect": [
+      383.88,
+      150.72,
+      437.52,
+      164.76
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow18",
+    "rect": [
+      439.32,
+      150.72,
+      531.84,
+      164.76
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow18",
+    "rect": [
+      533.64,
+      150.72,
+      587.16,
+      164.76
+    ]
+  },
+  {
+    "name": "Mode A D or MRow18",
+    "rect": [
+      588.96,
+      150.72,
+      623.52,
+      164.76
+    ]
+  },
+  {
+    "name": "RemarksRow18",
+    "rect": [
+      625.32,
+      150.72,
+      771.24,
+      164.76
+    ]
+  },
+  {
+    "name": "Pg NoRow19",
+    "rect": [
+      19.44,
+      135.24,
+      36.12,
+      149.28
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow19",
+    "rect": [
+      37.92,
+      135.24,
+      108.36,
+      149.28
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow19",
+    "rect": [
+      110.16,
+      135.24,
+      204.24,
+      149.28
+    ]
+  },
+  {
+    "name": "Eligible UsersRow19",
+    "rect": [
+      206.04,
+      135.24,
+      287.76,
+      149.28
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow19",
+    "rect": [
+      289.56,
+      135.24,
+      382.08,
+      149.28
+    ]
+  },
+  {
+    "name": "RX ToneNACRow19",
+    "rect": [
+      383.88,
+      135.24,
+      437.52,
+      149.28
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow19",
+    "rect": [
+      439.32,
+      135.24,
+      531.84,
+      149.28
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow19",
+    "rect": [
+      533.64,
+      135.24,
+      587.16,
+      149.28
+    ]
+  },
+  {
+    "name": "Mode A D or MRow19",
+    "rect": [
+      588.96,
+      135.24,
+      623.52,
+      149.28
+    ]
+  },
+  {
+    "name": "RemarksRow19",
+    "rect": [
+      625.32,
+      135.24,
+      771.24,
+      149.28
+    ]
+  },
+  {
+    "name": "Pg NoRow20",
+    "rect": [
+      19.44,
+      119.76,
+      36.12,
+      133.8
+    ]
+  },
+  {
+    "name": "Channel ConfigurationRow20",
+    "rect": [
+      37.92,
+      119.76,
+      108.36,
+      133.8
+    ]
+  },
+  {
+    "name": "Channel NameTrunked Radio System TalkgroupRow20",
+    "rect": [
+      110.16,
+      119.76,
+      204.24,
+      133.8
+    ]
+  },
+  {
+    "name": "Eligible UsersRow20",
+    "rect": [
+      206.04,
+      119.76,
+      287.76,
+      133.8
+    ]
+  },
+  {
+    "name": "RX Freq N or WRow20",
+    "rect": [
+      289.56,
+      119.76,
+      382.08,
+      133.8
+    ]
+  },
+  {
+    "name": "RX ToneNACRow20",
+    "rect": [
+      383.88,
+      119.76,
+      437.52,
+      133.8
+    ]
+  },
+  {
+    "name": "TX Freq N or WRow20",
+    "rect": [
+      439.32,
+      119.76,
+      531.84,
+      133.8
+    ]
+  },
+  {
+    "name": "Tx ToneNACRow20",
+    "rect": [
+      533.64,
+      119.76,
+      587.16,
+      133.8
+    ]
+  },
+  {
+    "name": "Mode A D or MRow20",
+    "rect": [
+      588.96,
+      119.76,
+      623.52,
+      133.8
+    ]
+  },
+  {
+    "name": "RemarksRow20",
+    "rect": [
+      625.32,
+      119.76,
+      771.24,
+      133.8
+    ]
+  }
+]

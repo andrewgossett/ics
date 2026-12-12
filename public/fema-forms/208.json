@@ -1,0 +1,329 @@
+{
+  "id": "208",
+  "title": "Safety Message-Plan",
+  "url": "https://training.fema.gov/EMIWeb/IS/ICSResource/assets/ICS%20Forms//ICS%20Form%20208%2C%20Safety%20Message-Plan%20%28v3.1%29.pdf",
+  "file": "/fema-forms/208.pdf",
+  "sha256": "429f4db68a0899aca9752f9de73ffd33e418e40ed5c68a23aa65a3c58dc04eab",
+  "pages": [
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": "  \nSAFETY MESSAGE/PLAN (ICS 208) \n1. Incident Name:   2. Operational Period: Date Fro m: Date To:\nTime F\nrom: Time To:  \n3. Safety Message/Expanded Safety Message, Safety Plan, Site Safety Plan:  \n \n4. Site Safety Plan Required? Yes \uf063 No \uf063\nApproved Site Safety Plan(s) Located At:   \n5. Prepared by: Name: Position/Title: Signature:\nICS 208 IAP Page _____ Date/Time:    "
+    },
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": "  \nICS 208 \nSafety Message/Plan \n \nPurpose.  The Safety Message/Plan (ICS 208) expands on the Safety Message and Site Safety Plan.  \n \nPreparation.  The ICS 208 is an optional form that may be included and completed by the Safety Officer for the Incident \nAction Plan (IAP). \n \nDistribution.  The ICS 208, if developed, will be reproduced with the IAP and given to all recipients as part of the IAP .  All \ncompleted original forms must be given to the Documentation Unit. \n \nNotes: \n\u2022 The ICS 208 may serve (optionally) as part of the IAP. \n\u2022 Use additional copies for continuation sheets as needed, and indicate pagination as used. \n \nBlock \nNumber Block Title Instructions \n1 Incident Name Enter the name assigned to the incident. \n2 \nOperational Period \n\u2022 Date and Time From  \n\u2022 Date and Time To \nEnter the start date (month/day/year) and time (using the 24-hour \nclock) and end date and time for the operational period to which the \nform applies. \n3 \nSafety Message/Expanded \nSafety Message, Safety Plan, \nSite Safety Plan \nEnter clear, concise statements for safety message(s), priorities, and \nkey command emphasis/decisions/directions.  Enter information such \nas known safety hazards and specific precautions to be observed \nduring this operational period.  If needed, additional safety message(s) \nshould be referenced and attached.  \n4 Site Safety Plan Required? \nYes \uf063  No \uf063 \nCheck whether or not a site safety plan is required for this incident. \nApproved Site Safety Plan(s) \nLocated At \nEnter where the approved Site Safety Plan(s) is located. \n5 \nPrepared by \n\u2022 Name \n\u2022 Position/Title \n\u2022 Signature \n\u2022 Date/Time \nEnter the name, ICS position, and signature of the person preparing \nthe form.  Enter date (month/day/year) and time prepared (24-hour \nclock).   \n "
+    }
+  ],
+  "fields": [
+    {
+      "name": "1 Incident Name_12",
+      "label": "1. Incident Name:",
+      "page": 0,
+      "rect": [
+        38.0504,
+        706.197,
+        232.44,
+        725.827
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date From",
+      "label": "Date From",
+      "page": 0,
+      "rect": [
+        401.221,
+        723.56,
+        460.101,
+        736.786
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Date To",
+      "label": "Date To",
+      "page": 0,
+      "rect": [
+        503.378,
+        722.948,
+        565.852,
+        736.176
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Time From",
+      "label": "Time From",
+      "page": 0,
+      "rect": [
+        400.596,
+        708.641,
+        460.075,
+        721.867
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Time To",
+      "label": "Time To",
+      "page": 0,
+      "rect": [
+        503.378,
+        707.948,
+        566.451,
+        721.174
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Safety MessageExpanded Safety Message Safety Plan Site Safety Plan",
+      "label": "3. Safety Message/Expanded Safety Message, Safety Plan, Site Safety Plan:",
+      "page": 0,
+      "rect": [
+        36.1235,
+        129.833,
+        572.403,
+        691.2
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Site Safety Plan Required? Yes",
+      "label": "Site Safety Plan Required? Yes",
+      "page": 0,
+      "rect": [
+        203.236,
+        112.416,
+        216.982,
+        124.852
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Site Safety Plan Required? No",
+      "label": "Site Safety Plan Required? No",
+      "page": 0,
+      "rect": [
+        233.345,
+        112.416,
+        247.091,
+        124.852
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "4 Site Safety Plan Required Yes No Approved Site Safety Plans Located At",
+      "label": "4. Site Safety Plan Required? Yes No Approved Site Safety Plan(s) Located At:",
+      "page": 0,
+      "rect": [
+        246.36,
+        97.5565,
+        574.44,
+        125.397
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Prepared by Name",
+      "label": "5. Prepared by: Name",
+      "page": 0,
+      "rect": [
+        148.931,
+        82.5565,
+        252.12,
+        94.1965
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "PositionTitle_10",
+      "label": "Position/Title",
+      "page": 0,
+      "rect": [
+        318.487,
+        82.5565,
+        414.0,
+        94.1965
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Signature_14",
+      "label": "Signature",
+      "page": 0,
+      "rect": [
+        465.12,
+        80.76,
+        570.48,
+        92.4
+      ],
+      "rotation": 0,
+      "kind": "Sig",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "IAP Page_7",
+      "label": "IAP Page",
+      "page": 0,
+      "rect": [
+        195.72,
+        62.76,
+        223.44,
+        74.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "DateTime_12",
+      "label": "Date/Time",
+      "page": 0,
+      "rect": [
+        312.24,
+        62.88,
+        570.48,
+        74.52
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    }
+  ]
+}

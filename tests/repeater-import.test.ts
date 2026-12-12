@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {newPlan} from '../src/model';
+import {validateLookups} from '../src/lookups';
+import {stageRepeaters,saveImportedRepeaters,readRepeaterSpreadsheet,repeaterTemplateCSV} from '../src/repeater-import';
+const header=['Channel name','Output MHz','Input MHz','Latitude','Longitude','State','Call sign','Contact name','Phone','Email'];
+const data=['County repeater',155.7,153.8,35.9,-86.6,'TN','WXYZ123','Radio Shop','615-555-0100','radio@example.org'];
+test('repeater import preserves site and contact details with correct input/output orientation',()=>{const s=stageRepeaters([header,data],'local.csv');assert.deepEqual(s.errors,[]);assert.equal(s.rows[0].frequencyHz,155700000);assert.equal(s.rows[0].directory?.inputHz,153800000);assert.equal(s.rows[0].contact?.phone,'615-555-0100');const p=newPlan();assert.equal(saveImportedRepeaters(p,s.rows),1);assert.equal(saveImportedRepeaters(p,s.rows),0);validateLookups(p.lookups);});
+test('invalid coordinates, missing headers and formulas do not silently import',()=>{assert.match(stageRepeaters([header,[...data.slice(0,3),'',-86.6]],'x').errors[0],/latitude/);assert.match(stageRepeaters([header,[...data.slice(0,3),95,-86.6]],'x').errors[0],/latitude/);assert.match(stageRepeaters([['Name'],['Radio']],'x').errors.join(),/Missing required/);assert.equal(readRepeaterSpreadsheet(new TextEncoder().encode(repeaterTemplateCSV),'template.csv').rows.length,0);});
+test('repeater import refuses capacity overflow atomically',()=>{const p=newPlan(),s=stageRepeaters([header,data],'local.csv');saveImportedRepeaters(p,s.rows);const before=JSON.stringify(p.lookups);assert.throws(()=>saveImportedRepeaters(p,Array.from({length:501},(_,i)=>({...s.rows[0],id:String(i),callSign:'site'+i}))),/500/);assert.equal(JSON.stringify(p.lookups),before);});

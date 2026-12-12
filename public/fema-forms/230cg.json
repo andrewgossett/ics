@@ -1,0 +1,1021 @@
+{
+  "id": "230CG",
+  "title": "Daily Meeting Schedule",
+  "url": "https://training.fema.gov/EMIWeb/IS/ICSResource/assets/ICS%20Forms//ICS%20Form%20230CG%2C%20Daily%20Meeting%20Schedule%20%28v3%29.pdf",
+  "file": "/fema-forms/230cg.pdf",
+  "sha256": "d82f59af5f6497ff98f664320ba72bc686687da664b7f69f07e45d37e7d8beac",
+  "pages": [
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": "1. Incident Name 2. Operational Period (Date/Time)\nFrom: To:\nDAILY MEETING SCHEDULE \nICS 230-CG \n3. Meeting Schedule (Commonly-held meetings are included)\nDate/ Time Meeting Name Purpose Attendees Location \nUnified Command \nObjectives Meeting \nReview/ identify objectives \nfor the next operational \nperiod. \nUnified Command members UC Meeting Room \nCommand and General \nStaff meeting \nUC Presents direction to \nCommand and General \nStaff  \nUC, Command Staff, \nGeneral Staff, DOCL, SITL \nICP Meeting Room  \nTactics Meeting \nDevelop primary and \nalternate strategies/ to meet \nIncident Objectives for the \nnext Operational Period. \nPSC, OPS, LSC, RESL, \nSITL, SOFR, DOCL, COML, \nTHSP \nICP Meeting Room \nPlanning Meeting \nReview status and finalize \nstrategies/tactics and \nassignments to meet \nIncident Objectives for the \nnext Operational Period and \nget tacit approval of IAP. \nUC, Command Staff, \nGeneral Staff, SITL, DOCL, \nTHSP \nICP Meeting Room\n \nOperations Briefing \nPresent IAP and \nassignments to the \nSupervisors / Leaders for \nthe next Operational Period. \nIC/UC, Command Staff, \nGeneral Staff, Branch \nDirectors, Div./Grp Sups., \nTask Force/ Strik\ne Team \nLeaders and Unit Leaders \nICP Meeting Room \n4. Prepared by: (Situation Unit Leader) Date/Time \nDAILY MEETING SCHEDULE ICS 230-CG(Rev.09/05)"
+    }
+  ],
+  "fields": [
+    {
+      "name": "1 Incident Name",
+      "label": "1. Incident Name",
+      "page": 0,
+      "rect": [
+        67.92,
+        692.16,
+        196.68,
+        709.2
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "2 Operational Period DateTime: From",
+      "label": "2. Operational Period (Date/Time) From:",
+      "page": 0,
+      "rect": [
+        223.928,
+        692.768,
+        311.648,
+        708.426
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "2 Operational Period DateTime: To:",
+      "label": "2. Operational Period (Date/Time) To:",
+      "page": 0,
+      "rect": [
+        329.28,
+        692.16,
+        417.0,
+        708.429
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date TimeRow1",
+      "label": "Date/ Time_Row_1",
+      "page": 0,
+      "rect": [
+        68.16,
+        630.12,
+        120.48,
+        654.36
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Meeting NameRow1",
+      "label": "Meeting Name_Row_1",
+      "page": 0,
+      "rect": [
+        122.52,
+        630.12,
+        215.04,
+        654.36
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "PurposeRow1",
+      "label": "Purpose_Row_1",
+      "page": 0,
+      "rect": [
+        217.816,
+        630.12,
+        328.216,
+        654.36
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "AttendeesRow1",
+      "label": "Attendees_Row_1",
+      "page": 0,
+      "rect": [
+        329.52,
+        630.12,
+        440.04,
+        654.36
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "LocationRow1",
+      "label": "Location_Row_1",
+      "page": 0,
+      "rect": [
+        442.08,
+        630.12,
+        543.84,
+        654.36
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date TimeRow2",
+      "label": "Date/ Time_Row_2",
+      "page": 0,
+      "rect": [
+        68.52,
+        590.04,
+        120.12,
+        628.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date TimeRow3",
+      "label": "Date/ Time_Row_3",
+      "page": 0,
+      "rect": [
+        68.28,
+        562.08,
+        120.36,
+        588.6
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Meeting NameRow3",
+      "label": "Meeting Name_Row_3",
+      "page": 0,
+      "rect": [
+        123.863,
+        562.08,
+        216.143,
+        588.6
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "PurposeRow3",
+      "label": "Purpose_Row_3",
+      "page": 0,
+      "rect": [
+        217.2,
+        562.08,
+        327.36,
+        588.6
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "AttendeesRow3",
+      "label": "Attendees_Row_3",
+      "page": 0,
+      "rect": [
+        329.64,
+        562.08,
+        439.92,
+        588.6
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "LocationRow3",
+      "label": "Location_Row_3",
+      "page": 0,
+      "rect": [
+        442.2,
+        562.691,
+        543.72,
+        589.211
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date TimeRow4",
+      "label": "Date/ Time_Row_4",
+      "page": 0,
+      "rect": [
+        68.52,
+        522.0,
+        120.12,
+        560.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date TimeRow5",
+      "label": "Date/ Time_Row_5",
+      "page": 0,
+      "rect": [
+        68.28,
+        491.04,
+        120.36,
+        520.32
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Meeting NameRow5",
+      "label": "Meeting Name_Row_5",
+      "page": 0,
+      "rect": [
+        122.64,
+        491.04,
+        214.92,
+        520.32
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "PurposeRow5",
+      "label": "Purpose_Row_5",
+      "page": 0,
+      "rect": [
+        217.811,
+        491.04,
+        327.971,
+        520.32
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "AttendeesRow5",
+      "label": "Attendees_Row_5",
+      "page": 0,
+      "rect": [
+        331.474,
+        491.04,
+        441.754,
+        520.32
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "LocationRow5",
+      "label": "Location_Row_5",
+      "page": 0,
+      "rect": [
+        442.2,
+        491.04,
+        543.72,
+        520.32
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date TimeRow6",
+      "label": "Date/ Time_Row_6",
+      "page": 0,
+      "rect": [
+        68.52,
+        441.24,
+        120.12,
+        488.76
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date TimeRow7",
+      "label": "Date/ Time_Row_7",
+      "page": 0,
+      "rect": [
+        68.28,
+        406.44,
+        120.36,
+        437.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Meeting NameRow7",
+      "label": "Meeting NameRow7",
+      "page": 0,
+      "rect": [
+        122.64,
+        406.44,
+        214.92,
+        437.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "PurposeRow7",
+      "label": "Purpose_Row_7",
+      "page": 0,
+      "rect": [
+        217.2,
+        406.44,
+        327.36,
+        437.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "AttendeesRow7",
+      "label": "Attendees_Row_7",
+      "page": 0,
+      "rect": [
+        331.474,
+        406.44,
+        441.754,
+        437.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "LocationRow7",
+      "label": "Location_Row_7",
+      "page": 0,
+      "rect": [
+        442.2,
+        406.44,
+        543.72,
+        437.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date TimeRow8",
+      "label": "Date/ Time_Row_8",
+      "page": 0,
+      "rect": [
+        68.52,
+        336.96,
+        120.12,
+        402.96
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date TimeRow9",
+      "label": "Date/ Time_Row_9",
+      "page": 0,
+      "rect": [
+        68.52,
+        294.12,
+        120.12,
+        335.28
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Meeting NameRow9",
+      "label": "Meeting NameRow9",
+      "page": 0,
+      "rect": [
+        123.491,
+        294.731,
+        215.291,
+        335.891
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "PurposeRow9",
+      "label": "Purpose_Row_9",
+      "page": 0,
+      "rect": [
+        217.44,
+        293.509,
+        327.12,
+        334.669
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "AttendeesRow9",
+      "label": "Attendees_Row_9",
+      "page": 0,
+      "rect": [
+        329.88,
+        294.12,
+        439.68,
+        335.28
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "LocationRow9",
+      "label": "Location_Row_9",
+      "page": 0,
+      "rect": [
+        442.44,
+        294.12,
+        543.48,
+        335.28
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date TimeRow10",
+      "label": "Date/ Time_Row_10",
+      "page": 0,
+      "rect": [
+        68.52,
+        235.56,
+        120.12,
+        292.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date TimeRow11",
+      "label": "Date/ Time_Row_11",
+      "page": 0,
+      "rect": [
+        68.52,
+        192.72,
+        120.12,
+        233.88
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Meeting NameRow11",
+      "label": "Meeting NameRow11",
+      "page": 0,
+      "rect": [
+        122.88,
+        192.109,
+        214.68,
+        233.269
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "PurposeRow11",
+      "label": "PurposeRow11",
+      "page": 0,
+      "rect": [
+        218.051,
+        192.72,
+        327.731,
+        233.88
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "AttendeesRow11",
+      "label": "Attendees_Row_11",
+      "page": 0,
+      "rect": [
+        329.88,
+        192.72,
+        439.68,
+        233.88
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "LocationRow11",
+      "label": "Location_Row_11",
+      "page": 0,
+      "rect": [
+        444.274,
+        192.72,
+        545.314,
+        233.88
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date TimeRow12",
+      "label": "Date/ Time_Row_12",
+      "page": 0,
+      "rect": [
+        68.28,
+        158.04,
+        120.36,
+        188.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Meeting NameRow12",
+      "label": "Meeting NameRow12",
+      "page": 0,
+      "rect": [
+        123.251,
+        158.04,
+        215.531,
+        188.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "PurposeRow12",
+      "label": "Purpose_Row_12",
+      "page": 0,
+      "rect": [
+        217.811,
+        158.651,
+        327.971,
+        189.251
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "AttendeesRow12",
+      "label": "AttendeesRow12",
+      "page": 0,
+      "rect": [
+        329.64,
+        158.04,
+        439.92,
+        188.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "LocationRow12",
+      "label": "Location_Row_12",
+      "page": 0,
+      "rect": [
+        442.2,
+        158.04,
+        543.72,
+        188.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "4 Prepared by Situation Unit Leader DateTime",
+      "label": "4. Prepared by: (Situation Unit Leader) Date/Time",
+      "page": 0,
+      "rect": [
+        68.28,
+        118.8,
+        543.72,
+        144.96
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    }
+  ]
+}

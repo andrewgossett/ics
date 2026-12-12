@@ -1,0 +1,22 @@
+{
+  "id": "auxfog-v1.1",
+  "name": "Auxiliary Communications Field Operations Guide (AUXFOG)",
+  "edition": "Version 1.1 \u2014 June 2016; Section 508 reviewed file dated February 16, 2017",
+  "checksum": "9dd33816afd6e3e388532186f876f43c80258eafb77fed75e596807116dc687f",
+  "status": "staged",
+  "distribution": "public",
+  "reviewer": "Official CISA publication checked",
+  "verifiedAt": "2026-12-11",
+  "coverage": [
+    {
+      "table": "Complete reference guide",
+      "status": "reviewed",
+      "notes": "156-page PDF bundled for offline reference. Not a new channel authorization or a substitute for the current NIFOG and agency programming plan."
+    }
+  ],
+  "history": [
+    "Downloaded from https://www.cisa.gov/sites/default/files/publications/AUXFOG%20June%202016%20-%20508%20Reviewed%20-%20Final%20%282-16-17%29.pdf",
+    "CISA Field Operations Guides listing checked 2026-12-11; it links the June 2016 Version 1.1 guide. No newer official AUXFOG edition found in that listing.",
+    "Listing: https://www.cisa.gov/resources-tools/resources/field-operations-guides"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "ics-workbook",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build && node scripts/local-catalog.mjs && node scripts/cache.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --import ./scripts/test-setup.mjs --import tsx --test tests/*.test.ts",
+    "check": "tsc --noEmit",
+    "test:browser": "node scripts/browser-test.mjs",
+    "test:workflow": "node scripts/workflow-test.mjs",
+    "test:pdf-import": "node scripts/pdf-import-test.mjs",
+    "test:direct-plan": "node scripts/direct-plan-test.mjs",
+    "build:public": "node scripts/build-public.mjs",
+    "desktop": "electron .",
+    "package:mac": "pnpm run build:public && electron-builder --config desktop/builder.cjs --mac",
+    "package:win": "pnpm run build:public && electron-builder --config desktop/builder.cjs --win"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "1.1.1",
+    "@photostructure/tz-lookup": "^11.8.0",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "5.6.205",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.57.0",
+    "@types/node": "24.10.1",
+    "electron": "45.7.0",
+    "electron-builder": "26.18.0",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "vite": "6.4.1"
+  },
+  "description": "Offline incident planning and communications workbook for ICS professionals",
+  "author": "Andrew Gossett",
+  "main": "desktop/main.cjs",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@11.25.0"
+}

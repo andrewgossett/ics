@@ -1,0 +1,2784 @@
+{
+  "id": "208HM",
+  "title": "Site Safety and Control Plan",
+  "url": "https://training.fema.gov/EMIWeb/IS/ICSResource/assets/ICS%20Forms//ICS%20Form%20208HM%2C%20Site%20Safety%20and%20Control%20Plan%20%28v3%29.pdf",
+  "file": "/fema-forms/208hm.pdf",
+  "sha256": "b751a987754f15fec08963856aee996e903f7d7b83c1a1e4317a7694e2f570d3",
+  "pages": [
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": "  \n  \n                                                   \n       \n    \n  \n                                                                           \n   \n \n \nSITE SAFETY AND \nCONTROL PLAN \nICS 208 HM \n1. Incident Name: 2. Date Prepared: 3. Operational Period: \nTime: \nSection I. Site Information \n4. Incident Location: \nSection II. Organization \n5. Incident Commander: 6. HM Group Supervisor: 7. Tech. Specialist - HM Reference: \n8. Safety Officer: 9. Entry Leader: 10. Site Access Control Leader: \n11. Asst. Safety Officer - HM: 12. Decontamination Leader: 13. Safe Refuge Area Mgr: \n14. Environmental Health: 15. 16. \n17. Entry Team: (Buddy System) \nName: PPE Level \n18. Decontamination Element: \nName: PPE Level \nEntry 1 Decon 1 \nEntry 2 Decon 2 \nEntry 3 Decon 3 \nEntry 4 Decon 4 \nSection III. Hazard/Risk Analysis \n19. Material: Container \ntype \nQty. Phys. \nState \npH IDLH F.P. I.T. V.P. V.D. S.G. LEL UEL \nComment: \nSection IV. Hazard Monitoring \n20. LEL Instrument(s): 21. O 2 Instrument(s): \n22. Toxicity/PPM Instrument(s): 23. Radiological Instrument(s): \nComment: \nSection V. Decontamination Procedures \n24. Standard Decontamination Procedures: YES: NO: \nComment: \nSection VI. Site Communications \n25. Command Frequency: 26. Tactical Frequency: 27. Entry Frequency: \nSection VII. Medical Assistance \n28. Medical Monitoring: YES: NO: 29. Medical Treatment and Transport In-place: YES: NO: \nComment: \nICS 208 HM Page 1 3/98 "
+    },
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": " \n      \nSection VIII. Site Map \n30. Site Map: \nWeather \u274f Command Post \u274f Zones \u274f Assembly Areas \u274f Escape Routes \u274f Other \u274f \nSection IX. Entry Objectives \n31. Entry Objectives: \nSection X. SOP S and Safe Work Practices \n32. Modifications to Documented SOP s or Work Practices: YES: NO: \nComment: \nSection XI. Emergency Procedures \n33. Emergency Procedures: \nSection XII. Safety Briefing \n34. Asst. Safety Officer - HM Signature: Safety Briefing Completed (Time): \n35. HM Group Supervisor Signature: 36. Incident Commander Signature: \nICS 208 HM Page 2 3/98 "
+    },
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": " \n \nINSTRUCTIONS FOR COMPLETING THE SITE SAFETY AND CONTROL PLAN\n\nICS 208 HM\n\nA Site Safety and Control Plan must be completed by the Hazardous Materials Group Supervisor and reviewed by all \nwithin the Hazardous Materials Group prior to operations commencing within the Exclusion Zone. \nItem Number Item Title\t \t Instructions \n1. Incident \nName/Number\t \t Print name and/or incident number. \n2. Date and Time\t \t Enter date and time prepared. \n3. Operational Period\t\t Enter the time interval for which the form applies. \n4. Incident Location\t\t\nEnter the address and or map coordinates of the incident. \n5 - 16. \nOrganization\t\t Enter names of all individuals assigned to ICS positions.  (Entries 5 & \n8 mandatory). Use Boxes 15 and 16 for other functions: i.e. Medical \nMonitoring. \n17 - 18.\t\t Entry Team/Decon Enter names and level of PPE of Entry & Decon personnel. (Entries 1 \nElement - 4 mandatory buddy system and back-up.) \n19.\t\t Material Enter names and pertinent information of all known chemical \nproducts. Enter UNK  if material is not known.  Include any which \napply to chemical properties. (Definitions: ph = Potential for Hydrogen \n(Corrosivity), IDLH = Immediately Dangerous to Life and Health, \nF.P. = Flash Point, I.T. = Ignition Temperature, V.P. = Vapor Pressure, \nV.D. = Vapor Density, S.G. = Specific Gravity, LEL = Lower Explosive \nLimit, UEL = Upper Explosive Limit) \n20 - 23. Hazard Monitoring\t \t List the instruments which will be used to monitor for chemical. \n24. Decontamination\t\t Check NO  if modifications are made to standard decontamination \nProcedures\t\t procedures and make appropriate Comments including type of \nsolutions. \n25 - 27. Site Communications\t\t Enter the radio frequency(ies) which apply. \n28 - 29. Medical Assistance\t\t Enter comments if NO  is checked. \n30.\t\t Site Map Sketch or attach a site map which defines all locations and layouts of \noperational zones. (Check boxes are mandatory to be identified.) \n31.\t\t Entry Objectives List all objectives to be performed by the Entry Team in the \nExclusion Zone and any parameters which will alter or stop entry \noperations. \n32 - 33.\t\t SOP s, Safe Work List in Comments if any modifications to SOP s and any emergency \nPractices, and procedures which will be affected if an emergency occurs while \nEmergency personnel are within the Exclusion Zone. \nProcedures \n34 - 36. Safety Briefing\t\t Have the appropriate individual place their signature in the box once \nthe Site Safety and Control Plan is reviewed. \nNote the time in box 34 when the safety briefing has been completed. \nICS 208 HM\t\t Page 3 3/98 "
+    }
+  ],
+  "fields": [
+    {
+      "name": "1 Incident Name",
+      "label": "1. Incident Name:",
+      "page": 0,
+      "rect": [
+        170.165,
+        724.08,
+        307.56,
+        751.798
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "2 Date Prepared",
+      "label": "2. Date Prepared:",
+      "page": 0,
+      "rect": [
+        311.668,
+        724.08,
+        453.48,
+        751.761
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Operational Period Time",
+      "label": "3. Operational Period: Time:",
+      "page": 0,
+      "rect": [
+        482.588,
+        724.679,
+        591.116,
+        752.504
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "4 Incident Location",
+      "label": "4. Incident Location:",
+      "page": 0,
+      "rect": [
+        117.12,
+        692.4,
+        589.44,
+        711.0
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident Commander",
+      "label": "5. Incident Commander:",
+      "page": 0,
+      "rect": [
+        29.9497,
+        653.04,
+        213.84,
+        669.18
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HM Group Supervisor",
+      "label": "6. HM Group Supervisor:",
+      "page": 0,
+      "rect": [
+        217.493,
+        653.04,
+        402.0,
+        668.598
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Tech Specialist  HM Reference",
+      "label": "7. Tech. Specialist - HM Reference:",
+      "page": 0,
+      "rect": [
+        404.28,
+        653.04,
+        589.44,
+        669.038
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Safety Officer",
+      "label": "8. Safety Officer:",
+      "page": 0,
+      "rect": [
+        29.0853,
+        625.2,
+        213.84,
+        642.681
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Entry Leader",
+      "label": "9. Entry Leader:",
+      "page": 0,
+      "rect": [
+        218.502,
+        625.2,
+        402.0,
+        640.846
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "10 Site Access Control Leader",
+      "label": "10. Site Access Control Leader:",
+      "page": 0,
+      "rect": [
+        404.28,
+        625.2,
+        589.44,
+        642.48
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "11 Asst Safety Officer  HM",
+      "label": "11. Asst. Safety Officer - HM:",
+      "page": 0,
+      "rect": [
+        28.92,
+        597.36,
+        214.08,
+        613.358
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "12 Decontamination Leader",
+      "label": "12. Decontamination Leader:",
+      "page": 0,
+      "rect": [
+        219.013,
+        597.36,
+        402.599,
+        613.559
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "13 Safe Refuge Area Mgr",
+      "label": "13. Safe Refuge Area Mgr:",
+      "page": 0,
+      "rect": [
+        403.613,
+        597.36,
+        589.2,
+        613.618
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "14 Environmental Health",
+      "label": "14. Environmental Health:",
+      "page": 0,
+      "rect": [
+        29.9156,
+        569.52,
+        213.84,
+        587.001
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "15 Other",
+      "label": "15. Other",
+      "page": 0,
+      "rect": [
+        233.52,
+        569.52,
+        402.0,
+        595.56
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "16 Other",
+      "label": "16. Other",
+      "page": 0,
+      "rect": [
+        420.72,
+        569.52,
+        589.2,
+        595.56
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Entry Team, Entry 1 Name",
+      "label": "Entry Team, Entry 1 Name",
+      "page": 0,
+      "rect": [
+        62.9605,
+        527.266,
+        212.961,
+        540.707
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Entry 1, PPE Level",
+      "label": "Entry 1, PPE Level",
+      "page": 0,
+      "rect": [
+        215.04,
+        527.28,
+        308.28,
+        540.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Decontamination Element, Decon 1 Name",
+      "label": "Decontamination Element, Decon 1 Name",
+      "page": 0,
+      "rect": [
+        349.714,
+        527.89,
+        499.714,
+        543.165
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Decon 1, PPE Level",
+      "label": "Decon 1, PPE Level",
+      "page": 0,
+      "rect": [
+        504.96,
+        527.28,
+        589.56,
+        540.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Entry Team, Entry 2 Name",
+      "label": "Entry Team, Entry 2 Name",
+      "page": 0,
+      "rect": [
+        61.9511,
+        512.906,
+        211.951,
+        526.346
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Entry 2, PPE Level",
+      "label": "Entry 2, PPE Level",
+      "page": 0,
+      "rect": [
+        215.04,
+        512.88,
+        308.28,
+        525.84
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Decontamination Element, Decon 2 Name",
+      "label": "Decontamination Element, Decon 2 Name",
+      "page": 0,
+      "rect": [
+        349.915,
+        512.6,
+        499.915,
+        527.875
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Decon 2, PPE Level",
+      "label": "Decon 2, PPE Level",
+      "page": 0,
+      "rect": [
+        504.96,
+        512.88,
+        589.56,
+        525.84
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Entry Team, Entry 3 Name",
+      "label": "Entry Team, Entry 3 Name",
+      "page": 0,
+      "rect": [
+        62.055,
+        498.74,
+        212.055,
+        512.181
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Entry 3, PPE Level",
+      "label": "Entry 3, PPE Level",
+      "page": 0,
+      "rect": [
+        215.04,
+        498.48,
+        308.28,
+        511.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Decontamination Element, Decon 3 Name",
+      "label": "Decontamination Element, Decon 3 Name",
+      "page": 0,
+      "rect": [
+        350.631,
+        497.212,
+        500.631,
+        512.486
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Decon 3, PPE Level",
+      "label": "Decon 3, PPE Level",
+      "page": 0,
+      "rect": [
+        504.96,
+        498.48,
+        589.56,
+        511.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Entry Team, Entry 4 Name",
+      "label": "Entry Team, Entry 4 Name",
+      "page": 0,
+      "rect": [
+        62.1589,
+        483.352,
+        212.159,
+        496.792
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Entry 4, PPE Level",
+      "label": "Entry 4, PPE Level",
+      "page": 0,
+      "rect": [
+        215.04,
+        483.481,
+        308.28,
+        496.441
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Decontamination Element, Decon 4 Name",
+      "label": "Decontamination Element, Decon 4 Name",
+      "page": 0,
+      "rect": [
+        350.734,
+        481.823,
+        500.734,
+        497.098
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Decon 4, PPE Level",
+      "label": "Decon 4, PPE Level",
+      "page": 0,
+      "rect": [
+        504.96,
+        484.08,
+        589.56,
+        497.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "19 MaterialRow1",
+      "label": "19. Material:_Row_1",
+      "page": 0,
+      "rect": [
+        28.8,
+        426.48,
+        183.48,
+        439.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Container typeRow1",
+      "label": "Container type_Row_1",
+      "page": 0,
+      "rect": [
+        185.28,
+        426.48,
+        239.16,
+        439.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "QtyRow1",
+      "label": "Qty._Row_1",
+      "page": 0,
+      "rect": [
+        240.96,
+        426.48,
+        269.88,
+        439.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Phys StateRow1",
+      "label": "Phys. State_Row_1",
+      "page": 0,
+      "rect": [
+        271.68,
+        426.48,
+        316.92,
+        439.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "pHRow1",
+      "label": "pH_Row_1",
+      "page": 0,
+      "rect": [
+        318.72,
+        426.48,
+        351.233,
+        439.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "IDLHRow1",
+      "label": "IDLH_Row_1",
+      "page": 0,
+      "rect": [
+        349.44,
+        426.48,
+        382.2,
+        439.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "FPRow1",
+      "label": "F.P._Row_1",
+      "page": 0,
+      "rect": [
+        384.0,
+        426.48,
+        411.96,
+        439.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "ITRow1",
+      "label": "I.T._Row_1",
+      "page": 0,
+      "rect": [
+        413.76,
+        426.48,
+        437.88,
+        439.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "VPRow1",
+      "label": "V.P._Row_1",
+      "page": 0,
+      "rect": [
+        439.68,
+        426.48,
+        472.44,
+        439.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "VDRow1",
+      "label": "V.D._Row_1",
+      "page": 0,
+      "rect": [
+        474.24,
+        426.48,
+        503.16,
+        439.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "SGRow1",
+      "label": "S.G._Row_1",
+      "page": 0,
+      "rect": [
+        504.96,
+        426.48,
+        532.92,
+        439.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "LELRow1",
+      "label": "LEL_Row_1",
+      "page": 0,
+      "rect": [
+        535.319,
+        426.48,
+        561.359,
+        439.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "UELRow1",
+      "label": "UEL_Row_1",
+      "page": 0,
+      "rect": [
+        562.56,
+        426.48,
+        589.56,
+        439.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "19 MaterialRow2",
+      "label": "19. Material:_Row_2",
+      "page": 0,
+      "rect": [
+        28.8,
+        412.08,
+        183.48,
+        425.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Container typeRow2",
+      "label": "Container type_Row_2",
+      "page": 0,
+      "rect": [
+        185.28,
+        412.08,
+        239.16,
+        425.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "QtyRow2",
+      "label": "Qty._Row_2",
+      "page": 0,
+      "rect": [
+        240.96,
+        412.08,
+        269.88,
+        425.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Phys StateRow2",
+      "label": "Phys. State_Row_2",
+      "page": 0,
+      "rect": [
+        271.68,
+        412.08,
+        316.92,
+        425.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "pHRow2",
+      "label": "pH_Row_2",
+      "page": 0,
+      "rect": [
+        318.72,
+        412.08,
+        347.64,
+        425.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "IDLHRow2",
+      "label": "IDLH_Row_2",
+      "page": 0,
+      "rect": [
+        349.44,
+        412.08,
+        382.2,
+        425.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "FPRow2",
+      "label": "F.P._Row_2",
+      "page": 0,
+      "rect": [
+        384.0,
+        412.08,
+        411.96,
+        425.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "ITRow2",
+      "label": "I.T._Row_2",
+      "page": 0,
+      "rect": [
+        413.76,
+        412.08,
+        437.88,
+        425.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "VPRow2",
+      "label": "V.P._Row_2",
+      "page": 0,
+      "rect": [
+        439.68,
+        412.08,
+        472.44,
+        425.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "VDRow2",
+      "label": "V.D._Row_2",
+      "page": 0,
+      "rect": [
+        474.24,
+        412.08,
+        503.16,
+        425.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "SGRow2",
+      "label": "S.G._Row_2",
+      "page": 0,
+      "rect": [
+        504.96,
+        412.08,
+        532.92,
+        425.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "LELRow2",
+      "label": "LEL_Row_2",
+      "page": 0,
+      "rect": [
+        534.72,
+        412.08,
+        560.76,
+        425.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "UELRow2",
+      "label": "UEL_Row_2",
+      "page": 0,
+      "rect": [
+        562.56,
+        412.08,
+        589.56,
+        425.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "19 MaterialRow3",
+      "label": "19. Material:_Row_3",
+      "page": 0,
+      "rect": [
+        28.8,
+        397.68,
+        183.48,
+        410.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Container typeRow3",
+      "label": "Container type_Row_3",
+      "page": 0,
+      "rect": [
+        185.28,
+        397.68,
+        239.16,
+        410.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "QtyRow3",
+      "label": "Qty._Row_3",
+      "page": 0,
+      "rect": [
+        240.96,
+        397.68,
+        269.88,
+        410.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Phys StateRow3",
+      "label": "Phys. State_Row_3",
+      "page": 0,
+      "rect": [
+        271.68,
+        397.68,
+        316.92,
+        410.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "pHRow3",
+      "label": "pH_Row_3",
+      "page": 0,
+      "rect": [
+        318.72,
+        397.68,
+        347.64,
+        410.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "IDLHRow3",
+      "label": "IDLH_Row_3",
+      "page": 0,
+      "rect": [
+        349.44,
+        397.68,
+        382.2,
+        410.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "FPRow3",
+      "label": "F.P._Row_3",
+      "page": 0,
+      "rect": [
+        384.0,
+        397.68,
+        411.96,
+        410.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "ITRow3",
+      "label": "I.T._Row_3",
+      "page": 0,
+      "rect": [
+        415.556,
+        397.68,
+        439.676,
+        410.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "VPRow3",
+      "label": "V.P._Row_3",
+      "page": 0,
+      "rect": [
+        439.68,
+        397.68,
+        472.44,
+        410.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "VDRow3",
+      "label": "V.D._Row_3",
+      "page": 0,
+      "rect": [
+        474.24,
+        397.68,
+        503.16,
+        410.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "SGRow3",
+      "label": "S.G._Row_3",
+      "page": 0,
+      "rect": [
+        504.96,
+        397.68,
+        532.92,
+        410.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "LELRow3",
+      "label": "LEL_Row_3",
+      "page": 0,
+      "rect": [
+        534.72,
+        397.68,
+        560.76,
+        410.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "UELRow3",
+      "label": "UEL_Row_3",
+      "page": 0,
+      "rect": [
+        562.56,
+        397.68,
+        589.56,
+        410.64
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "19 MaterialRow4",
+      "label": "19. Material:_Row_4",
+      "page": 0,
+      "rect": [
+        28.8,
+        383.28,
+        183.48,
+        396.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Container typeRow4",
+      "label": "Container type_Row_4",
+      "page": 0,
+      "rect": [
+        185.28,
+        383.28,
+        239.16,
+        396.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "QtyRow4",
+      "label": "Qty._Row_4",
+      "page": 0,
+      "rect": [
+        240.96,
+        383.28,
+        269.88,
+        396.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Phys StateRow4",
+      "label": "Phys. State_Row_4",
+      "page": 0,
+      "rect": [
+        271.68,
+        383.28,
+        316.92,
+        396.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "pHRow4",
+      "label": "pH_Row_4",
+      "page": 0,
+      "rect": [
+        318.72,
+        383.28,
+        347.64,
+        396.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "IDLHRow4",
+      "label": "IDLH_Row_4",
+      "page": 0,
+      "rect": [
+        349.44,
+        383.28,
+        382.2,
+        396.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "FPRow4",
+      "label": "F.P._Row_4",
+      "page": 0,
+      "rect": [
+        384.0,
+        383.28,
+        411.96,
+        396.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "ITRow4",
+      "label": "I.T._Row_4",
+      "page": 0,
+      "rect": [
+        413.76,
+        383.28,
+        437.88,
+        396.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "VPRow4",
+      "label": "V.P._Row_4",
+      "page": 0,
+      "rect": [
+        439.68,
+        383.28,
+        472.44,
+        396.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "VDRow4",
+      "label": "V.D._Row_4",
+      "page": 0,
+      "rect": [
+        474.24,
+        383.28,
+        503.16,
+        396.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "SGRow4",
+      "label": "S.G._Row_4",
+      "page": 0,
+      "rect": [
+        504.96,
+        383.28,
+        532.92,
+        396.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "LELRow4",
+      "label": "LEL_Row_4",
+      "page": 0,
+      "rect": [
+        534.72,
+        383.28,
+        560.76,
+        396.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "UELRow4",
+      "label": "UEL_Row_4",
+      "page": 0,
+      "rect": [
+        562.56,
+        383.28,
+        589.56,
+        396.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Comment",
+      "label": "Comment:",
+      "page": 0,
+      "rect": [
+        30.5851,
+        353.52,
+        589.08,
+        373.67
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "20 LEL Instruments",
+      "label": "20. LEL Instrument(s):",
+      "page": 0,
+      "rect": [
+        30.2747,
+        309.36,
+        307.8,
+        325.235
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "21 O2 Instruments",
+      "label": "21. O2 Instrument(s):",
+      "page": 0,
+      "rect": [
+        311.24,
+        309.36,
+        589.08,
+        326.458
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "22 ToxicityPPM Instruments",
+      "label": "22. Toxicity/PPM Instrument(s):",
+      "page": 0,
+      "rect": [
+        29.7114,
+        281.52,
+        307.92,
+        295.944
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "23 Radiological Instruments",
+      "label": "23. Radiological Instrument(s):",
+      "page": 0,
+      "rect": [
+        311.443,
+        281.52,
+        589.2,
+        297.778
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Comment_2",
+      "label": "Comment:",
+      "page": 0,
+      "rect": [
+        30.893,
+        239.042,
+        589.439,
+        268.991
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Standard Decon Procedures: Yes",
+      "label": "Standard Decon Procedures: Yes",
+      "page": 0,
+      "rect": [
+        505.619,
+        209.077,
+        523.619,
+        224.083
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Standard Decon Procedures: No",
+      "label": "Standard Decon Procedures: No",
+      "page": 0,
+      "rect": [
+        564.47,
+        209.823,
+        582.47,
+        224.829
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Comment_3",
+      "label": "Comment:",
+      "page": 0,
+      "rect": [
+        29.0714,
+        169.2,
+        588.84,
+        199.149
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "25 Command Frequency",
+      "label": "25. Command Frequency:",
+      "page": 0,
+      "rect": [
+        136.32,
+        139.44,
+        214.2,
+        152.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "26 Tactical Frequency",
+      "label": "26. Tactical Frequency:",
+      "page": 0,
+      "rect": [
+        316.68,
+        139.44,
+        402.36,
+        152.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "27 Entry Frequency",
+      "label": "27. Entry Frequency:",
+      "page": 0,
+      "rect": [
+        494.28,
+        139.44,
+        589.56,
+        152.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Medical Monitoring: Yes",
+      "label": "Medical Monitoring: Yes",
+      "page": 0,
+      "rect": [
+        188.907,
+        108.197,
+        206.907,
+        123.802
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Medical Monitoring: No",
+      "label": "Medical Monitoring: No",
+      "page": 0,
+      "rect": [
+        241.669,
+        108.944,
+        259.669,
+        124.549
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Medical Treatment/Transport in Place: Yes",
+      "label": "Medical Treatment/Transport in Place: Yes",
+      "page": 0,
+      "rect": [
+        520.903,
+        108.197,
+        538.903,
+        123.203
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Medical Treatment/Transport in Place: No",
+      "label": "Medical Treatment/Transport in Place: No",
+      "page": 0,
+      "rect": [
+        567.54,
+        108.944,
+        585.54,
+        125.259
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Comment_4",
+      "label": "Comment:",
+      "page": 0,
+      "rect": [
+        30.9055,
+        71.5428,
+        589.451,
+        100.706
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Site Map",
+      "label": "Site Map",
+      "page": 1,
+      "rect": [
+        31.8216,
+        416.647,
+        573.722,
+        722.331
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Weather",
+      "label": "Weather",
+      "page": 1,
+      "rect": [
+        84.3717,
+        394.315,
+        99.3147,
+        409.87
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Command Post",
+      "label": "Command Post",
+      "page": 1,
+      "rect": [
+        178.391,
+        395.685,
+        193.334,
+        411.24
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Zones",
+      "label": "Zones",
+      "page": 1,
+      "rect": [
+        243.289,
+        396.18,
+        258.232,
+        411.735
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Assembly Areas",
+      "label": "Assembly Areas",
+      "page": 1,
+      "rect": [
+        349.787,
+        396.089,
+        364.73,
+        411.643
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Escape Routes",
+      "label": "Escape Routes",
+      "page": 1,
+      "rect": [
+        456.884,
+        395.985,
+        471.827,
+        411.539
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Other",
+      "label": "Other",
+      "page": 1,
+      "rect": [
+        527.298,
+        395.881,
+        542.241,
+        411.435
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "31 Entry Objectives",
+      "label": "31. Entry Objectives:",
+      "page": 1,
+      "rect": [
+        30.7258,
+        315.12,
+        588.84,
+        368.458
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Modifications to Documented SOPs or Work Practices: Yes",
+      "label": "Modifications to Documented SOPs or Work Practices: Yes",
+      "page": 1,
+      "rect": [
+        506.841,
+        284.277,
+        524.841,
+        300.481
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Modifications to Documented SOPs or Work Practices: No",
+      "label": "Modifications to Documented SOPs or Work Practices: No",
+      "page": 1,
+      "rect": [
+        565.069,
+        285.024,
+        583.069,
+        301.228
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Comment_5",
+      "label": "Comment:",
+      "page": 1,
+      "rect": [
+        30.2942,
+        221.914,
+        588.84,
+        273.912
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "33 Emergency Procedures",
+      "label": "33. Emergency Procedures:",
+      "page": 1,
+      "rect": [
+        30.3561,
+        139.44,
+        588.84,
+        193.389
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Asst. Safety Officer - HM Signature",
+      "label": "Asst. Safety Officer - HM Signature",
+      "page": 1,
+      "rect": [
+        31.7377,
+        95.9032,
+        305.096,
+        112.334
+      ],
+      "rotation": 0,
+      "kind": "Sig",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "34 Asst Safety Officer  HM Signature Safety Briefing Completed Time",
+      "label": "34. Asst. Safety Officer - HM Signature: Safety Briefing Completed (Time):",
+      "page": 1,
+      "rect": [
+        308.571,
+        96.24,
+        589.44,
+        113.52
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "HM Group Supervisor Signature",
+      "label": "HM Group Supervisor Signature",
+      "page": 1,
+      "rect": [
+        31.7922,
+        66.0736,
+        306.516,
+        85.2344
+      ],
+      "rotation": 0,
+      "kind": "Sig",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Incident Commander Signature",
+      "label": "Incident Commander Signature",
+      "page": 1,
+      "rect": [
+        312.42,
+        66.685,
+        586.532,
+        85.8458
+      ],
+      "rotation": 0,
+      "kind": "Sig",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    }
+  ]
+}

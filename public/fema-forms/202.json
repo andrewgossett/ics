@@ -1,0 +1,766 @@
+{
+  "id": "202",
+  "title": "Incident Objectives",
+  "url": "https://training.fema.gov/EMIWeb/IS/ICSResource/assets/ICS%20Forms//ICS%20Form%20202%2C%20Incident%20Objectives%20%28v3.1%29.pdf",
+  "file": "/fema-forms/202.pdf",
+  "sha256": "36508936f551eb0557c6be3ffcdac5322618c05aa55561505da7d30b75282034",
+  "pages": [
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": "INCIDENT OBJECTIVES (ICS 202) \n1. Incident Name:  \n \n2. Operational Period: Date From: Date To:\nTime From: Time To:  \n3. Objective(s): \n \n4. Operational Period Command Emphasis: \n \nGeneral Situational Awareness \n \n5. Site Safety Plan Required?  Yes \uf063  No \uf063 \nApproved Site Safety Plan(s) L\nocated at:   \n6. Incident Action Plan (the items checked below are included in this Incident Action Plan): \n\uf063 ICS 203 Other Attachments: \uf063 ICS 207\n\uf063\uf063 ICS 204 \uf063 ICS 208\n\uf063\uf063 Map/Chart\uf063 ICS 205\n\uf063\uf063 Weather Forecast/Tides/Currents\uf063 ICS 205A\n\uf063\uf063 ICS 206\n7. Prepared by:  Name: Position/Title: Signature:\n8. Approved by Incident Commander: Name: Signature:\nICS 202 IAP Page _____ Date/Time:    "
+    },
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": "ICS 202 \nIncident Objectives \n \nPurpose.  The Incident Objectives (ICS 202) describes the basic incident strategy, incident objectives, command \nemphasis/priorities, and safety considerations for use during the next operational period.  \n \nPreparation.  The ICS 202 is completed by the Planning Section following each Command and General Staff meeting \nconducted to prepare the Incident Action Plan (IAP).  In case of a Unified Command, one Incident Commander (IC) may \napprove the ICS 202.  If additional IC signatures are used, attach a blank page. \n \nDistribution.  The ICS 202 may be reproduced with the IAP and may be part of the IAP and given to all supervisory \npersonnel at the Section, Branch, Division/Group, and Unit levels.  All completed original forms must be given to the \nDocumentation Unit. \n \nNotes: \n\u2022 The ICS 202 is part of the IAP and can be used as the opening or cover page.  \n\u2022 I f additional pages are needed, use a blank ICS 202 and repaginate as needed. \n \nBlock \nNumber Block Title Instructions\n1 Inciden\nt Name Enter the name as\nsi gned to the incident.  If needed, an inc ident \nnumber can be added.\n2 Operatio\nnal Period\n\u2022 Date and Time F\nrom\n\u2022 Date and Time T\no\nMeasurable \u2013 How will achievements be measured? \nAction-oriented \u2013 Is an action verb used to describe expected \naccomplishments?\nRealistic \u2013 I\ns the outcome achievable with given available resources? \nTime-sensitive \u2013 What is t he timeframe?  \n4 Operational Period Command \nEmphasis\nEnter command emphas is for the operational period, which may \ninclude tactical priorities or a general weather forecast for the \noperational period.  It may be a sequence of events or order of events \nto address.  This is not a narrative on the objectives, but a discussion \nabout where to place emphasis if there are needs to prioritize based \non the Incident Commander\u2019s or Unified Command\u2019s direction.  \nExamples:  Be aware of falling debris, secondary explosions, etc. \nGeneral Situational Awareness General situational awareness may include a weather forecast, \nincident cond\nitions, and/or a general safety message.  If a safety \nmessage is included here, it should be reviewed by the Safety Officer \nto ensure it is in alignment with the Safety Message/Plan (ICS 208). \n5 Site Safety Plan Required? \nYes \uf063  No \uf063 \nSafety Off icer should check whether or not a site safety plan is \nrequired for this incident.\nApprove\nd Site Safety Plan(s) \nLocated At\nEnter the loc ation of the approved Site Safety Plan(s).\nSpecific \u2013 I\ns the wording precise and unambiguous? \nObjectives\n shoul\nd follow the SMART model or a similar approach: \nEnter clear, c\noncise statements of the objectives for managing the \nresponse.  Ideally, these objectives will be listed in priority order.  \nThese objectives are for the incident response for this operational \nperiod as well as for the duration of the incident.  Include alternative \nand/or specific tactical objectives as applicable. \nObjective(\ns) 3\nEnter the st\nart date (month/day/year) and time (using the 24-hour \nclock) and end date and time for the operational period to which the \nform applies."
+    },
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": "Block \nNumber Block Title Instructions \n6 Incident Action Plan (the items \nchecked below are included in \nthis Incident Action Plan): \n\uf063 ICS 203 \n\uf063 ICS 204 \n\uf063 ICS 205 \n\uf063 ICS 205A \n\uf063 ICS 206 \n\uf063 ICS 207 \n\uf063 ICS 208 \n\uf063 Map/Chart \n\uf063 Weather Forecast/ \nTides/Currents \nOther Attachments: \nCheck appropriate forms and list other relevant documents that are \nincluded in the IAP. \n\uf063 ICS 203 \u2013 Organization Assignment List \n\uf063 ICS 204 \u2013 Assignment List \n\uf063 ICS 205 \u2013 Incident Radio Communications Plan \n\uf063 ICS 205A \u2013 Communications List \n\uf063 ICS 206 \u2013 Medical Plan \n\uf063 ICS 207 \u2013 Incident Organization Chart \n\uf063 ICS 208 \u2013 Safety Message/Plan \n7 Prepared by \n\u2022 Nam\ne \n\u2022 Po\nsition/Title \n\u2022 Si\ngnature \nEnt er the name, ICS position, and signature of the person preparing \nthe form.  Enter date (month/day/year) and time prepared (24-hour \nclock).   \n8 Approved by Incident \nCommander \n\u2022 Nam\ne \n\u2022 Si\ngnature \n\u2022 Dat\ne/Time \nIn t he case of a Unified Command, one IC may approve the ICS 202.  \nIf additional IC signatures are used, attach a blank page. \n "
+    }
+  ],
+  "fields": [
+    {
+      "name": "1 Incident Name_5",
+      "label": "1. Incident Name:",
+      "page": 0,
+      "rect": [
+        124.2,
+        704.4,
+        232.44,
+        733.2
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Date From",
+      "label": "Date From",
+      "page": 0,
+      "rect": [
+        403.583,
+        720.549,
+        457.074,
+        733.775
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Date To",
+      "label": "Date To",
+      "page": 0,
+      "rect": [
+        505.697,
+        721.132,
+        559.188,
+        734.359
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Time From",
+      "label": "Time From",
+      "page": 0,
+      "rect": [
+        403.557,
+        704.431,
+        457.048,
+        717.657
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Time To",
+      "label": "Time To",
+      "page": 0,
+      "rect": [
+        506.543,
+        704.335,
+        560.034,
+        717.561
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 Objectives",
+      "label": "3. Objective(s):",
+      "page": 0,
+      "rect": [
+        41.7339,
+        440.16,
+        574.2,
+        689.362
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "4 Operational Period Command Emphasis",
+      "label": "4. Operational Period Command Emphasis:",
+      "page": 0,
+      "rect": [
+        40.9391,
+        321.36,
+        574.2,
+        425.917
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "General Situational Awareness",
+      "label": "General Situational Awareness",
+      "page": 0,
+      "rect": [
+        40.1746,
+        240.0,
+        574.2,
+        307.557
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Yes",
+      "label": "Site Safety Plan Required: Yes",
+      "page": 0,
+      "rect": [
+        203.387,
+        225.255,
+        216.601,
+        238.469
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "No",
+      "label": "Site Safety Plan Required: No",
+      "page": 0,
+      "rect": [
+        233.695,
+        224.457,
+        246.91,
+        238.469
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Site Safety Plan Required Yes No Approved Site Safety Plans Located at",
+      "label": "5. Site Safety Plan Required? Yes No Approved Site Safety Plan(s) Located at:",
+      "page": 0,
+      "rect": [
+        257.801,
+        207.48,
+        574.44,
+        236.28
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "ICS 203",
+      "label": "ICS 203",
+      "page": 0,
+      "rect": [
+        46.7696,
+        177.399,
+        61.5792,
+        189.816
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "ICS 204",
+      "label": "ICS 204",
+      "page": 0,
+      "rect": [
+        46.7696,
+        160.539,
+        61.5792,
+        172.956
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "ICS 205",
+      "label": "ICS 205",
+      "page": 0,
+      "rect": [
+        46.7696,
+        145.433,
+        61.5792,
+        157.85
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "ICS 205A",
+      "label": "ICS 205A",
+      "page": 0,
+      "rect": [
+        46.7696,
+        128.731,
+        61.5792,
+        141.148
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "ICS 206",
+      "label": "ICS 206",
+      "page": 0,
+      "rect": [
+        46.7696,
+        113.673,
+        61.5792,
+        126.09
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "ICS 207",
+      "label": "ICS 207",
+      "page": 0,
+      "rect": [
+        147.026,
+        176.731,
+        161.836,
+        189.148
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "ICS 208",
+      "label": "ICS 208",
+      "page": 0,
+      "rect": [
+        147.026,
+        161.625,
+        161.836,
+        174.042
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Map/Chart",
+      "label": "Map/Chart",
+      "page": 0,
+      "rect": [
+        147.026,
+        146.519,
+        161.836,
+        158.936
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Weather Forecast/Tides/Current",
+      "label": "Weather Forecast/Tides/Current",
+      "page": 0,
+      "rect": [
+        147.026,
+        129.77,
+        161.836,
+        142.186
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Check 1",
+      "label": "Check 1",
+      "page": 0,
+      "rect": [
+        345.627,
+        159.184,
+        357.246,
+        173.196
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Other Attachments 1",
+      "label": "Other Attachments [1]",
+      "page": 0,
+      "rect": [
+        364.44,
+        162.6,
+        567.12,
+        175.8
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Check 2",
+      "label": "Check 2",
+      "page": 0,
+      "rect": [
+        345.627,
+        144.078,
+        357.246,
+        158.09
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Other Attachments 2",
+      "label": "Other Attachments [2]",
+      "page": 0,
+      "rect": [
+        364.44,
+        147.12,
+        567.12,
+        160.32
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Check 3",
+      "label": "Check 3",
+      "page": 0,
+      "rect": [
+        345.627,
+        128.174,
+        357.246,
+        142.186
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Other Attachments 3",
+      "label": "Other Attachments [3]",
+      "page": 0,
+      "rect": [
+        364.44,
+        131.64,
+        567.12,
+        144.84
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Check 4",
+      "label": "Check 4",
+      "page": 0,
+      "rect": [
+        346.026,
+        114.389,
+        356.848,
+        126.008
+      ],
+      "rotation": 0,
+      "kind": "Btn",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "Yes"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Other Attachments 4",
+      "label": "Other Attachments [4]",
+      "page": 0,
+      "rect": [
+        364.44,
+        116.16,
+        567.12,
+        129.36
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Prepared by Name",
+      "label": "7. Prepared by: Name",
+      "page": 0,
+      "rect": [
+        154.32,
+        97.92,
+        252.12,
+        111.12
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "PositionTitle_5",
+      "label": "Position/Title",
+      "page": 0,
+      "rect": [
+        322.08,
+        97.92,
+        418.44,
+        111.12
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Signature_5",
+      "label": "Signature",
+      "page": 0,
+      "rect": [
+        469.56,
+        97.92,
+        570.48,
+        111.12
+      ],
+      "rotation": 0,
+      "kind": "Sig",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Approved by Incident Commander Name",
+      "label": "8. Approved by Incident Commander: Name",
+      "page": 0,
+      "rect": [
+        259.92,
+        78.48,
+        387.12,
+        91.68
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Signature_6",
+      "label": "Signature",
+      "page": 0,
+      "rect": [
+        447.12,
+        78.48,
+        570.48,
+        91.68
+      ],
+      "rotation": 0,
+      "kind": "Sig",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "IAP Page",
+      "label": "IAP Page",
+      "page": 0,
+      "rect": [
+        195.72,
+        60.48,
+        223.44,
+        72.24
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "DateTime_5",
+      "label": "Date/Time",
+      "page": 0,
+      "rect": [
+        312.24,
+        60.6,
+        570.48,
+        73.8
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    }
+  ]
+}

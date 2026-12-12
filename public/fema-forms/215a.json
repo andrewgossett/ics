@@ -1,0 +1,1358 @@
+{
+  "id": "215A",
+  "title": "Incident Action Plan Safety Analysis",
+  "url": "https://training.fema.gov/EMIWeb/IS/ICSResource/assets/ICS%20Forms//ICS%20Form%20215A%2C%20Incident%20Action%20Plan%20Safety%20Analysis%20%28v3%29.pdf",
+  "file": "/fema-forms/215a.pdf",
+  "sha256": "111da0a08446e5656079347efa22704aceaf259feae7b685a17b0acdff15e3fb",
+  "pages": [
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": "INCIDENT ACTION PLAN SAFETY ANALYSIS (ICS 215A) \n1. Incident Name: 2 . I ncident Number:\n3. D ate/Time Prepared :\nDate:       Time:  \n4. O perational Period: Date From:  Date To: \nTime From:   Time To:  \n5. Incident Area 6. H azards/Risks 7. M itigations\n8. Prepared by (Safety Officer):  Name:  Signature:  \nP repared by (Operations Section Ch ief):  Name:  Signature:  \nICS 215A Date/Time:  "
+    },
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": " \nICS 215A \nIncident Action Plan Safety Analysis  \n \nPurpose.  The purpose of the Incident Action Plan Safety Analysis (ICS 215A) is to aid the Safety Officer in completing an \noperational risk assessment to prioritize hazards, safety, and health issues, and to develop appropriate controls.  This \nworksheet addresses communications challenges between planning and operations, and is best utilized in the planning \nphase and for Operations Section briefings.   \n \nPreparation.  The ICS 215A is typically prepared by the Safety Officer during the incident action planning cycle.  When \nthe Operations Section Chief is preparing for the tactics meeting, the Safety Officer collaborates with the Operations \nSection Chief to complete the Incident Action Plan Safety Analysis.  This worksheet is closely linked to the Operational \nPlanning Worksheet (ICS 215).  Incident areas or regions are listed along with associated hazards and risks.  For those \nassignments involving risks and hazards, mitigations or controls should be developed to safeguard responders, and \nappropriate incident personnel should be briefed on the hazards, mitigations, and related measures.  Use additional \nsheets as needed. \n \nDistribution.  When the safety analysis is completed, the form is distributed to the Resources Unit  to help prepare the \nOperations Section briefing.  All completed original forms must be given to the Documentation Unit. \n \nNotes: \n\u2022 This worksheet can be made into a wall mount, and can be part of the IAP. \n\u2022 If additional pages are needed, use a blank ICS 215A and repaginate as needed.  \n \nBlock \nNumber Block Title Instructions \n1 Incident Name Enter the name assigned to the incident. \n2 Incident Number Enter the number assigned to the incident. \n3 Date/Time Prepared Enter date (month/day/year) and time (using the 24-hour clock) \nprepared. \n4 Operational Period \n\u2022 Date and Time From  \n\u2022 Date and Time To \nEnter the start date (month/day/year) and time (24-hour clock) and end \ndate and time for the operational period to which the form applies. \n5 Incident Area Enter the incident areas where personnel or resources are likely to \nencounter risks.  This may be specified as a Branch, Division, or \nGroup. \n6 Hazards/Risks List the types of hazards and/or risks likely to be encountered by \npersonnel or resources at the incident area relevant to the work \nassignment. \n7 Mitigations  List actions taken to reduce risk for each hazard indicated (e.g., \nspecify personal protective equipment or use of a buddy system or \nescape routes). \n8 Prepared by (Safety Officer and \nOperations Section Chief) \n\u2022 Name \n\u2022 Signature \n\u2022 Date/Time \nEnter the name of both the Safety Officer and the Operations Section \nChief, who should collaborate on form preparation.  Enter date \n(month/day/year) and time (24-hour clock) reviewed. \n "
+    }
+  ],
+  "fields": [
+    {
+      "name": "1 Incident Name_21",
+      "label": "1. Incident Name:",
+      "page": 0,
+      "rect": [
+        43.4965,
+        703.2,
+        304.44,
+        722.505
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "2 Incident Number_10",
+      "label": "2. Incident Number:",
+      "page": 0,
+      "rect": [
+        310.726,
+        703.2,
+        574.44,
+        723.297
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date",
+      "label": "Date Initiated",
+      "page": 0,
+      "rect": [
+        65.877,
+        671.182,
+        132.717,
+        690.488
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Time",
+      "label": "Time Initiated",
+      "page": 0,
+      "rect": [
+        165.6,
+        670.8,
+        232.44,
+        690.105
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Date From",
+      "label": "Date From",
+      "page": 0,
+      "rect": [
+        401.245,
+        687.877,
+        454.736,
+        701.103
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Date To",
+      "label": "Date To",
+      "page": 0,
+      "rect": [
+        512.15,
+        688.441,
+        565.641,
+        701.668
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Time From",
+      "label": "Time From",
+      "page": 0,
+      "rect": [
+        401.219,
+        671.759,
+        454.71,
+        684.985
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "Time To",
+      "label": "Time To",
+      "page": 0,
+      "rect": [
+        512.15,
+        671.644,
+        565.641,
+        684.87
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow1",
+      "label": "5. Incident Area_Row_1",
+      "page": 0,
+      "rect": [
+        37.92,
+        615.12,
+        121.2,
+        651.96
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow1",
+      "label": "6. Hazards/Risks_Row_1",
+      "page": 0,
+      "rect": [
+        124.92,
+        615.12,
+        361.32,
+        651.96
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow1",
+      "label": "7. Mitigations_Row_1",
+      "page": 0,
+      "rect": [
+        365.04,
+        615.12,
+        574.2,
+        651.96
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow2",
+      "label": "5. Incident Area_Row_2",
+      "page": 0,
+      "rect": [
+        37.92,
+        576.48,
+        121.2,
+        613.32
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow2",
+      "label": "6. Hazards/Risks_Row_2",
+      "page": 0,
+      "rect": [
+        124.92,
+        576.48,
+        361.32,
+        613.32
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow2",
+      "label": "7. Mitigations_Row_2",
+      "page": 0,
+      "rect": [
+        365.04,
+        576.48,
+        574.2,
+        613.32
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow3",
+      "label": "5. Incident Area_Row_3",
+      "page": 0,
+      "rect": [
+        37.92,
+        537.84,
+        121.2,
+        574.68
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow3",
+      "label": "6. Hazards/Risks_Row_3",
+      "page": 0,
+      "rect": [
+        124.92,
+        537.84,
+        361.32,
+        574.68
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow3",
+      "label": "7. Mitigations_Row_3",
+      "page": 0,
+      "rect": [
+        365.04,
+        537.84,
+        574.2,
+        574.68
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow4",
+      "label": "5. Incident Area_Row_4",
+      "page": 0,
+      "rect": [
+        37.92,
+        499.2,
+        121.2,
+        536.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow4",
+      "label": "6. Hazards/Risks_Row_4",
+      "page": 0,
+      "rect": [
+        124.92,
+        499.2,
+        361.32,
+        536.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow4",
+      "label": "7. Mitigations_Row_4",
+      "page": 0,
+      "rect": [
+        365.04,
+        499.2,
+        574.2,
+        536.04
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow5",
+      "label": "5. Incident Area_Row_5",
+      "page": 0,
+      "rect": [
+        37.92,
+        460.56,
+        121.2,
+        497.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow5",
+      "label": "6. Hazards/Risks_Row_5",
+      "page": 0,
+      "rect": [
+        124.92,
+        460.56,
+        361.32,
+        497.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow5",
+      "label": "7. Mitigations_Row_5",
+      "page": 0,
+      "rect": [
+        365.04,
+        460.56,
+        574.2,
+        497.4
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow6",
+      "label": "5. Incident Area_Row_6",
+      "page": 0,
+      "rect": [
+        37.92,
+        421.8,
+        121.2,
+        458.76
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow6",
+      "label": "6. Hazards/Risks_Row_6",
+      "page": 0,
+      "rect": [
+        124.92,
+        421.8,
+        361.32,
+        458.76
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow6",
+      "label": "7. Mitigations_Row_6",
+      "page": 0,
+      "rect": [
+        365.04,
+        421.8,
+        574.2,
+        458.76
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow7",
+      "label": "5. Incident Area_Row_7",
+      "page": 0,
+      "rect": [
+        37.92,
+        383.16,
+        121.2,
+        420.0
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow7",
+      "label": "6. Hazards/Risks_Row_7",
+      "page": 0,
+      "rect": [
+        124.92,
+        383.16,
+        361.32,
+        420.0
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow7",
+      "label": "7. Mitigations_Row_7",
+      "page": 0,
+      "rect": [
+        365.04,
+        383.16,
+        574.2,
+        420.0
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow8",
+      "label": "5. Incident Area_Row_8",
+      "page": 0,
+      "rect": [
+        37.92,
+        344.52,
+        121.2,
+        381.36
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow8",
+      "label": "6. Hazards/Risks_Row_8",
+      "page": 0,
+      "rect": [
+        124.92,
+        344.52,
+        361.32,
+        381.36
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow8",
+      "label": "7. Mitigations_Row_8",
+      "page": 0,
+      "rect": [
+        365.04,
+        344.52,
+        574.2,
+        381.36
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow9",
+      "label": "5. Incident Area_Row_9",
+      "page": 0,
+      "rect": [
+        37.92,
+        305.88,
+        121.2,
+        342.72
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow9",
+      "label": "6. Hazards/Risks_Row_9",
+      "page": 0,
+      "rect": [
+        124.92,
+        305.88,
+        361.32,
+        342.72
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow9",
+      "label": "7. Mitigations_Row_9",
+      "page": 0,
+      "rect": [
+        365.04,
+        305.88,
+        574.2,
+        342.72
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow10",
+      "label": "5. Incident Area_Row_10",
+      "page": 0,
+      "rect": [
+        37.92,
+        267.24,
+        121.2,
+        304.08
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow10",
+      "label": "6. Hazards/Risks_Row_10",
+      "page": 0,
+      "rect": [
+        124.92,
+        267.24,
+        361.32,
+        304.08
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow10",
+      "label": "7. Mitigations_Row_10",
+      "page": 0,
+      "rect": [
+        365.04,
+        267.24,
+        574.2,
+        304.08
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow11",
+      "label": "5. Incident Area_Row_11",
+      "page": 0,
+      "rect": [
+        37.92,
+        228.6,
+        121.2,
+        265.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow11",
+      "label": "6. Hazards/Risks_Row_11",
+      "page": 0,
+      "rect": [
+        124.92,
+        228.6,
+        361.32,
+        265.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow11",
+      "label": "7. Mitigations_Row_11",
+      "page": 0,
+      "rect": [
+        365.04,
+        228.6,
+        574.2,
+        265.44
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow12",
+      "label": "5. Incident Area_Row_12",
+      "page": 0,
+      "rect": [
+        37.92,
+        189.96,
+        121.2,
+        226.8
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow12",
+      "label": "6. Hazards/Risks_Row_12",
+      "page": 0,
+      "rect": [
+        124.92,
+        189.96,
+        361.32,
+        226.8
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow12",
+      "label": "7. Mitigations_Row_12",
+      "page": 0,
+      "rect": [
+        365.04,
+        189.96,
+        574.2,
+        226.8
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow13",
+      "label": "5. Incident Area_Row_13",
+      "page": 0,
+      "rect": [
+        37.92,
+        151.32,
+        121.2,
+        188.16
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow13",
+      "label": "6. Hazards/Risks_Row_13",
+      "page": 0,
+      "rect": [
+        124.92,
+        151.32,
+        361.32,
+        188.16
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow13",
+      "label": "7. Mitigations_Row_13",
+      "page": 0,
+      "rect": [
+        365.04,
+        151.32,
+        574.2,
+        188.16
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Incident AreaRow14",
+      "label": "5. Incident Area_Row_14",
+      "page": 0,
+      "rect": [
+        37.92,
+        112.68,
+        121.2,
+        149.52
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "6 HazardsRisksRow14",
+      "label": "6. Hazards/Risks_Row_14",
+      "page": 0,
+      "rect": [
+        124.92,
+        112.68,
+        361.32,
+        149.52
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "7 MitigationsRow14",
+      "label": "7. Mitigations_Row_14",
+      "page": 0,
+      "rect": [
+        365.04,
+        112.68,
+        574.2,
+        149.52
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Prepared by Safety Officer Name",
+      "label": "8. Prepared by (Safety Officer): Name",
+      "page": 0,
+      "rect": [
+        224.52,
+        98.88,
+        369.12,
+        110.88
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Signature_23",
+      "label": "Signature",
+      "page": 0,
+      "rect": [
+        424.68,
+        98.88,
+        571.08,
+        110.88
+      ],
+      "rotation": 0,
+      "kind": "Sig",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Prepared by Operations Section Chief Name",
+      "label": "Prepared by (Operations Section Chief): Name",
+      "page": 0,
+      "rect": [
+        274.92,
+        82.08,
+        396.12,
+        94.08
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Signature_24",
+      "label": "Signature",
+      "page": 0,
+      "rect": [
+        451.68,
+        82.08,
+        571.08,
+        94.08
+      ],
+      "rotation": 0,
+      "kind": "Sig",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "DateTime_17",
+      "label": "Date/Time",
+      "page": 0,
+      "rect": [
+        312.24,
+        64.32,
+        570.36,
+        76.32
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    }
+  ]
+}

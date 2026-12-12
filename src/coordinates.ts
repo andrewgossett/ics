@@ -1,0 +1,5 @@
+import type {LookupLocation} from './lookups';
+/** Round total arcseconds first so 59.999 seconds carries into the next minute/degree. */
+export function dms(value:number,axis:'lat'|'lon'):string{if(!Number.isFinite(value)||Math.abs(value)>(axis==='lat'?90:180))throw Error('Invalid GPS coordinate');const total=Math.round(Math.abs(value)*360000),degrees=Math.floor(total/360000),minutes=Math.floor(total%360000/6000),seconds=(total%6000/100).toFixed(2).padStart(5,'0');return `${degrees}° ${String(minutes).padStart(2,'0')}′ ${seconds}″ ${axis==='lat'?(value<0?'S':'N'):(value<0?'W':'E')}`;}
+export function coordinateFormats(q?:Pick<LookupLocation,'latitude'|'longitude'>){if(!q||q.latitude===null||q.longitude===null)return null;try{return {decimal:`${q.latitude.toFixed(6)}, ${q.longitude.toFixed(6)}`,dms:`${dms(q.latitude,'lat')} / ${dms(q.longitude,'lon')}`};}catch{return null;}}
+export function gpsText(q?:Pick<LookupLocation,'latitude'|'longitude'>){const f=coordinateFormats(q);return f?`GPS: ${f.decimal} | ${f.dms}`:'';}

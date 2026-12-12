@@ -1,0 +1,358 @@
+{
+  "id": "213",
+  "title": "General Message",
+  "url": "https://training.fema.gov/EMIWeb/IS/ICSResource/assets/ICS%20Forms//ICS%20Form%20213%2C%20General%20Message%20%28v3%29.pdf",
+  "file": "/fema-forms/213.pdf",
+  "sha256": "e745a3a7b78bea3295e33b1efbc291011a9b78bdd1c937115c8c5301e7b9454f",
+  "pages": [
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": " \nGENERAL MESSAGE (ICS 213) \n1. Incident Name (Optional): \n2. To (Name and Position): \n \n3. From (Name and Position):  \n \n4. Subject: \n \n5. Date: \n \n6. Time \n \n7. Message: \n \n8. Approved by:  Name:    Signature:    Position/Title:    \n9. Reply: \n \n10. Replied by:  Name:    Position/Title:    Signature:    \nICS 213 Date/Time:    "
+    },
+    {
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "text": " \nICS 213 \nGeneral Message \n \nPurpose.  The General Message (ICS 213) is used by the incident dispatchers to record incoming messages that cannot \nbe orally transmitted to the intended recipients.  The ICS 213 is also used by the Incident Command Post and other \nincident personnel to transmit messages (e.g., resource order, incident name change, other ICS coordination issues, etc.) \nto the Incident Communications Center for transmission via radio or telephone to the addressee.  This form is used to \nsend any message or notification to incident personnel that requires hard-copy delivery. \n \nPreparation.  The ICS 213 may be initiated by incident dispatchers and any other personnel on an incident.  \n \nDistribution.  Upon completion, the ICS 213 may be delivered to the addressee and/or delivered to the Incident \nCommunication Center for transmission.   \n \nNotes: \n\u2022 The ICS 213 is a three-part form, typically using carbon paper.  The sender will complete Part 1 of the form and send \nParts 2 and 3 to the recipient.  The recipient will complete Part 2 and return Part 3 to the sender.  \n\u2022 A copy of the ICS 213 should be sent to and maintained within the Documentation Unit.  \n\u2022 Contact information for the sender and receiver can be added for communications purposes to confirm resource \norders. Refer to 213RR example (Appendix B) \n \nBlock \nNumber Block Title Instructions \n1 Incident Name (Optional) Enter the name assigned to the incident.  This block is optional. \n2 To (Name and Position) Enter the name and position the General Message is intended for.  For \nall individuals, use at least the first initial and last name.  For Unified \nCommand, include agency names. \n3 From (Name and Position) Enter the name and position of the individual sending the General \nMessage.  For all individuals, use at least the first initial and last name.  \nFor Unified Command, include agency names. \n4 Subject Enter the subject of the message. \n5 Date Enter the date (month/day/year) of the message. \n6 Time Enter the time (using the 24-hour clock) of the message. \n7 Message Enter the content of the message.  Try to be as concise as possible. \n8 Approved by \n\u2022 Name \n\u2022 Signature \n\u2022 Position/Title \nEnter the name, signature, and ICS position/title of the person \napproving the message.  \n9 Reply The intended recipient will enter a reply to the message and return it to \nthe originator. \n10 Replied by \n\u2022 Name \n\u2022 Position/Title \n\u2022 Signature \n\u2022 Date/Time \nEnter the name, ICS position/title, and signature of the person replying \nto the message.  Enter date (month/day/year) and time prepared (24-\nhour clock). "
+    }
+  ],
+  "fields": [
+    {
+      "name": "1 Incident Name Optional",
+      "label": "1. Incident Name (Optional):",
+      "page": 0,
+      "rect": [
+        170.52,
+        719.88,
+        574.92,
+        734.76
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "2 To Name and Position",
+      "label": "2. To (Name and Position):",
+      "page": 0,
+      "rect": [
+        162.12,
+        690.055,
+        574.44,
+        717.895
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "3 From Name and Position",
+      "label": "3. From (Name and Position):",
+      "page": 0,
+      "rect": [
+        174.96,
+        659.575,
+        574.44,
+        687.415
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "4 Subject",
+      "label": "4. Subject:",
+      "page": 0,
+      "rect": [
+        91.92,
+        628.44,
+        430.44,
+        656.28
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "5 Date",
+      "label": "5. Date:",
+      "page": 0,
+      "rect": [
+        434.306,
+        628.44,
+        502.32,
+        646.145
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "6 Time",
+      "label": "6. Time",
+      "page": 0,
+      "rect": [
+        505.832,
+        628.44,
+        574.44,
+        645.662
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [],
+      "maxLength": 0
+    },
+    {
+      "name": "7 Message",
+      "label": "7. Message:",
+      "page": 0,
+      "rect": [
+        40.6416,
+        367.189,
+        574.2,
+        612.627
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "8 Approved by Name",
+      "label": "8. Approved by: Name",
+      "page": 0,
+      "rect": [
+        153.098,
+        350.88,
+        252.12,
+        364.08
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Signature_19",
+      "label": "Signature",
+      "page": 0,
+      "rect": [
+        303.633,
+        350.88,
+        409.56,
+        364.08
+      ],
+      "rotation": 0,
+      "kind": "Sig",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "PositionTitle_13",
+      "label": "Position/Title",
+      "page": 0,
+      "rect": [
+        474.404,
+        350.88,
+        570.48,
+        364.08
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "9 Reply",
+      "label": "9. Reply:",
+      "page": 0,
+      "rect": [
+        41.1058,
+        89.64,
+        574.2,
+        328.647
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 4096,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "10 Replied by Name",
+      "label": "10. Replied by: Name",
+      "page": 0,
+      "rect": [
+        149.367,
+        74.64,
+        252.12,
+        87.84
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "PositionTitle_14",
+      "label": "Position/Title",
+      "page": 0,
+      "rect": [
+        317.498,
+        74.64,
+        418.56,
+        87.84
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "Signature_20",
+      "label": "Signature",
+      "page": 0,
+      "rect": [
+        474.12,
+        74.64,
+        570.48,
+        87.84
+      ],
+      "rotation": 0,
+      "kind": "Sig",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    },
+    {
+      "name": "DateTime_14",
+      "label": "Date/Time",
+      "page": 0,
+      "rect": [
+        308.313,
+        56.76,
+        570.48,
+        69.96
+      ],
+      "rotation": 0,
+      "kind": "Tx",
+      "flags": 0,
+      "options": [],
+      "states": [
+        "BBox",
+        "Filter",
+        "FormType",
+        "Matrix",
+        "Resources",
+        "Subtype",
+        "Type"
+      ],
+      "maxLength": 0
+    }
+  ]
+}
