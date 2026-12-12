@@ -160,3 +160,11 @@ Tests use synthetic data. Optional private-source/email tests skip when their fi
 See [DISCLAIMER.md](DISCLAIMER.md) for the full no-warranty and user-verification notice. Third-party source documents, fonts, datasets and packages retain their own rights and notices; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). No open-source license for the application code has been selected yet; the public repository is source-available, not a grant of unrestricted redistribution rights.
 
 Report reproducible software issues through GitHub, using synthetic examples and removing operational/personal information. Include app version, OS, form and steps. Do not use GitHub issues for urgent operational support.
+
+## Share agency and group libraries (0.2.1+)
+
+In **ICS-217 → Load group / agency file**, choose a `.icslibrary.json`, CSV or XLSX file. Select groups, review values and conflicts, then load. Matching stable IDs are reused; choosing incoming values updates working inventory only, keeping existing 205 snapshots and issued PDFs unchanged. Activate imported groups through **Libraries / radio caches**.
+
+Agencies can create/edit a library with coordinator contacts, radio count, coverage notes and channel zone/positions, then choose **Export group** or **Export selected groups**. Exports exclude incidents and reset programming/access confirmations for the recipient. JSON exports are not encrypted.
+
+**Download agency CSV template** provides headers for spreadsheet staging. Fill `libraryName` and `name` for each channel, repeat the same owner/contact/type/count/coverage metadata within a group, and use subscriber RX/TX in MHz. Keep channel names unique within a group. Multiple library names create separate groups. Unknown values remain unknown and appear for review. Reuse names/entity to match later spreadsheet revisions.

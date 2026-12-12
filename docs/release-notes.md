@@ -1,4 +1,6 @@
-ICS Workbook 0.2.0 preview for ICS professionals and communications units.
+New in 0.2.1: direct group-library JSON imports/exports, selected-group review, matching-ID conflict choices, and agency CSV/XLSX staging with coordinator/contact, radio count, coverage notes and channel positions. Existing incident forms are preserved.
+
+ICS Workbook 0.2.1 preview for ICS professionals and communications units.
 
 Includes shared incident data, FEMA form editors, ICS-205/205A/214/217/309 workflows, numbered briefing packets, retained issued PDFs and warnings, maps and frequency matches, terrain-based coverage estimates, imports, and encrypted backup/restore. Public NIFOG v2.02 and AUXFOG v1.1 are included. See README for features, dataset scope, and installation instructions.
 
