@@ -28,7 +28,7 @@ The GitHub Actions workflow builds on macOS and Windows and uploads artifacts. T
 
 ## Public FCC snapshot
 
-To reproduce the installed index, download the FCC archive referenced in `local-data/fcc-index/manifest.json`, save it as `local-data/l_LMpriv.zip`, and run the FCC index scripts. Rebuilds reflect the downloaded archive, not current on-air activity. For release reproducibility, publish the reviewed index as a separate GitHub release asset (`fcc-index.zip`) with a SHA-256 checksum and retrieval/source date. The release workflow accepts the pinned data-release tag and verifies its checksum before including it. Never include personal incident lookups or private spreadsheets in that asset.
+To reproduce the installed index, download the FCC archive referenced in `local-data/fcc-index/manifest.json`, save it as `local-data/l_LMpriv.zip`, and run the FCC index scripts. Rebuilds reflect the downloaded archive, not current on-air activity. For release reproducibility, publish the reviewed index as a separate GitHub release asset (`fcc-index.zip`) with a SHA-256 checksum and retrieval/source date. The release workflow uses the pinned `fcc-data-2026-12-09` data-release tag and verifies its checksum before including it. Never include personal incident lookups or private spreadsheets in that asset.
 
 ## Signing and notarization
 
@@ -50,3 +50,17 @@ For Windows, configure an organization-controlled code-signing certificate/servi
 ## Known deployment limitations
 
 No automatic app update service; download/install updates manually. No cloud sync or central account. Browser-to-desktop migration requires an encrypted export/restore. Initial offline functionality must be tested on the target device. External tiles, terrain and lookups need internet or previously saved data. Unsigned packages may be blocked by device policy. No warranty or operational certification is supplied.
+
+## Local Mac signing and notarization
+
+Use the Developer ID Application identity installed in Keychain; an Apple Distribution certificate is for App Store distribution. Set `ICS_MAC_SIGN_IDENTITY` to the identity's name without the `Developer ID Application:` prefix. This enables hardened runtime.
+
+```sh
+ICS_MAC_SIGN_IDENTITY='Your Name (TEAMID)' pnpm exec electron-builder --config desktop/builder.cjs --mac --arm64 --x64
+# One-time interactive setup; do not put the password in the command or repository:
+xcrun notarytool store-credentials ics-notary --team-id YOUR_TEAM_ID
+# After both signed builds exist:
+bash scripts/notarize-mac.sh ics-notary
+```
+
+The notarization script submits each DMG, waits for Apple's result, staples and validates tickets, assesses the app, rebuilds ZIPs with stapled app tickets, and refreshes SHA-256 files. An Apple ID app-specific password or supported App Store Connect credentials must already be saved in the named Keychain profile. Certificate signing alone does not authorize notarization. Never publish a build as notarized unless submission and assessment pass.
