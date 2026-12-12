@@ -2,8 +2,8 @@ ICS Workbook 0.2.0 preview for ICS professionals and communications units.
 
 Includes shared incident data, FEMA form editors, ICS-205/205A/214/217/309 workflows, numbered briefing packets, retained issued PDFs and warnings, maps and frequency matches, terrain-based coverage estimates, imports, and encrypted backup/restore. Public NIFOG v2.02 and AUXFOG v1.1 are included. See README for features, dataset scope, and installation instructions.
 
-These are unsigned/unnotarized preview installers. They may be blocked or warned about by OS/device policy. No government endorsement, operational approval or warranties are supplied. Independently verify all data and outputs. Download backups before upgrading or moving devices.
+Mac installers and app ZIPs are Developer ID signed and Apple-notarized; tickets are stapled. Windows x64 is unsigned and may be blocked or warned about by OS/device policy. No government endorsement, operational approval or warranties are supplied. Independently verify all data and outputs. Download backups before upgrading or moving devices.
 
 Mac: choose arm64 for Apple silicon or x64 for Intel, open the DMG, and drag the application to Applications. Windows: run the win-x64 EXE setup. No Node.js or local server is needed.
 
-This is a draft release until all builds, platform startup checks, checksums, data-content review and release notes have been reviewed. Successful CI startup is not full field validation or a signed installer approval. No automatic updates or cloud sync are included.
+Validation: the clean-checkout automated tests passed, both Mac architectures passed DMG-copy startup checks, and Windows x64 passed silent installation, startup and uninstallation on its native runner. The signed Apple Silicon app also rendered an ICS-205 PDF in the desktop UI. Public package contents were checked to exclude local incidents, backups and local Tennessee bundles. Successful startup checks are not full field validation. No automatic updates or cloud sync are included.
